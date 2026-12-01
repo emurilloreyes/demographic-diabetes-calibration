@@ -9,7 +9,8 @@ def calibrate_models(models, cal_df):
 
     for name, model, features in [
         ("log_reg", models["log_reg"], X_scaled),
-        ("gb", models["gradient_boosting"], X)
+        ("gb", models["gradient_boosting"], X),
+        ("nb", models["naive_bayes"], X),
     ]:
         for method in ("sigmoid", "isotonic"):
 
