@@ -2,6 +2,7 @@ import pandas as pd
 from sklearn.preprocessing import StandardScaler
 from sklearn.linear_model import LogisticRegression
 from sklearn.ensemble import GradientBoostingClassifier
+from sklearn.naive_bayes import GaussianNB
 
 from .preprocessing import (
     PROCESSED_DATA_PATH,
@@ -56,9 +57,14 @@ def train_models(train_df):
     )
     gradient_boosting.fit(X_train, y_train)
 
+    # Train Naive Bayes (unscaled features, same as Gradient Boosting)
+    naive_bayes = GaussianNB()
+    naive_bayes.fit(X_train, y_train)
+
     return {
         "log_reg": log_reg,
         "gradient_boosting": gradient_boosting,
+        "naive_bayes": naive_bayes,
         "scaler": scaler
     }
 
@@ -94,6 +100,10 @@ def predict_uncalibrated(models, df):
         )[:, 1],
 
         "gb_uncalibrated": models["gradient_boosting"].predict_proba(
+            X
+        )[:, 1],
+
+        "nb_uncalibrated": models["naive_bayes"].predict_proba(
             X
         )[:, 1]
     }

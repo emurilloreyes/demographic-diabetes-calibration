@@ -29,7 +29,10 @@ PREDICTION_COLUMNS = [
     "log_reg_isotonic",
     "gb_uncalibrated",
     "gb_sigmoid",
-    "gb_isotonic"
+    "gb_isotonic",
+    "nb_uncalibrated",
+    "nb_sigmoid",
+    "nb_isotonic",
 ]
 
 def create_prediction_dataframe(

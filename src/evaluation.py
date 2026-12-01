@@ -31,7 +31,11 @@ METRICS = ["Brier Score", "ROC-AUC", "PR-AUC"]
 
 CALIBRATION_METHODS = ["uncalibrated", "sigmoid", "isotonic"]
 
-ALGORITHMS = {"log_reg": "Logistic Regression", "gb": "Gradient Boosting"}
+ALGORITHMS = {
+    "log_reg": "Logistic Regression",
+    "gb": "Gradient Boosting",
+    "nb": "Naive Bayes",
+}
 
 MODEL_COLUMNS = [f"{prefix}_{method}" for prefix in ALGORITHMS for method in CALIBRATION_METHODS]
 
