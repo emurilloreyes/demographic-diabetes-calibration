@@ -1,0 +1,865 @@
+Category,Group,Model,Brier Score,ROC-AUC,PR-AUC,Approach,Algorithm,Calibration,Experiment,Fraction,Seed,Train N,Calibration N,Calibration positives
+age,younger_adult,log_reg_uncalibrated,0.029741776330568574,0.796202357309505,0.1393208609322789,Global,Logistic Regression,uncalibrated,Training,0.01,42,1524,50736,7069
+age,younger_adult,log_reg_sigmoid,0.02972463033117081,0.796202357309505,0.1393208609322789,Global,Logistic Regression,sigmoid,Training,0.01,42,1524,50736,7069
+age,younger_adult,log_reg_isotonic,0.029706500548429455,0.7944931839654474,0.13500001955518381,Global,Logistic Regression,isotonic,Training,0.01,42,1524,50736,7069
+age,younger_adult,gb_uncalibrated,0.031397954834019144,0.7916425417514826,0.14932591331348866,Global,Gradient Boosting,uncalibrated,Training,0.01,42,1524,50736,7069
+age,younger_adult,gb_sigmoid,0.030762040685851488,0.7916425417514826,0.14932591331348866,Global,Gradient Boosting,sigmoid,Training,0.01,42,1524,50736,7069
+age,younger_adult,gb_isotonic,0.03027401737709602,0.7895155092675483,0.13902119865488238,Global,Gradient Boosting,isotonic,Training,0.01,42,1524,50736,7069
+age,middle_age,log_reg_uncalibrated,0.08133309302630318,0.8285097142734638,0.3570392376881005,Global,Logistic Regression,uncalibrated,Training,0.01,42,1524,50736,7069
+age,middle_age,log_reg_sigmoid,0.08135960368410625,0.8285097142734638,0.3570392376881005,Global,Logistic Regression,sigmoid,Training,0.01,42,1524,50736,7069
+age,middle_age,log_reg_isotonic,0.08079870428060684,0.8277981198949661,0.34836685015092833,Global,Logistic Regression,isotonic,Training,0.01,42,1524,50736,7069
+age,middle_age,gb_uncalibrated,0.08422683642813106,0.8090877765350963,0.3322429825088513,Global,Gradient Boosting,uncalibrated,Training,0.01,42,1524,50736,7069
+age,middle_age,gb_sigmoid,0.08373993221467982,0.8090877765350963,0.3322429825088513,Global,Gradient Boosting,sigmoid,Training,0.01,42,1524,50736,7069
+age,middle_age,gb_isotonic,0.0827527578199315,0.8089154106898921,0.32703083367178665,Global,Gradient Boosting,isotonic,Training,0.01,42,1524,50736,7069
+age,older,log_reg_uncalibrated,0.13678832067054777,0.7621200554092422,0.413737919284231,Global,Logistic Regression,uncalibrated,Training,0.01,42,1524,50736,7069
+age,older,log_reg_sigmoid,0.13681611643201277,0.7621200554092422,0.413737919284231,Global,Logistic Regression,sigmoid,Training,0.01,42,1524,50736,7069
+age,older,log_reg_isotonic,0.13620730368148465,0.7616633648755414,0.4050150409215819,Global,Logistic Regression,isotonic,Training,0.01,42,1524,50736,7069
+age,older,gb_uncalibrated,0.141667274543406,0.7418785967368755,0.3938466598532606,Global,Gradient Boosting,uncalibrated,Training,0.01,42,1524,50736,7069
+age,older,gb_sigmoid,0.14016597226611646,0.7418785967368755,0.3938466598532606,Global,Gradient Boosting,sigmoid,Training,0.01,42,1524,50736,7069
+age,older,gb_isotonic,0.13959863815536966,0.7415194260820809,0.3834759698534746,Global,Gradient Boosting,isotonic,Training,0.01,42,1524,50736,7069
+age,younger_adult,log_reg_uncalibrated,0.03162611349558043,0.7137780581256663,0.1356956725677528,Demographic,Logistic Regression,uncalibrated,Training,0.01,42,229,7753,255
+age,younger_adult,log_reg_sigmoid,0.029532138798645233,0.7137780581256663,0.1356956725677528,Demographic,Logistic Regression,sigmoid,Training,0.01,42,229,7753,255
+age,younger_adult,log_reg_isotonic,0.029452206585806294,0.709630041785914,0.11951969437715473,Demographic,Logistic Regression,isotonic,Training,0.01,42,229,7753,255
+age,younger_adult,gb_uncalibrated,0.04096186639345896,0.7239251214050204,0.10077330341685004,Demographic,Gradient Boosting,uncalibrated,Training,0.01,42,229,7753,255
+age,younger_adult,gb_sigmoid,0.03042299037266122,0.7239251214050204,0.10077330341685004,Demographic,Gradient Boosting,sigmoid,Training,0.01,42,229,7753,255
+age,younger_adult,gb_isotonic,0.03015733117635875,0.7194399530631527,0.08774307851180509,Demographic,Gradient Boosting,isotonic,Training,0.01,42,229,7753,255
+age,middle_age,log_reg_uncalibrated,0.08273447005278091,0.8122742638236534,0.34630923167341027,Demographic,Logistic Regression,uncalibrated,Training,0.01,42,562,18464,1977
+age,middle_age,log_reg_sigmoid,0.08245702369431424,0.8122742638236534,0.34630923167341027,Demographic,Logistic Regression,sigmoid,Training,0.01,42,562,18464,1977
+age,middle_age,log_reg_isotonic,0.08234063170613733,0.8115126564014167,0.3300767045762151,Demographic,Logistic Regression,isotonic,Training,0.01,42,562,18464,1977
+age,middle_age,gb_uncalibrated,0.09271227866942373,0.7667403684091479,0.27972649748499007,Demographic,Gradient Boosting,uncalibrated,Training,0.01,42,562,18464,1977
+age,middle_age,gb_sigmoid,0.08775967158165224,0.7667403684091479,0.27972649748499007,Demographic,Gradient Boosting,sigmoid,Training,0.01,42,562,18464,1977
+age,middle_age,gb_isotonic,0.0868990789302405,0.7662284799382957,0.27195485776285433,Demographic,Gradient Boosting,isotonic,Training,0.01,42,562,18464,1977
+age,older,log_reg_uncalibrated,0.13844478349845873,0.7531203832917865,0.4051226556527726,Demographic,Logistic Regression,uncalibrated,Training,0.01,42,733,24519,4837
+age,older,log_reg_sigmoid,0.1381315707172355,0.7531203832917865,0.4051226556527726,Demographic,Logistic Regression,sigmoid,Training,0.01,42,733,24519,4837
+age,older,log_reg_isotonic,0.13749845978070488,0.7527630404104596,0.398250442333022,Demographic,Logistic Regression,isotonic,Training,0.01,42,733,24519,4837
+age,older,gb_uncalibrated,0.1471800898174277,0.7228077505938526,0.374404230581483,Demographic,Gradient Boosting,uncalibrated,Training,0.01,42,733,24519,4837
+age,older,gb_sigmoid,0.14272832747115735,0.7228077505938526,0.374404230581483,Demographic,Gradient Boosting,sigmoid,Training,0.01,42,733,24519,4837
+age,older,gb_isotonic,0.14225569695822463,0.7222585968455938,0.36211287941855563,Demographic,Gradient Boosting,isotonic,Training,0.01,42,733,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.029741776330568574,0.796202357309505,0.1393208609322789,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.01,42,1524,7753,255
+age,younger_adult,log_reg_sigmoid,0.029601134741407045,0.796202357309505,0.1393208609322789,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.01,42,1524,7753,255
+age,younger_adult,log_reg_isotonic,0.02947386326007725,0.7929360595635203,0.12763599236332737,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.01,42,1524,7753,255
+age,younger_adult,gb_uncalibrated,0.031397954834019144,0.7916425417514826,0.14932591331348866,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.01,42,1524,7753,255
+age,younger_adult,gb_sigmoid,0.029722328552856156,0.7916425417514826,0.14932591331348866,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.01,42,1524,7753,255
+age,younger_adult,gb_isotonic,0.029399971386427595,0.7891155544415094,0.13399285569296632,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.01,42,1524,7753,255
+age,middle_age,log_reg_uncalibrated,0.08133309302630318,0.8285097142734638,0.3570392376881005,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.01,42,1524,18464,1977
+age,middle_age,log_reg_sigmoid,0.08139261782002095,0.8285097142734638,0.3570392376881005,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.01,42,1524,18464,1977
+age,middle_age,log_reg_isotonic,0.08083103960862109,0.8275944394407982,0.34652076818397093,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.01,42,1524,18464,1977
+age,middle_age,gb_uncalibrated,0.08422683642813106,0.8090877765350963,0.3322429825088513,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.01,42,1524,18464,1977
+age,middle_age,gb_sigmoid,0.08384581608745778,0.8090877765350963,0.3322429825088513,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.01,42,1524,18464,1977
+age,middle_age,gb_isotonic,0.08271841918764825,0.8084376370766898,0.32481054184084324,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.01,42,1524,18464,1977
+age,older,log_reg_uncalibrated,0.13678832067054777,0.7621200554092422,0.413737919284231,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.01,42,1524,24519,4837
+age,older,log_reg_sigmoid,0.136624299662295,0.7621200554092422,0.413737919284231,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.01,42,1524,24519,4837
+age,older,log_reg_isotonic,0.1362351275489175,0.7615227685372153,0.4053994886921585,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.01,42,1524,24519,4837
+age,older,gb_uncalibrated,0.141667274543406,0.7418785967368755,0.3938466598532606,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.01,42,1524,24519,4837
+age,older,gb_sigmoid,0.13980405831005221,0.7418785967368755,0.3938466598532606,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.01,42,1524,24519,4837
+age,older,gb_isotonic,0.13955954094492679,0.7412196501639476,0.38216970856920585,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.01,42,1524,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.030317041828639323,0.8067306447481137,0.1495925056964484,Global,Logistic Regression,uncalibrated,Training,0.01,43,1524,50736,7069
+age,younger_adult,log_reg_sigmoid,0.030061130838801808,0.8067306447481137,0.1495925056964484,Global,Logistic Regression,sigmoid,Training,0.01,43,1524,50736,7069
+age,younger_adult,log_reg_isotonic,0.03010486763496697,0.8048066196380024,0.1486318136573847,Global,Logistic Regression,isotonic,Training,0.01,43,1524,50736,7069
+age,younger_adult,gb_uncalibrated,0.02932518985078421,0.7924099481876703,0.16113968349372748,Global,Gradient Boosting,uncalibrated,Training,0.01,43,1524,50736,7069
+age,younger_adult,gb_sigmoid,0.029292024212096528,0.7924099481876703,0.16113968349372748,Global,Gradient Boosting,sigmoid,Training,0.01,43,1524,50736,7069
+age,younger_adult,gb_isotonic,0.02910764707272666,0.7926680457579173,0.1511024409356482,Global,Gradient Boosting,isotonic,Training,0.01,43,1524,50736,7069
+age,middle_age,log_reg_uncalibrated,0.08232841482332653,0.8261061975947007,0.354638727904493,Global,Logistic Regression,uncalibrated,Training,0.01,43,1524,50736,7069
+age,middle_age,log_reg_sigmoid,0.08164000385919433,0.8261061975947007,0.354638727904493,Global,Logistic Regression,sigmoid,Training,0.01,43,1524,50736,7069
+age,middle_age,log_reg_isotonic,0.08111774577875387,0.8256506603648827,0.34776627485788664,Global,Logistic Regression,isotonic,Training,0.01,43,1524,50736,7069
+age,middle_age,gb_uncalibrated,0.085118063794956,0.8134959701711488,0.3381758272336968,Global,Gradient Boosting,uncalibrated,Training,0.01,43,1524,50736,7069
+age,middle_age,gb_sigmoid,0.08324405065840774,0.8134959701711488,0.3381758272336968,Global,Gradient Boosting,sigmoid,Training,0.01,43,1524,50736,7069
+age,middle_age,gb_isotonic,0.08246833755516121,0.8129829826779625,0.331786855983742,Global,Gradient Boosting,isotonic,Training,0.01,43,1524,50736,7069
+age,older,log_reg_uncalibrated,0.13995097243430732,0.7582858396669108,0.4058296924510436,Global,Logistic Regression,uncalibrated,Training,0.01,43,1524,50736,7069
+age,older,log_reg_sigmoid,0.13839251569442904,0.7582858396669108,0.4058296924510436,Global,Logistic Regression,sigmoid,Training,0.01,43,1524,50736,7069
+age,older,log_reg_isotonic,0.13711746004944803,0.7579666693340572,0.39721755752603055,Global,Logistic Regression,isotonic,Training,0.01,43,1524,50736,7069
+age,older,gb_uncalibrated,0.1430035599671459,0.751269422911131,0.4073645777526826,Global,Gradient Boosting,uncalibrated,Training,0.01,43,1524,50736,7069
+age,older,gb_sigmoid,0.13903722513748265,0.751269422911131,0.4073645777526826,Global,Gradient Boosting,sigmoid,Training,0.01,43,1524,50736,7069
+age,older,gb_isotonic,0.13776386588276737,0.7510130131571457,0.39819033308541774,Global,Gradient Boosting,isotonic,Training,0.01,43,1524,50736,7069
+age,younger_adult,log_reg_uncalibrated,0.03439021978144882,0.7268090931878217,0.11855558816443688,Demographic,Logistic Regression,uncalibrated,Training,0.01,43,229,7753,255
+age,younger_adult,log_reg_sigmoid,0.029753338369547144,0.7268090931878217,0.11855558816443688,Demographic,Logistic Regression,sigmoid,Training,0.01,43,229,7753,255
+age,younger_adult,log_reg_isotonic,0.030065465876401246,0.7219429761376815,0.10805283871035914,Demographic,Logistic Regression,isotonic,Training,0.01,43,229,7753,255
+age,younger_adult,gb_uncalibrated,0.032976850782781675,0.6852592406918226,0.11296120106480353,Demographic,Gradient Boosting,uncalibrated,Training,0.01,43,229,7753,255
+age,younger_adult,gb_sigmoid,0.02988422203085082,0.6852592406918226,0.11296120106480353,Demographic,Gradient Boosting,sigmoid,Training,0.01,43,229,7753,255
+age,younger_adult,gb_isotonic,0.030069664834641744,0.6875124297255683,0.1004821594072901,Demographic,Gradient Boosting,isotonic,Training,0.01,43,229,7753,255
+age,middle_age,log_reg_uncalibrated,0.08643754431887536,0.8008992622278128,0.31652845502247473,Demographic,Logistic Regression,uncalibrated,Training,0.01,43,562,18464,1977
+age,middle_age,log_reg_sigmoid,0.08458098941882326,0.8008992622278128,0.31652845502247473,Demographic,Logistic Regression,sigmoid,Training,0.01,43,562,18464,1977
+age,middle_age,log_reg_isotonic,0.08397388285678783,0.8002328180956044,0.30652672581930684,Demographic,Logistic Regression,isotonic,Training,0.01,43,562,18464,1977
+age,middle_age,gb_uncalibrated,0.09133567449521174,0.7862378074763388,0.2890330007119822,Demographic,Gradient Boosting,uncalibrated,Training,0.01,43,562,18464,1977
+age,middle_age,gb_sigmoid,0.08662425926269526,0.7862378074763388,0.2890330007119822,Demographic,Gradient Boosting,sigmoid,Training,0.01,43,562,18464,1977
+age,middle_age,gb_isotonic,0.08566543500916896,0.7844605227564466,0.2808327548962705,Demographic,Gradient Boosting,isotonic,Training,0.01,43,562,18464,1977
+age,older,log_reg_uncalibrated,0.1400070653947603,0.7564297278094501,0.4086269064803204,Demographic,Logistic Regression,uncalibrated,Training,0.01,43,733,24519,4837
+age,older,log_reg_sigmoid,0.13770162383373058,0.7564297278094501,0.4086269064803204,Demographic,Logistic Regression,sigmoid,Training,0.01,43,733,24519,4837
+age,older,log_reg_isotonic,0.1370057946178462,0.7558676742997437,0.40025775223915644,Demographic,Logistic Regression,isotonic,Training,0.01,43,733,24519,4837
+age,older,gb_uncalibrated,0.148806986055779,0.7377437622990192,0.3895122177472492,Demographic,Gradient Boosting,uncalibrated,Training,0.01,43,733,24519,4837
+age,older,gb_sigmoid,0.1408416440097266,0.7377437622990192,0.3895122177472492,Demographic,Gradient Boosting,sigmoid,Training,0.01,43,733,24519,4837
+age,older,gb_isotonic,0.14021170693428342,0.7371884984146726,0.38045304324125634,Demographic,Gradient Boosting,isotonic,Training,0.01,43,733,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.030317041828639323,0.8067306447481137,0.1495925056964484,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.01,43,1524,7753,255
+age,younger_adult,log_reg_sigmoid,0.029380143236793253,0.8067306447481137,0.1495925056964484,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.01,43,1524,7753,255
+age,younger_adult,log_reg_isotonic,0.029645697055595603,0.8036359529639904,0.13376280711871325,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.01,43,1524,7753,255
+age,younger_adult,gb_uncalibrated,0.02932518985078421,0.7924099481876703,0.16113968349372748,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.01,43,1524,7753,255
+age,younger_adult,gb_sigmoid,0.029245117310462476,0.7924099481876703,0.16113968349372748,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.01,43,1524,7753,255
+age,younger_adult,gb_isotonic,0.0292167946234887,0.7900697166435747,0.1492938859047318,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.01,43,1524,7753,255
+age,middle_age,log_reg_uncalibrated,0.08232841482332653,0.8261061975947007,0.354638727904493,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.01,43,1524,18464,1977
+age,middle_age,log_reg_sigmoid,0.08176311163610411,0.8261061975947007,0.354638727904493,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.01,43,1524,18464,1977
+age,middle_age,log_reg_isotonic,0.08113637549123404,0.8248904681220895,0.34422670011653617,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.01,43,1524,18464,1977
+age,middle_age,gb_uncalibrated,0.085118063794956,0.8134959701711488,0.3381758272336968,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.01,43,1524,18464,1977
+age,middle_age,gb_sigmoid,0.0833113752167257,0.8134959701711488,0.3381758272336968,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.01,43,1524,18464,1977
+age,middle_age,gb_isotonic,0.08265329434924654,0.8127209034890979,0.3300283988797494,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.01,43,1524,18464,1977
+age,older,log_reg_uncalibrated,0.13995097243430732,0.7582858396669108,0.4058296924510436,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.01,43,1524,24519,4837
+age,older,log_reg_sigmoid,0.13776297755190917,0.7582858396669108,0.4058296924510436,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.01,43,1524,24519,4837
+age,older,log_reg_isotonic,0.13711898263512515,0.7579576358138926,0.39625841499541553,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.01,43,1524,24519,4837
+age,older,gb_uncalibrated,0.1430035599671459,0.751269422911131,0.4073645777526826,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.01,43,1524,24519,4837
+age,older,gb_sigmoid,0.13831085260466877,0.751269422911131,0.4073645777526826,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.01,43,1524,24519,4837
+age,older,gb_isotonic,0.13766568115880373,0.751121136229108,0.39866637313878983,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.01,43,1524,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.029775897221599873,0.7869808093300756,0.15930194252321,Global,Logistic Regression,uncalibrated,Training,0.01,44,1524,50736,7069
+age,younger_adult,log_reg_sigmoid,0.029803030356596316,0.7869808093300756,0.15930194252321,Global,Logistic Regression,sigmoid,Training,0.01,44,1524,50736,7069
+age,younger_adult,log_reg_isotonic,0.029910596300093028,0.7854807032814475,0.1541430777566761,Global,Logistic Regression,isotonic,Training,0.01,44,1524,50736,7069
+age,younger_adult,gb_uncalibrated,0.029762653231765843,0.7867287716814355,0.1603802915956461,Global,Gradient Boosting,uncalibrated,Training,0.01,44,1524,50736,7069
+age,younger_adult,gb_sigmoid,0.029557408160097165,0.7867287716814355,0.1603802915956461,Global,Gradient Boosting,sigmoid,Training,0.01,44,1524,50736,7069
+age,younger_adult,gb_isotonic,0.029675687372572354,0.7854021997515432,0.1542163631169935,Global,Gradient Boosting,isotonic,Training,0.01,44,1524,50736,7069
+age,middle_age,log_reg_uncalibrated,0.0816449417043808,0.8209311573614504,0.3593277309076712,Global,Logistic Regression,uncalibrated,Training,0.01,44,1524,50736,7069
+age,middle_age,log_reg_sigmoid,0.08133103744707873,0.8209311573614504,0.3593277309076712,Global,Logistic Regression,sigmoid,Training,0.01,44,1524,50736,7069
+age,middle_age,log_reg_isotonic,0.08110311739393755,0.8208669473579745,0.35068600298248714,Global,Logistic Regression,isotonic,Training,0.01,44,1524,50736,7069
+age,middle_age,gb_uncalibrated,0.08529041311485148,0.8055145538258384,0.3312362287779361,Global,Gradient Boosting,uncalibrated,Training,0.01,44,1524,50736,7069
+age,middle_age,gb_sigmoid,0.08366244162841142,0.8055145538258384,0.3312362287779361,Global,Gradient Boosting,sigmoid,Training,0.01,44,1524,50736,7069
+age,middle_age,gb_isotonic,0.08323473781414586,0.8055201242130097,0.3240244066083239,Global,Gradient Boosting,isotonic,Training,0.01,44,1524,50736,7069
+age,older,log_reg_uncalibrated,0.1392876651704192,0.7510657025461865,0.4024690677460905,Global,Logistic Regression,uncalibrated,Training,0.01,44,1524,50736,7069
+age,older,log_reg_sigmoid,0.13861475479218857,0.7510657025461865,0.4024690677460905,Global,Logistic Regression,sigmoid,Training,0.01,44,1524,50736,7069
+age,older,log_reg_isotonic,0.13810755768462676,0.7506900239892371,0.39368200195547615,Global,Logistic Regression,isotonic,Training,0.01,44,1524,50736,7069
+age,older,gb_uncalibrated,0.14262790309689713,0.7470955836821273,0.391965481950309,Global,Gradient Boosting,uncalibrated,Training,0.01,44,1524,50736,7069
+age,older,gb_sigmoid,0.14028859866314675,0.7470955836821273,0.391965481950309,Global,Gradient Boosting,sigmoid,Training,0.01,44,1524,50736,7069
+age,older,gb_isotonic,0.13883342676058208,0.7466647822164194,0.3862580238836973,Global,Gradient Boosting,isotonic,Training,0.01,44,1524,50736,7069
+age,younger_adult,log_reg_uncalibrated,0.03361467553602817,0.7171446200291427,0.0976504566782807,Demographic,Logistic Regression,uncalibrated,Training,0.01,44,229,7753,255
+age,younger_adult,log_reg_sigmoid,0.0301351047714459,0.7171446200291427,0.0976504566782807,Demographic,Logistic Regression,sigmoid,Training,0.01,44,229,7753,255
+age,younger_adult,log_reg_isotonic,0.030239545956508834,0.7175561437964307,0.08943299895766632,Demographic,Logistic Regression,isotonic,Training,0.01,44,229,7753,255
+age,younger_adult,gb_uncalibrated,0.033856766469712495,0.7119617343495638,0.07465824500418686,Demographic,Gradient Boosting,uncalibrated,Training,0.01,44,229,7753,255
+age,younger_adult,gb_sigmoid,0.030528691415149224,0.7119617343495638,0.07465824500418686,Demographic,Gradient Boosting,sigmoid,Training,0.01,44,229,7753,255
+age,younger_adult,gb_isotonic,0.030406687649659096,0.7109177751273271,0.06864290949311556,Demographic,Gradient Boosting,isotonic,Training,0.01,44,229,7753,255
+age,middle_age,log_reg_uncalibrated,0.08379216500117129,0.805920680215936,0.3458501221735317,Demographic,Logistic Regression,uncalibrated,Training,0.01,44,562,18464,1977
+age,middle_age,log_reg_sigmoid,0.08239036718088408,0.805920680215936,0.3458501221735317,Demographic,Logistic Regression,sigmoid,Training,0.01,44,562,18464,1977
+age,middle_age,log_reg_isotonic,0.08243163283115822,0.805339161905441,0.334175835340975,Demographic,Logistic Regression,isotonic,Training,0.01,44,562,18464,1977
+age,middle_age,gb_uncalibrated,0.09425353913494879,0.7630826414209896,0.2949572166851428,Demographic,Gradient Boosting,uncalibrated,Training,0.01,44,562,18464,1977
+age,middle_age,gb_sigmoid,0.08642849536860286,0.7630826414209896,0.2949572166851428,Demographic,Gradient Boosting,sigmoid,Training,0.01,44,562,18464,1977
+age,middle_age,gb_isotonic,0.0861117250868621,0.7624753487785013,0.284725863238051,Demographic,Gradient Boosting,isotonic,Training,0.01,44,562,18464,1977
+age,older,log_reg_uncalibrated,0.13960696229315228,0.7545012845823694,0.40325668230860734,Demographic,Logistic Regression,uncalibrated,Training,0.01,44,733,24519,4837
+age,older,log_reg_sigmoid,0.13821626111610458,0.7545012845823694,0.40325668230860734,Demographic,Logistic Regression,sigmoid,Training,0.01,44,733,24519,4837
+age,older,log_reg_isotonic,0.13773344125921205,0.7537059344886379,0.39486097123967734,Demographic,Logistic Regression,isotonic,Training,0.01,44,733,24519,4837
+age,older,gb_uncalibrated,0.14781902655972057,0.7299326222651927,0.3725583979409539,Demographic,Gradient Boosting,uncalibrated,Training,0.01,44,733,24519,4837
+age,older,gb_sigmoid,0.14246818894940524,0.7299326222651927,0.3725583979409539,Demographic,Gradient Boosting,sigmoid,Training,0.01,44,733,24519,4837
+age,older,gb_isotonic,0.14158963392149054,0.7293376319615572,0.364869797162161,Demographic,Gradient Boosting,isotonic,Training,0.01,44,733,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.029775897221599873,0.7869808093300756,0.15930194252321,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.01,44,1524,7753,255
+age,younger_adult,log_reg_sigmoid,0.02903014895487379,0.7869808093300756,0.15930194252321,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.01,44,1524,7753,255
+age,younger_adult,log_reg_isotonic,0.029167802743236923,0.7871000796053338,0.14862709838984509,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.01,44,1524,7753,255
+age,younger_adult,gb_uncalibrated,0.029762653231765843,0.7867287716814355,0.1603802915956461,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.01,44,1524,7753,255
+age,younger_adult,gb_sigmoid,0.02906901286008082,0.7867287716814355,0.1603802915956461,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.01,44,1524,7753,255
+age,younger_adult,gb_isotonic,0.029139381086974885,0.7836817329172187,0.14683888141709342,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.01,44,1524,7753,255
+age,middle_age,log_reg_uncalibrated,0.0816449417043808,0.8209311573614504,0.3593277309076712,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.01,44,1524,18464,1977
+age,middle_age,log_reg_sigmoid,0.08133500169863585,0.8209311573614504,0.3593277309076712,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.01,44,1524,18464,1977
+age,middle_age,log_reg_isotonic,0.0812084338686752,0.8195300243266335,0.3439673614045055,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.01,44,1524,18464,1977
+age,middle_age,gb_uncalibrated,0.08529041311485148,0.8055145538258384,0.3312362287779361,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.01,44,1524,18464,1977
+age,middle_age,gb_sigmoid,0.08355584141229418,0.8055145538258384,0.3312362287779361,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.01,44,1524,18464,1977
+age,middle_age,gb_isotonic,0.08299378633513238,0.8044273949111833,0.31838607658459694,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.01,44,1524,18464,1977
+age,older,log_reg_uncalibrated,0.1392876651704192,0.7510657025461865,0.4024690677460905,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.01,44,1524,24519,4837
+age,older,log_reg_sigmoid,0.13822220285876588,0.7510657025461865,0.4024690677460905,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.01,44,1524,24519,4837
+age,older,log_reg_isotonic,0.13813518987058823,0.7505843713085034,0.3936369535205084,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.01,44,1524,24519,4837
+age,older,gb_uncalibrated,0.14262790309689713,0.7470955836821273,0.391965481950309,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.01,44,1524,24519,4837
+age,older,gb_sigmoid,0.1396082292952388,0.7470955836821273,0.391965481950309,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.01,44,1524,24519,4837
+age,older,gb_isotonic,0.1387551757462968,0.7466991517319139,0.3865753511932585,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.01,44,1524,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.02934165572270049,0.8033888734330282,0.16063603063818843,Global,Logistic Regression,uncalibrated,Training,0.05,42,7613,50736,7069
+age,younger_adult,log_reg_sigmoid,0.029315904176624438,0.8033888734330282,0.16063603063818843,Global,Logistic Regression,sigmoid,Training,0.05,42,7613,50736,7069
+age,younger_adult,log_reg_isotonic,0.029295915247883206,0.8017433292658406,0.1558907145831518,Global,Logistic Regression,isotonic,Training,0.05,42,7613,50736,7069
+age,younger_adult,gb_uncalibrated,0.028059212808535784,0.8020055586008192,0.21012733002534179,Global,Gradient Boosting,uncalibrated,Training,0.05,42,7613,50736,7069
+age,younger_adult,gb_sigmoid,0.028079472765685197,0.8020055586008192,0.21012733002534179,Global,Gradient Boosting,sigmoid,Training,0.05,42,7613,50736,7069
+age,younger_adult,gb_isotonic,0.028147379654702685,0.8021438349938437,0.20285204793576306,Global,Gradient Boosting,isotonic,Training,0.05,42,7613,50736,7069
+age,middle_age,log_reg_uncalibrated,0.08000299783269156,0.8350503725595381,0.3753116708356341,Global,Logistic Regression,uncalibrated,Training,0.05,42,7613,50736,7069
+age,middle_age,log_reg_sigmoid,0.07995063647597934,0.8350503725595381,0.3753116708356341,Global,Logistic Regression,sigmoid,Training,0.05,42,7613,50736,7069
+age,middle_age,log_reg_isotonic,0.0794670162072006,0.8346864004507377,0.3688221716973138,Global,Logistic Regression,isotonic,Training,0.05,42,7613,50736,7069
+age,middle_age,gb_uncalibrated,0.07927311082972179,0.8331781654312251,0.38573931216685065,Global,Gradient Boosting,uncalibrated,Training,0.05,42,7613,50736,7069
+age,middle_age,gb_sigmoid,0.07922043270191402,0.8331781654312251,0.38573931216685065,Global,Gradient Boosting,sigmoid,Training,0.05,42,7613,50736,7069
+age,middle_age,gb_isotonic,0.07909581075575424,0.8328680604718824,0.37975357438124063,Global,Gradient Boosting,isotonic,Training,0.05,42,7613,50736,7069
+age,older,log_reg_uncalibrated,0.1366057111938377,0.7641396028723371,0.41901355909890436,Global,Logistic Regression,uncalibrated,Training,0.05,42,7613,50736,7069
+age,older,log_reg_sigmoid,0.13638936118717931,0.7641396028723371,0.41901355909890436,Global,Logistic Regression,sigmoid,Training,0.05,42,7613,50736,7069
+age,older,log_reg_isotonic,0.1358454016006387,0.7639189005429552,0.41221112856428804,Global,Logistic Regression,isotonic,Training,0.05,42,7613,50736,7069
+age,older,gb_uncalibrated,0.13460351012542454,0.7705556092123829,0.4343136291236189,Global,Gradient Boosting,uncalibrated,Training,0.05,42,7613,50736,7069
+age,older,gb_sigmoid,0.13447389673114393,0.7705556092123829,0.4343136291236189,Global,Gradient Boosting,sigmoid,Training,0.05,42,7613,50736,7069
+age,older,gb_isotonic,0.13432262266006403,0.7701900229146958,0.426392718498535,Global,Gradient Boosting,isotonic,Training,0.05,42,7613,50736,7069
+age,younger_adult,log_reg_uncalibrated,0.02927789165481414,0.7847011770020467,0.17841874024723392,Demographic,Logistic Regression,uncalibrated,Training,0.05,42,1142,7753,255
+age,younger_adult,log_reg_sigmoid,0.028559987652497253,0.7847011770020467,0.17841874024723392,Demographic,Logistic Regression,sigmoid,Training,0.05,42,1142,7753,255
+age,younger_adult,log_reg_isotonic,0.028754352895850276,0.7804209441908765,0.15957356648995974,Demographic,Logistic Regression,isotonic,Training,0.05,42,1142,7753,255
+age,younger_adult,gb_uncalibrated,0.03229451115680153,0.7549910340705319,0.1259675095536828,Demographic,Gradient Boosting,uncalibrated,Training,0.05,42,1142,7753,255
+age,younger_adult,gb_sigmoid,0.029792466616526302,0.7549910340705319,0.1259675095536828,Demographic,Gradient Boosting,sigmoid,Training,0.05,42,1142,7753,255
+age,younger_adult,gb_isotonic,0.029954149859929852,0.7550800047377568,0.10990461274308375,Demographic,Gradient Boosting,isotonic,Training,0.05,42,1142,7753,255
+age,middle_age,log_reg_uncalibrated,0.0798359373355063,0.8303362592820716,0.3792586097082238,Demographic,Logistic Regression,uncalibrated,Training,0.05,42,2806,18464,1977
+age,middle_age,log_reg_sigmoid,0.07971111848778123,0.8303362592820716,0.3792586097082238,Demographic,Logistic Regression,sigmoid,Training,0.05,42,2806,18464,1977
+age,middle_age,log_reg_isotonic,0.07976260876578956,0.829843174631698,0.36645334457078726,Demographic,Logistic Regression,isotonic,Training,0.05,42,2806,18464,1977
+age,middle_age,gb_uncalibrated,0.08123750259744655,0.8274365114369383,0.3604634719561168,Demographic,Gradient Boosting,uncalibrated,Training,0.05,42,2806,18464,1977
+age,middle_age,gb_sigmoid,0.08089073020120052,0.8274365114369383,0.3604634719561168,Demographic,Gradient Boosting,sigmoid,Training,0.05,42,2806,18464,1977
+age,middle_age,gb_isotonic,0.08071834368452721,0.8268801501993176,0.35009128149424124,Demographic,Gradient Boosting,isotonic,Training,0.05,42,2806,18464,1977
+age,older,log_reg_uncalibrated,0.13602304335469415,0.767378712429142,0.4233488626766915,Demographic,Logistic Regression,uncalibrated,Training,0.05,42,3665,24519,4837
+age,older,log_reg_sigmoid,0.13567987579864924,0.767378712429142,0.4233488626766915,Demographic,Logistic Regression,sigmoid,Training,0.05,42,3665,24519,4837
+age,older,log_reg_isotonic,0.13504789664971326,0.7671039037912297,0.41678682353034274,Demographic,Logistic Regression,isotonic,Training,0.05,42,3665,24519,4837
+age,older,gb_uncalibrated,0.13548923762569368,0.7667417360093369,0.43116683016623436,Demographic,Gradient Boosting,uncalibrated,Training,0.05,42,3665,24519,4837
+age,older,gb_sigmoid,0.135134776770329,0.7667417360093369,0.43116683016623436,Demographic,Gradient Boosting,sigmoid,Training,0.05,42,3665,24519,4837
+age,older,gb_isotonic,0.13496214783569194,0.7664699034290883,0.4224106091059314,Demographic,Gradient Boosting,isotonic,Training,0.05,42,3665,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.02934165572270049,0.8033888734330282,0.16063603063818843,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.05,42,7613,7753,255
+age,younger_adult,log_reg_sigmoid,0.029080739707773823,0.8033888734330282,0.16063603063818843,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.05,42,7613,7753,255
+age,younger_adult,log_reg_isotonic,0.028914978018723298,0.8000746472161547,0.1542410889450988,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.05,42,7613,7753,255
+age,younger_adult,gb_uncalibrated,0.028059212808535784,0.8020055586008192,0.21012733002534179,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.05,42,7613,7753,255
+age,younger_adult,gb_sigmoid,0.028121064360714935,0.8020055586008192,0.21012733002534179,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.05,42,7613,7753,255
+age,younger_adult,gb_isotonic,0.02835121350835743,0.8003974757671998,0.19327163525508845,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.05,42,7613,7753,255
+age,middle_age,log_reg_uncalibrated,0.08000299783269156,0.8350503725595381,0.3753116708356341,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.05,42,7613,18464,1977
+age,middle_age,log_reg_sigmoid,0.07998823771260537,0.8350503725595381,0.3753116708356341,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.05,42,7613,18464,1977
+age,middle_age,log_reg_isotonic,0.07955864485772404,0.834655898817199,0.3646293541366239,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.05,42,7613,18464,1977
+age,middle_age,gb_uncalibrated,0.07927311082972179,0.8331781654312251,0.38573931216685065,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.05,42,7613,18464,1977
+age,middle_age,gb_sigmoid,0.07922490013030167,0.8331781654312251,0.38573931216685065,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.05,42,7613,18464,1977
+age,middle_age,gb_isotonic,0.07925976577378256,0.8322777800929175,0.37262813755639085,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.05,42,7613,18464,1977
+age,older,log_reg_uncalibrated,0.1366057111938377,0.7641396028723371,0.41901355909890436,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.05,42,7613,24519,4837
+age,older,log_reg_sigmoid,0.13612434611482552,0.7641396028723371,0.41901355909890436,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.05,42,7613,24519,4837
+age,older,log_reg_isotonic,0.13595228872273663,0.7637579880021367,0.4111777479469504,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.05,42,7613,24519,4837
+age,older,gb_uncalibrated,0.13460351012542454,0.7705556092123829,0.4343136291236189,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.05,42,7613,24519,4837
+age,older,gb_sigmoid,0.13432573281725216,0.7705556092123829,0.4343136291236189,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.05,42,7613,24519,4837
+age,older,gb_isotonic,0.13434574300300745,0.7703711199740391,0.42613993702595754,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.05,42,7613,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.029180956322715362,0.8035227426103388,0.16280589563774592,Global,Logistic Regression,uncalibrated,Training,0.05,43,7613,50736,7069
+age,younger_adult,log_reg_sigmoid,0.02922038758554848,0.8035227426103388,0.16280589563774592,Global,Logistic Regression,sigmoid,Training,0.05,43,7613,50736,7069
+age,younger_adult,log_reg_isotonic,0.029237568208755182,0.804147189986806,0.1581045530330249,Global,Logistic Regression,isotonic,Training,0.05,43,7613,50736,7069
+age,younger_adult,gb_uncalibrated,0.028570175921004557,0.805553367250531,0.18065140126970428,Global,Gradient Boosting,uncalibrated,Training,0.05,43,7613,50736,7069
+age,younger_adult,gb_sigmoid,0.02858567535223678,0.805553367250531,0.18065140126970428,Global,Gradient Boosting,sigmoid,Training,0.05,43,7613,50736,7069
+age,younger_adult,gb_isotonic,0.02864753330978381,0.8046771576764057,0.17336092501207814,Global,Gradient Boosting,isotonic,Training,0.05,43,7613,50736,7069
+age,middle_age,log_reg_uncalibrated,0.08004655910313539,0.8347898289909206,0.37398956326118954,Global,Logistic Regression,uncalibrated,Training,0.05,43,7613,50736,7069
+age,middle_age,log_reg_sigmoid,0.08002540208058119,0.8347898289909206,0.37398956326118954,Global,Logistic Regression,sigmoid,Training,0.05,43,7613,50736,7069
+age,middle_age,log_reg_isotonic,0.07961789970427324,0.8345290746508962,0.36704096353657545,Global,Logistic Regression,isotonic,Training,0.05,43,7613,50736,7069
+age,middle_age,gb_uncalibrated,0.07995568022995739,0.8340376460615737,0.37128618892486837,Global,Gradient Boosting,uncalibrated,Training,0.05,43,7613,50736,7069
+age,middle_age,gb_sigmoid,0.07985116722931203,0.8340376460615737,0.37128618892486837,Global,Gradient Boosting,sigmoid,Training,0.05,43,7613,50736,7069
+age,middle_age,gb_isotonic,0.07979178508440347,0.8335560484528536,0.36511336125210203,Global,Gradient Boosting,isotonic,Training,0.05,43,7613,50736,7069
+age,older,log_reg_uncalibrated,0.13652971354950041,0.7642750161297058,0.41873430574900716,Global,Logistic Regression,uncalibrated,Training,0.05,43,7613,50736,7069
+age,older,log_reg_sigmoid,0.13649522949127094,0.7642750161297058,0.41873430574900716,Global,Logistic Regression,sigmoid,Training,0.05,43,7613,50736,7069
+age,older,log_reg_isotonic,0.13582546445978452,0.7639618295163313,0.4111720640405455,Global,Logistic Regression,isotonic,Training,0.05,43,7613,50736,7069
+age,older,gb_uncalibrated,0.1353207320105241,0.7676724519542091,0.42927656293683175,Global,Gradient Boosting,uncalibrated,Training,0.05,43,7613,50736,7069
+age,older,gb_sigmoid,0.13511039112912746,0.7676724519542091,0.42927656293683175,Global,Gradient Boosting,sigmoid,Training,0.05,43,7613,50736,7069
+age,older,gb_isotonic,0.13492997952339617,0.7675942527470013,0.42159166064598963,Global,Gradient Boosting,isotonic,Training,0.05,43,7613,50736,7069
+age,younger_adult,log_reg_uncalibrated,0.029956091623849507,0.7687382416862008,0.13692749946077573,Demographic,Logistic Regression,uncalibrated,Training,0.05,43,1142,7753,255
+age,younger_adult,log_reg_sigmoid,0.029876754447979863,0.7687382416862008,0.13692749946077573,Demographic,Logistic Regression,sigmoid,Training,0.05,43,1142,7753,255
+age,younger_adult,log_reg_isotonic,0.029932398224811935,0.7677978520332416,0.12291870544461106,Demographic,Logistic Regression,isotonic,Training,0.05,43,1142,7753,255
+age,younger_adult,gb_uncalibrated,0.032826627726152954,0.7329667998931251,0.08593959275346699,Demographic,Gradient Boosting,uncalibrated,Training,0.05,43,1142,7753,255
+age,younger_adult,gb_sigmoid,0.030747716315492744,0.7329667998931251,0.08593959275346699,Demographic,Gradient Boosting,sigmoid,Training,0.05,43,1142,7753,255
+age,younger_adult,gb_isotonic,0.030470111859768688,0.7292275528108396,0.08057001231374022,Demographic,Gradient Boosting,isotonic,Training,0.05,43,1142,7753,255
+age,middle_age,log_reg_uncalibrated,0.08044700045718184,0.8312971661242414,0.3736343611935762,Demographic,Logistic Regression,uncalibrated,Training,0.05,43,2806,18464,1977
+age,middle_age,log_reg_sigmoid,0.08024127384566009,0.8312971661242414,0.3736343611935762,Demographic,Logistic Regression,sigmoid,Training,0.05,43,2806,18464,1977
+age,middle_age,log_reg_isotonic,0.08017410214430955,0.830609795402389,0.36124243346621493,Demographic,Logistic Regression,isotonic,Training,0.05,43,2806,18464,1977
+age,middle_age,gb_uncalibrated,0.08267629134781468,0.8207737111208053,0.3452368531883558,Demographic,Gradient Boosting,uncalibrated,Training,0.05,43,2806,18464,1977
+age,middle_age,gb_sigmoid,0.08179170556453232,0.8207737111208053,0.3452368531883558,Demographic,Gradient Boosting,sigmoid,Training,0.05,43,2806,18464,1977
+age,middle_age,gb_isotonic,0.08131877677195698,0.8199162629290192,0.33688770883652075,Demographic,Gradient Boosting,isotonic,Training,0.05,43,2806,18464,1977
+age,older,log_reg_uncalibrated,0.13562299859257232,0.7677596583447877,0.42406345889688113,Demographic,Logistic Regression,uncalibrated,Training,0.05,43,3665,24519,4837
+age,older,log_reg_sigmoid,0.13554222671307925,0.7677596583447877,0.42406345889688113,Demographic,Logistic Regression,sigmoid,Training,0.05,43,3665,24519,4837
+age,older,log_reg_isotonic,0.13494094280696053,0.7673014613464996,0.4162810395790729,Demographic,Logistic Regression,isotonic,Training,0.05,43,3665,24519,4837
+age,older,gb_uncalibrated,0.13631578871838693,0.7647536610144536,0.4231152720150362,Demographic,Gradient Boosting,uncalibrated,Training,0.05,43,3665,24519,4837
+age,older,gb_sigmoid,0.13587853939143152,0.7647536610144536,0.4231152720150362,Demographic,Gradient Boosting,sigmoid,Training,0.05,43,3665,24519,4837
+age,older,gb_isotonic,0.1356507482130116,0.7641727029543857,0.41275658358580647,Demographic,Gradient Boosting,isotonic,Training,0.05,43,3665,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.029180956322715362,0.8035227426103388,0.16280589563774592,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.05,43,7613,7753,255
+age,younger_adult,log_reg_sigmoid,0.029020874156674765,0.8035227426103388,0.16280589563774592,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.05,43,7613,7753,255
+age,younger_adult,log_reg_isotonic,0.028841878485835293,0.8029299720968155,0.15466810040378273,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.05,43,7613,7753,255
+age,younger_adult,gb_uncalibrated,0.028570175921004557,0.805553367250531,0.18065140126970428,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.05,43,7613,7753,255
+age,younger_adult,gb_sigmoid,0.028854873878893798,0.805553367250531,0.18065140126970428,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.05,43,7613,7753,255
+age,younger_adult,gb_isotonic,0.02896008638916098,0.8042612266934038,0.16369464701142492,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.05,43,7613,7753,255
+age,middle_age,log_reg_uncalibrated,0.08004655910313539,0.8347898289909206,0.37398956326118954,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.05,43,7613,18464,1977
+age,middle_age,log_reg_sigmoid,0.08009247042990539,0.8347898289909206,0.37398956326118954,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.05,43,7613,18464,1977
+age,middle_age,log_reg_isotonic,0.07969493049632806,0.8341531939576294,0.3597205112527597,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.05,43,7613,18464,1977
+age,middle_age,gb_uncalibrated,0.07995568022995739,0.8340376460615737,0.37128618892486837,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.05,43,7613,18464,1977
+age,middle_age,gb_sigmoid,0.07984881208692857,0.8340376460615737,0.37128618892486837,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.05,43,7613,18464,1977
+age,middle_age,gb_isotonic,0.07988160706172823,0.8332650183057977,0.3604196248770933,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.05,43,7613,18464,1977
+age,older,log_reg_uncalibrated,0.13652971354950041,0.7642750161297058,0.41873430574900716,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.05,43,7613,24519,4837
+age,older,log_reg_sigmoid,0.13615667491237016,0.7642750161297058,0.41873430574900716,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.05,43,7613,24519,4837
+age,older,log_reg_isotonic,0.13580360876680914,0.7639409549738173,0.40963195158036175,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.05,43,7613,24519,4837
+age,older,gb_uncalibrated,0.1353207320105241,0.7676724519542091,0.42927656293683175,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.05,43,7613,24519,4837
+age,older,gb_sigmoid,0.134921199769316,0.7676724519542091,0.42927656293683175,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.05,43,7613,24519,4837
+age,older,gb_isotonic,0.13497341241565886,0.7674421946361517,0.41972359362620737,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.05,43,7613,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.028951256964342732,0.803502910139626,0.16777514314607586,Global,Logistic Regression,uncalibrated,Training,0.05,44,7613,50736,7069
+age,younger_adult,log_reg_sigmoid,0.029005283242138438,0.803502910139626,0.16777514314607586,Global,Logistic Regression,sigmoid,Training,0.05,44,7613,50736,7069
+age,younger_adult,log_reg_isotonic,0.02905272504315479,0.8025829038593439,0.16010736198352063,Global,Logistic Regression,isotonic,Training,0.05,44,7613,50736,7069
+age,younger_adult,gb_uncalibrated,0.02822584609248493,0.8073900743993103,0.19469154688682222,Global,Gradient Boosting,uncalibrated,Training,0.05,44,7613,50736,7069
+age,younger_adult,gb_sigmoid,0.02822257115147704,0.8073900743993103,0.19469154688682222,Global,Gradient Boosting,sigmoid,Training,0.05,44,7613,50736,7069
+age,younger_adult,gb_isotonic,0.028319316164156647,0.8062940549414529,0.18301352542018332,Global,Gradient Boosting,isotonic,Training,0.05,44,7613,50736,7069
+age,middle_age,log_reg_uncalibrated,0.080130452105654,0.8328998718991613,0.37361234725407033,Global,Logistic Regression,uncalibrated,Training,0.05,44,7613,50736,7069
+age,middle_age,log_reg_sigmoid,0.08009882696071781,0.8328998718991613,0.37361234725407033,Global,Logistic Regression,sigmoid,Training,0.05,44,7613,50736,7069
+age,middle_age,log_reg_isotonic,0.07986193693221842,0.8323169534643231,0.36502177802984626,Global,Logistic Regression,isotonic,Training,0.05,44,7613,50736,7069
+age,middle_age,gb_uncalibrated,0.07989643931411944,0.8317257848344312,0.3762902362120599,Global,Gradient Boosting,uncalibrated,Training,0.05,44,7613,50736,7069
+age,middle_age,gb_sigmoid,0.07992708731667646,0.8317257848344312,0.3762902362120599,Global,Gradient Boosting,sigmoid,Training,0.05,44,7613,50736,7069
+age,middle_age,gb_isotonic,0.07977067178329869,0.8315533587688252,0.36777553209179503,Global,Gradient Boosting,isotonic,Training,0.05,44,7613,50736,7069
+age,older,log_reg_uncalibrated,0.13634006601100074,0.7634257598870746,0.4172889773299275,Global,Logistic Regression,uncalibrated,Training,0.05,44,7613,50736,7069
+age,older,log_reg_sigmoid,0.13642891124408357,0.7634257598870746,0.4172889773299275,Global,Logistic Regression,sigmoid,Training,0.05,44,7613,50736,7069
+age,older,log_reg_isotonic,0.13593213914596883,0.7627303473898911,0.40912581095124995,Global,Logistic Regression,isotonic,Training,0.05,44,7613,50736,7069
+age,older,gb_uncalibrated,0.134710816433199,0.7699159359049252,0.4344991206069985,Global,Gradient Boosting,uncalibrated,Training,0.05,44,7613,50736,7069
+age,older,gb_sigmoid,0.13471921586555288,0.7699159359049252,0.4344991206069985,Global,Gradient Boosting,sigmoid,Training,0.05,44,7613,50736,7069
+age,older,gb_isotonic,0.13435224322954226,0.7698425247267726,0.4251892972435411,Global,Gradient Boosting,isotonic,Training,0.05,44,7613,50736,7069
+age,younger_adult,log_reg_uncalibrated,0.028677088089671877,0.7520657446404125,0.17398906522877758,Demographic,Logistic Regression,uncalibrated,Training,0.05,44,1142,7753,255
+age,younger_adult,log_reg_sigmoid,0.02873294767631978,0.7520657446404125,0.17398906522877758,Demographic,Logistic Regression,sigmoid,Training,0.05,44,1142,7753,255
+age,younger_adult,log_reg_isotonic,0.028802097753282064,0.7480838252428789,0.15873473916772984,Demographic,Logistic Regression,isotonic,Training,0.05,44,1142,7753,255
+age,younger_adult,gb_uncalibrated,0.030465303361003757,0.7510567676929052,0.1262055593791358,Demographic,Gradient Boosting,uncalibrated,Training,0.05,44,1142,7753,255
+age,younger_adult,gb_sigmoid,0.02963165374010702,0.7510567676929052,0.1262055593791358,Demographic,Gradient Boosting,sigmoid,Training,0.05,44,1142,7753,255
+age,younger_adult,gb_isotonic,0.02957296127448274,0.7480510465760065,0.11695504425119224,Demographic,Gradient Boosting,isotonic,Training,0.05,44,1142,7753,255
+age,middle_age,log_reg_uncalibrated,0.07955537294487547,0.8317831447671964,0.3827980745184275,Demographic,Logistic Regression,uncalibrated,Training,0.05,44,2806,18464,1977
+age,middle_age,log_reg_sigmoid,0.07953441508254559,0.8317831447671964,0.3827980745184275,Demographic,Logistic Regression,sigmoid,Training,0.05,44,2806,18464,1977
+age,middle_age,log_reg_isotonic,0.07949276725656215,0.8313040463051532,0.3699359584590748,Demographic,Logistic Regression,isotonic,Training,0.05,44,2806,18464,1977
+age,middle_age,gb_uncalibrated,0.08221310379986531,0.8241715870749674,0.3578897785153249,Demographic,Gradient Boosting,uncalibrated,Training,0.05,44,2806,18464,1977
+age,middle_age,gb_sigmoid,0.08174207156845924,0.8241715870749674,0.3578897785153249,Demographic,Gradient Boosting,sigmoid,Training,0.05,44,2806,18464,1977
+age,middle_age,gb_isotonic,0.08108165827852795,0.8235401912166376,0.34174512543677876,Demographic,Gradient Boosting,isotonic,Training,0.05,44,2806,18464,1977
+age,older,log_reg_uncalibrated,0.13558196970235312,0.7679569736015575,0.422910372552464,Demographic,Logistic Regression,uncalibrated,Training,0.05,44,3665,24519,4837
+age,older,log_reg_sigmoid,0.13554566014486052,0.7679569736015575,0.422910372552464,Demographic,Logistic Regression,sigmoid,Training,0.05,44,3665,24519,4837
+age,older,log_reg_isotonic,0.1351038240801379,0.767345791437289,0.4146629813123987,Demographic,Logistic Regression,isotonic,Training,0.05,44,3665,24519,4837
+age,older,gb_uncalibrated,0.13677055418526238,0.7645788373793179,0.41614973687358436,Demographic,Gradient Boosting,uncalibrated,Training,0.05,44,3665,24519,4837
+age,older,gb_sigmoid,0.1364362925918667,0.7645788373793179,0.41614973687358436,Demographic,Gradient Boosting,sigmoid,Training,0.05,44,3665,24519,4837
+age,older,gb_isotonic,0.13565991073733136,0.7641692212302873,0.4066660920215671,Demographic,Gradient Boosting,isotonic,Training,0.05,44,3665,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.028951256964342732,0.803502910139626,0.16777514314607586,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.05,44,7613,7753,255
+age,younger_adult,log_reg_sigmoid,0.028904174404602793,0.803502910139626,0.16777514314607586,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.05,44,7613,7753,255
+age,younger_adult,log_reg_isotonic,0.02894666104718997,0.7997567767827876,0.15296532501236057,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.05,44,7613,7753,255
+age,younger_adult,gb_uncalibrated,0.02822584609248493,0.8073900743993103,0.19469154688682222,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.05,44,7613,7753,255
+age,younger_adult,gb_sigmoid,0.0283558931229994,0.8073900743993103,0.19469154688682222,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.05,44,7613,7753,255
+age,younger_adult,gb_isotonic,0.028816608441740346,0.8049531595604904,0.16737857643600354,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.05,44,7613,7753,255
+age,middle_age,log_reg_uncalibrated,0.080130452105654,0.8328998718991613,0.37361234725407033,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.05,44,7613,18464,1977
+age,middle_age,log_reg_sigmoid,0.08014539163937898,0.8328998718991613,0.37361234725407033,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.05,44,7613,18464,1977
+age,middle_age,log_reg_isotonic,0.07985522511015661,0.8315480142081608,0.36060860380179177,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.05,44,7613,18464,1977
+age,middle_age,gb_uncalibrated,0.07989643931411944,0.8317257848344312,0.3762902362120599,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.05,44,7613,18464,1977
+age,middle_age,gb_sigmoid,0.07994055729043312,0.8317257848344312,0.3762902362120599,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.05,44,7613,18464,1977
+age,middle_age,gb_isotonic,0.07973169356571129,0.8313420152685217,0.36247821229162064,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.05,44,7613,18464,1977
+age,older,log_reg_uncalibrated,0.13634006601100074,0.7634257598870746,0.4172889773299275,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.05,44,7613,24519,4837
+age,older,log_reg_sigmoid,0.1361736095020373,0.7634257598870746,0.4172889773299275,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.05,44,7613,24519,4837
+age,older,log_reg_isotonic,0.13588585997977676,0.76293130239152,0.4091798325073031,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.05,44,7613,24519,4837
+age,older,gb_uncalibrated,0.134710816433199,0.7699159359049252,0.4344991206069985,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.05,44,7613,24519,4837
+age,older,gb_sigmoid,0.13457709687423164,0.7699159359049252,0.4344991206069985,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.05,44,7613,24519,4837
+age,older,gb_isotonic,0.134422746447931,0.7696570136208418,0.42151009761114316,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.05,44,7613,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.02916437848608644,0.8051528615225277,0.16522402986233217,Global,Logistic Regression,uncalibrated,Training,0.1,42,15223,50736,7069
+age,younger_adult,log_reg_sigmoid,0.029157684191396766,0.8051528615225277,0.16522402986233217,Global,Logistic Regression,sigmoid,Training,0.1,42,15223,50736,7069
+age,younger_adult,log_reg_isotonic,0.029196053486378434,0.8042623284973323,0.16262636449809476,Global,Logistic Regression,isotonic,Training,0.1,42,15223,50736,7069
+age,younger_adult,gb_uncalibrated,0.02813125799501055,0.8067904176112339,0.20955925143494233,Global,Gradient Boosting,uncalibrated,Training,0.1,42,15223,50736,7069
+age,younger_adult,gb_sigmoid,0.028135411726206885,0.8067904176112339,0.20955925143494233,Global,Gradient Boosting,sigmoid,Training,0.1,42,15223,50736,7069
+age,younger_adult,gb_isotonic,0.028187766596183012,0.806897843494261,0.19718495328340846,Global,Gradient Boosting,isotonic,Training,0.1,42,15223,50736,7069
+age,middle_age,log_reg_uncalibrated,0.0798166081089771,0.8351763536402149,0.37799851573179255,Global,Logistic Regression,uncalibrated,Training,0.1,42,15223,50736,7069
+age,middle_age,log_reg_sigmoid,0.07977679719029304,0.8351763536402149,0.37799851573179255,Global,Logistic Regression,sigmoid,Training,0.1,42,15223,50736,7069
+age,middle_age,log_reg_isotonic,0.07940610679024213,0.8346506144769364,0.3707418881915914,Global,Logistic Regression,isotonic,Training,0.1,42,15223,50736,7069
+age,middle_age,gb_uncalibrated,0.07847311510494165,0.8371487976274126,0.3969668321810035,Global,Gradient Boosting,uncalibrated,Training,0.1,42,15223,50736,7069
+age,middle_age,gb_sigmoid,0.07846181967337078,0.8371487976274126,0.3969668321810035,Global,Gradient Boosting,sigmoid,Training,0.1,42,15223,50736,7069
+age,middle_age,gb_isotonic,0.07855680758192979,0.8365598270421881,0.3866168343792286,Global,Gradient Boosting,isotonic,Training,0.1,42,15223,50736,7069
+age,older,log_reg_uncalibrated,0.13642617312635005,0.7656591515785284,0.4198918737015963,Global,Logistic Regression,uncalibrated,Training,0.1,42,15223,50736,7069
+age,older,log_reg_sigmoid,0.13625778958054688,0.7656591515785284,0.4198918737015963,Global,Logistic Regression,sigmoid,Training,0.1,42,15223,50736,7069
+age,older,log_reg_isotonic,0.13554151852485533,0.765453434884638,0.4136968554754628,Global,Logistic Regression,isotonic,Training,0.1,42,15223,50736,7069
+age,older,gb_uncalibrated,0.13392897049432348,0.7730409176008537,0.43995443115732513,Global,Gradient Boosting,uncalibrated,Training,0.1,42,15223,50736,7069
+age,older,gb_sigmoid,0.13389290322637443,0.7730409176008537,0.43995443115732513,Global,Gradient Boosting,sigmoid,Training,0.1,42,15223,50736,7069
+age,older,gb_isotonic,0.1336948663124554,0.7726694950697311,0.43044955713461164,Global,Gradient Boosting,isotonic,Training,0.1,42,15223,50736,7069
+age,younger_adult,log_reg_uncalibrated,0.028707634689770816,0.7973361135519129,0.19158557099456944,Demographic,Logistic Regression,uncalibrated,Training,0.1,42,2284,7753,255
+age,younger_adult,log_reg_sigmoid,0.028309113678090105,0.7973361135519129,0.19158557099456944,Demographic,Logistic Regression,sigmoid,Training,0.1,42,2284,7753,255
+age,younger_adult,log_reg_isotonic,0.02849991575587773,0.7953558964414487,0.17298089003311803,Demographic,Logistic Regression,isotonic,Training,0.1,42,2284,7753,255
+age,younger_adult,gb_uncalibrated,0.029633246242346586,0.773036929713173,0.16076191739763376,Demographic,Gradient Boosting,uncalibrated,Training,0.1,42,2284,7753,255
+age,younger_adult,gb_sigmoid,0.028967651972527365,0.773036929713173,0.16076191739763376,Demographic,Gradient Boosting,sigmoid,Training,0.1,42,2284,7753,255
+age,younger_adult,gb_isotonic,0.029259106968278603,0.7691310347867045,0.13960027430217456,Demographic,Gradient Boosting,isotonic,Training,0.1,42,2284,7753,255
+age,middle_age,log_reg_uncalibrated,0.079587161754393,0.8329419358498557,0.38535626155815994,Demographic,Logistic Regression,uncalibrated,Training,0.1,42,5611,18464,1977
+age,middle_age,log_reg_sigmoid,0.07936679896118971,0.8329419358498557,0.38535626155815994,Demographic,Logistic Regression,sigmoid,Training,0.1,42,5611,18464,1977
+age,middle_age,log_reg_isotonic,0.07957854767261778,0.8326633863810838,0.371725793393805,Demographic,Logistic Regression,isotonic,Training,0.1,42,5611,18464,1977
+age,middle_age,gb_uncalibrated,0.0795861019232126,0.8330999993496196,0.37954062797620086,Demographic,Gradient Boosting,uncalibrated,Training,0.1,42,5611,18464,1977
+age,middle_age,gb_sigmoid,0.07933171725183058,0.8330999993496196,0.37954062797620086,Demographic,Gradient Boosting,sigmoid,Training,0.1,42,5611,18464,1977
+age,middle_age,gb_isotonic,0.07945485786648115,0.832310314165019,0.37019903235970875,Demographic,Gradient Boosting,isotonic,Training,0.1,42,5611,18464,1977
+age,older,log_reg_uncalibrated,0.13539465491840866,0.7689254828450767,0.42617971268222876,Demographic,Logistic Regression,uncalibrated,Training,0.1,42,7328,24519,4837
+age,older,log_reg_sigmoid,0.13529700358086846,0.7689254828450767,0.42617971268222876,Demographic,Logistic Regression,sigmoid,Training,0.1,42,7328,24519,4837
+age,older,log_reg_isotonic,0.13486613178797804,0.7683294074655496,0.4187597988063836,Demographic,Logistic Regression,isotonic,Training,0.1,42,7328,24519,4837
+age,older,gb_uncalibrated,0.13414382452744786,0.771743256379751,0.4393051424337644,Demographic,Gradient Boosting,uncalibrated,Training,0.1,42,7328,24519,4837
+age,older,gb_sigmoid,0.13410475774593789,0.771743256379751,0.4393051424337644,Demographic,Gradient Boosting,sigmoid,Training,0.1,42,7328,24519,4837
+age,older,gb_isotonic,0.1340252657680454,0.7714454399190529,0.4275686175983935,Demographic,Gradient Boosting,isotonic,Training,0.1,42,7328,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.02916437848608644,0.8051528615225277,0.16522402986233217,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.1,42,15223,7753,255
+age,younger_adult,log_reg_sigmoid,0.028938497804615413,0.8051528615225277,0.16522402986233217,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.1,42,15223,7753,255
+age,younger_adult,log_reg_isotonic,0.028885622780024975,0.8047088345393496,0.16074198539501183,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.1,42,15223,7753,255
+age,younger_adult,gb_uncalibrated,0.02813125799501055,0.8067904176112339,0.20955925143494233,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.1,42,15223,7753,255
+age,younger_adult,gb_sigmoid,0.028294165896637066,0.8067904176112339,0.20955925143494233,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.1,42,15223,7753,255
+age,younger_adult,gb_isotonic,0.028354305507616997,0.8046052649700721,0.18645475906277065,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.1,42,15223,7753,255
+age,middle_age,log_reg_uncalibrated,0.0798166081089771,0.8351763536402149,0.37799851573179255,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.1,42,15223,18464,1977
+age,middle_age,log_reg_sigmoid,0.0798283271205018,0.8351763536402149,0.37799851573179255,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.1,42,15223,18464,1977
+age,middle_age,log_reg_isotonic,0.07944575446729442,0.8342340699573182,0.36775485789695067,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.1,42,15223,18464,1977
+age,middle_age,gb_uncalibrated,0.07847311510494165,0.8371487976274126,0.3969668321810035,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.1,42,15223,18464,1977
+age,middle_age,gb_sigmoid,0.0784523040243261,0.8371487976274126,0.3969668321810035,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.1,42,15223,18464,1977
+age,middle_age,gb_isotonic,0.07878790399734588,0.8361182007251982,0.38126287627806965,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.1,42,15223,18464,1977
+age,older,log_reg_uncalibrated,0.13642617312635005,0.7656591515785284,0.4198918737015963,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.1,42,15223,24519,4837
+age,older,log_reg_sigmoid,0.13594500210678173,0.7656591515785284,0.4198918737015963,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.1,42,15223,24519,4837
+age,older,log_reg_isotonic,0.13565418240330698,0.7648915762672033,0.41039030426982065,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.1,42,15223,24519,4837
+age,older,gb_uncalibrated,0.13392897049432348,0.7730409176008537,0.43995443115732513,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.1,42,15223,24519,4837
+age,older,gb_sigmoid,0.13379894111934645,0.7730409176008537,0.43995443115732513,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.1,42,15223,24519,4837
+age,older,gb_isotonic,0.133792331364965,0.7725358621796018,0.4307178943516845,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.1,42,15223,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.028860824213624202,0.807071653063979,0.17121182651265482,Global,Logistic Regression,uncalibrated,Training,0.1,43,15223,50736,7069
+age,younger_adult,log_reg_sigmoid,0.02889402710276272,0.807071653063979,0.17121182651265482,Global,Logistic Regression,sigmoid,Training,0.1,43,15223,50736,7069
+age,younger_adult,log_reg_isotonic,0.028984237915786335,0.8065262601193803,0.16504039011281685,Global,Logistic Regression,isotonic,Training,0.1,43,15223,50736,7069
+age,younger_adult,gb_uncalibrated,0.028564121677217166,0.8071923005941477,0.17784309693434502,Global,Gradient Boosting,uncalibrated,Training,0.1,43,15223,50736,7069
+age,younger_adult,gb_sigmoid,0.02855989495009981,0.8071923005941477,0.17784309693434502,Global,Gradient Boosting,sigmoid,Training,0.1,43,15223,50736,7069
+age,younger_adult,gb_isotonic,0.02854647554309617,0.8064202114912642,0.17095254744549412,Global,Gradient Boosting,isotonic,Training,0.1,43,15223,50736,7069
+age,middle_age,log_reg_uncalibrated,0.07959733323552025,0.8356689565273737,0.38039333511166307,Global,Logistic Regression,uncalibrated,Training,0.1,43,15223,50736,7069
+age,middle_age,log_reg_sigmoid,0.07957241570742542,0.8356689565273737,0.38039333511166307,Global,Logistic Regression,sigmoid,Training,0.1,43,15223,50736,7069
+age,middle_age,log_reg_isotonic,0.07932170687158202,0.8353545759194992,0.37372119586800967,Global,Logistic Regression,isotonic,Training,0.1,43,15223,50736,7069
+age,middle_age,gb_uncalibrated,0.07905702538706545,0.8366546591200065,0.3836376716943849,Global,Gradient Boosting,uncalibrated,Training,0.1,43,15223,50736,7069
+age,middle_age,gb_sigmoid,0.07901476574242142,0.8366546591200065,0.3836376716943849,Global,Gradient Boosting,sigmoid,Training,0.1,43,15223,50736,7069
+age,middle_age,gb_isotonic,0.0789821560841998,0.8363420098486855,0.3763749455014041,Global,Gradient Boosting,isotonic,Training,0.1,43,15223,50736,7069
+age,older,log_reg_uncalibrated,0.13657459702278357,0.7640540925712587,0.41901487400098264,Global,Logistic Regression,uncalibrated,Training,0.1,43,15223,50736,7069
+age,older,log_reg_sigmoid,0.13651405483619383,0.7640540925712587,0.41901487400098264,Global,Logistic Regression,sigmoid,Training,0.1,43,15223,50736,7069
+age,older,log_reg_isotonic,0.1359022152271914,0.7635847551093274,0.41096181640703555,Global,Logistic Regression,isotonic,Training,0.1,43,15223,50736,7069
+age,older,gb_uncalibrated,0.13433638306150392,0.7717190792033343,0.4351742825555885,Global,Gradient Boosting,uncalibrated,Training,0.1,43,15223,50736,7069
+age,older,gb_sigmoid,0.13421053807856986,0.7717190792033343,0.4351742825555885,Global,Gradient Boosting,sigmoid,Training,0.1,43,15223,50736,7069
+age,older,gb_isotonic,0.13407318011110414,0.7711796121277182,0.4268628614366638,Global,Gradient Boosting,isotonic,Training,0.1,43,15223,50736,7069
+age,younger_adult,log_reg_uncalibrated,0.028514735293376038,0.7938907726675499,0.1851475484294207,Demographic,Logistic Regression,uncalibrated,Training,0.1,43,2284,7753,255
+age,younger_adult,log_reg_sigmoid,0.02855940195564473,0.7938907726675499,0.1851475484294207,Demographic,Logistic Regression,sigmoid,Training,0.1,43,2284,7753,255
+age,younger_adult,log_reg_isotonic,0.028604371100921643,0.7917257279480829,0.16816824344365816,Demographic,Logistic Regression,isotonic,Training,0.1,43,2284,7753,255
+age,younger_adult,gb_uncalibrated,0.03025470344518008,0.7836729184857909,0.13951318102390975,Demographic,Gradient Boosting,uncalibrated,Training,0.1,43,2284,7753,255
+age,younger_adult,gb_sigmoid,0.029618823295008995,0.7836729184857909,0.13951318102390975,Demographic,Gradient Boosting,sigmoid,Training,0.1,43,2284,7753,255
+age,younger_adult,gb_isotonic,0.029351798972125632,0.7804644654460515,0.12803256515948566,Demographic,Gradient Boosting,isotonic,Training,0.1,43,2284,7753,255
+age,middle_age,log_reg_uncalibrated,0.07947383704966579,0.8342027402932541,0.3830413079705845,Demographic,Logistic Regression,uncalibrated,Training,0.1,43,5611,18464,1977
+age,middle_age,log_reg_sigmoid,0.07946839941094073,0.8342027402932541,0.3830413079705845,Demographic,Logistic Regression,sigmoid,Training,0.1,43,5611,18464,1977
+age,middle_age,log_reg_isotonic,0.07924846936336773,0.8340888032929479,0.37532816244731343,Demographic,Logistic Regression,isotonic,Training,0.1,43,5611,18464,1977
+age,middle_age,gb_uncalibrated,0.0804026222125643,0.828858209738988,0.37050784195361536,Demographic,Gradient Boosting,uncalibrated,Training,0.1,43,5611,18464,1977
+age,middle_age,gb_sigmoid,0.08020364699962582,0.828858209738988,0.37050784195361536,Demographic,Gradient Boosting,sigmoid,Training,0.1,43,5611,18464,1977
+age,middle_age,gb_isotonic,0.08010870995638746,0.8282166366327449,0.3623861364657182,Demographic,Gradient Boosting,isotonic,Training,0.1,43,5611,18464,1977
+age,older,log_reg_uncalibrated,0.13546394542626972,0.7683922681242333,0.4259273606905404,Demographic,Logistic Regression,uncalibrated,Training,0.1,43,7328,24519,4837
+age,older,log_reg_sigmoid,0.1353119698899172,0.7683922681242333,0.4259273606905404,Demographic,Logistic Regression,sigmoid,Training,0.1,43,7328,24519,4837
+age,older,log_reg_isotonic,0.13486559383107627,0.7682055455258023,0.418065101264754,Demographic,Logistic Regression,isotonic,Training,0.1,43,7328,24519,4837
+age,older,gb_uncalibrated,0.13486618186845561,0.7698655272822001,0.4320620436268796,Demographic,Gradient Boosting,uncalibrated,Training,0.1,43,7328,24519,4837
+age,older,gb_sigmoid,0.13463146981249802,0.7698655272822001,0.4320620436268796,Demographic,Gradient Boosting,sigmoid,Training,0.1,43,7328,24519,4837
+age,older,gb_isotonic,0.13451115212488368,0.7693232527043989,0.4224276298437168,Demographic,Gradient Boosting,isotonic,Training,0.1,43,7328,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.028860824213624202,0.807071653063979,0.17121182651265482,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.1,43,15223,7753,255
+age,younger_adult,log_reg_sigmoid,0.02880941708287089,0.807071653063979,0.17121182651265482,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.1,43,15223,7753,255
+age,younger_adult,log_reg_isotonic,0.028683804507009747,0.8058332254483653,0.15825250248009629,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.1,43,15223,7753,255
+age,younger_adult,gb_uncalibrated,0.028564121677217166,0.8071923005941477,0.17784309693434502,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.1,43,15223,7753,255
+age,younger_adult,gb_sigmoid,0.028842578171301255,0.8071923005941477,0.17784309693434502,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.1,43,15223,7753,255
+age,younger_adult,gb_isotonic,0.02866392085436593,0.8055646607407978,0.16749830072119082,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.1,43,15223,7753,255
+age,middle_age,log_reg_uncalibrated,0.07959733323552025,0.8356689565273737,0.38039333511166307,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.1,43,15223,18464,1977
+age,middle_age,log_reg_sigmoid,0.07962891995581568,0.8356689565273737,0.38039333511166307,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.1,43,15223,18464,1977
+age,middle_age,log_reg_isotonic,0.07950179577423828,0.8346170717131042,0.36871107105068135,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.1,43,15223,18464,1977
+age,middle_age,gb_uncalibrated,0.07905702538706545,0.8366546591200065,0.3836376716943849,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.1,43,15223,18464,1977
+age,middle_age,gb_sigmoid,0.0790321654922924,0.8366546591200065,0.3836376716943849,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.1,43,15223,18464,1977
+age,middle_age,gb_isotonic,0.07915128253106049,0.8361872885812242,0.3745169749907087,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.1,43,15223,18464,1977
+age,older,log_reg_uncalibrated,0.13657459702278357,0.7640540925712587,0.41901487400098264,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.1,43,15223,24519,4837
+age,older,log_reg_sigmoid,0.13614267012013437,0.7640540925712587,0.41901487400098264,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.1,43,15223,24519,4837
+age,older,log_reg_isotonic,0.13590961122629924,0.7633066701743062,0.4089605224173576,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.1,43,15223,24519,4837
+age,older,gb_uncalibrated,0.13433638306150392,0.7717190792033343,0.4351742825555885,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.1,43,15223,24519,4837
+age,older,gb_sigmoid,0.1340720802373594,0.7717190792033343,0.4351742825555885,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.1,43,15223,24519,4837
+age,older,gb_isotonic,0.1340406945417903,0.7712735607374285,0.42796484578169885,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.1,43,15223,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.02897100235458432,0.8030979971959089,0.17053119378017145,Global,Logistic Regression,uncalibrated,Training,0.1,44,15223,50736,7069
+age,younger_adult,log_reg_sigmoid,0.029039443644470284,0.8030979971959089,0.17053119378017145,Global,Logistic Regression,sigmoid,Training,0.1,44,15223,50736,7069
+age,younger_adult,log_reg_isotonic,0.029136476122633505,0.8028806663710158,0.16390674610160805,Global,Logistic Regression,isotonic,Training,0.1,44,15223,50736,7069
+age,younger_adult,gb_uncalibrated,0.027814718060382427,0.8149757189959261,0.21903518906704325,Global,Gradient Boosting,uncalibrated,Training,0.1,44,15223,50736,7069
+age,younger_adult,gb_sigmoid,0.02779958160465534,0.8149757189959261,0.21903518906704325,Global,Gradient Boosting,sigmoid,Training,0.1,44,15223,50736,7069
+age,younger_adult,gb_isotonic,0.027837119972547182,0.8138645497340522,0.2086673332326071,Global,Gradient Boosting,isotonic,Training,0.1,44,15223,50736,7069
+age,middle_age,log_reg_uncalibrated,0.08008340186505612,0.8335672946128996,0.37427351673715537,Global,Logistic Regression,uncalibrated,Training,0.1,44,15223,50736,7069
+age,middle_age,log_reg_sigmoid,0.08004865319916761,0.8335672946128996,0.37427351673715537,Global,Logistic Regression,sigmoid,Training,0.1,44,15223,50736,7069
+age,middle_age,log_reg_isotonic,0.07971209617860178,0.8327770975548833,0.36529728330870487,Global,Logistic Regression,isotonic,Training,0.1,44,15223,50736,7069
+age,middle_age,gb_uncalibrated,0.07911988816227253,0.8365217677482171,0.3848303818839216,Global,Gradient Boosting,uncalibrated,Training,0.1,44,15223,50736,7069
+age,middle_age,gb_sigmoid,0.0791518772747835,0.8365217677482171,0.3848303818839216,Global,Gradient Boosting,sigmoid,Training,0.1,44,15223,50736,7069
+age,middle_age,gb_isotonic,0.07907952158155226,0.8359093112062701,0.3748925747500899,Global,Gradient Boosting,isotonic,Training,0.1,44,15223,50736,7069
+age,older,log_reg_uncalibrated,0.13627104538812526,0.7635419788893534,0.41867726891064916,Global,Logistic Regression,uncalibrated,Training,0.1,44,15223,50736,7069
+age,older,log_reg_sigmoid,0.1363272323733968,0.7635419788893534,0.41867726891064916,Global,Logistic Regression,sigmoid,Training,0.1,44,15223,50736,7069
+age,older,log_reg_isotonic,0.13593655920981185,0.7629787770954511,0.4091579309716248,Global,Logistic Regression,isotonic,Training,0.1,44,15223,50736,7069
+age,older,gb_uncalibrated,0.13422255960986793,0.7717102300407243,0.4353257138617846,Global,Gradient Boosting,uncalibrated,Training,0.1,44,15223,50736,7069
+age,older,gb_sigmoid,0.1342273921652637,0.7717102300407243,0.4353257138617846,Global,Gradient Boosting,sigmoid,Training,0.1,44,15223,50736,7069
+age,older,gb_isotonic,0.13426112809950916,0.7710584523429823,0.4249503049264857,Global,Gradient Boosting,isotonic,Training,0.1,44,15223,50736,7069
+age,younger_adult,log_reg_uncalibrated,0.028302842281519164,0.7607832173225613,0.20263734710254572,Demographic,Logistic Regression,uncalibrated,Training,0.1,44,2284,7753,255
+age,younger_adult,log_reg_sigmoid,0.02830940709332644,0.7607832173225613,0.20263734710254572,Demographic,Logistic Regression,sigmoid,Training,0.1,44,2284,7753,255
+age,younger_adult,log_reg_isotonic,0.028433861662744638,0.7647505378180426,0.1802486994960079,Demographic,Logistic Regression,isotonic,Training,0.1,44,2284,7753,255
+age,younger_adult,gb_uncalibrated,0.02951520148477858,0.7901931186835647,0.16361487851417872,Demographic,Gradient Boosting,uncalibrated,Training,0.1,44,2284,7753,255
+age,younger_adult,gb_sigmoid,0.028976134980093254,0.7901931186835647,0.16361487851417872,Demographic,Gradient Boosting,sigmoid,Training,0.1,44,2284,7753,255
+age,younger_adult,gb_isotonic,0.028896045164322596,0.7873163086262984,0.1449177657643688,Demographic,Gradient Boosting,isotonic,Training,0.1,44,2284,7753,255
+age,middle_age,log_reg_uncalibrated,0.07956196476736989,0.8323305783302424,0.383264636531107,Demographic,Logistic Regression,uncalibrated,Training,0.1,44,5611,18464,1977
+age,middle_age,log_reg_sigmoid,0.07947304592121382,0.8323305783302424,0.383264636531107,Demographic,Logistic Regression,sigmoid,Training,0.1,44,5611,18464,1977
+age,middle_age,log_reg_isotonic,0.07950313902776772,0.8318673931093888,0.36929217787904256,Demographic,Logistic Regression,isotonic,Training,0.1,44,5611,18464,1977
+age,middle_age,gb_uncalibrated,0.08003852391561625,0.8330129658138413,0.3778867074379401,Demographic,Gradient Boosting,uncalibrated,Training,0.1,44,5611,18464,1977
+age,middle_age,gb_sigmoid,0.07980639613642239,0.8330129658138413,0.3778867074379401,Demographic,Gradient Boosting,sigmoid,Training,0.1,44,5611,18464,1977
+age,middle_age,gb_isotonic,0.07978203449474522,0.8322346773402913,0.3661586986844863,Demographic,Gradient Boosting,isotonic,Training,0.1,44,5611,18464,1977
+age,older,log_reg_uncalibrated,0.1354649454213708,0.7673803663797727,0.4243520045095336,Demographic,Logistic Regression,uncalibrated,Training,0.1,44,7328,24519,4837
+age,older,log_reg_sigmoid,0.13544493178028486,0.7673803663797727,0.4243520045095336,Demographic,Logistic Regression,sigmoid,Training,0.1,44,7328,24519,4837
+age,older,log_reg_isotonic,0.13508920184336098,0.7667371481399123,0.4174651090614137,Demographic,Logistic Regression,isotonic,Training,0.1,44,7328,24519,4837
+age,older,gb_uncalibrated,0.13506608143155446,0.7672690249516467,0.42817399108855914,Demographic,Gradient Boosting,uncalibrated,Training,0.1,44,7328,24519,4837
+age,older,gb_sigmoid,0.13505012137785047,0.7672690249516467,0.42817399108855914,Demographic,Gradient Boosting,sigmoid,Training,0.1,44,7328,24519,4837
+age,older,gb_isotonic,0.13511392491051216,0.7669038231711446,0.4172516378009319,Demographic,Gradient Boosting,isotonic,Training,0.1,44,7328,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.02897100235458432,0.8030979971959089,0.17053119378017145,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.1,44,15223,7753,255
+age,younger_adult,log_reg_sigmoid,0.02883485834744172,0.8030979971959089,0.17053119378017145,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.1,44,15223,7753,255
+age,younger_adult,log_reg_isotonic,0.028851781645862003,0.8009651802413502,0.15593520547939574,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.1,44,15223,7753,255
+age,younger_adult,gb_uncalibrated,0.027814718060382427,0.8149757189959261,0.21903518906704325,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.1,44,15223,7753,255
+age,younger_adult,gb_sigmoid,0.027841153093601863,0.8149757189959261,0.21903518906704325,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.1,44,15223,7753,255
+age,younger_adult,gb_isotonic,0.02836204051607944,0.8132315633771394,0.18790997001221088,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.1,44,15223,7753,255
+age,middle_age,log_reg_uncalibrated,0.08008340186505612,0.8335672946128996,0.37427351673715537,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.1,44,15223,18464,1977
+age,middle_age,log_reg_sigmoid,0.08009956921729662,0.8335672946128996,0.37427351673715537,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.1,44,15223,18464,1977
+age,middle_age,log_reg_isotonic,0.07970143657958983,0.8326002452897409,0.36379297330134003,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.1,44,15223,18464,1977
+age,middle_age,gb_uncalibrated,0.07911988816227253,0.8365217677482171,0.3848303818839216,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.1,44,15223,18464,1977
+age,middle_age,gb_sigmoid,0.07912757889255,0.8365217677482171,0.3848303818839216,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.1,44,15223,18464,1977
+age,middle_age,gb_isotonic,0.07913457721447884,0.836145917165151,0.3736732042796344,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.1,44,15223,18464,1977
+age,older,log_reg_uncalibrated,0.13627104538812526,0.7635419788893534,0.41867726891064916,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.1,44,15223,24519,4837
+age,older,log_reg_sigmoid,0.1360659587929589,0.7635419788893534,0.41867726891064916,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.1,44,15223,24519,4837
+age,older,log_reg_isotonic,0.13595757332806485,0.7630664628156711,0.41039091832687463,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.1,44,15223,24519,4837
+age,older,gb_uncalibrated,0.13422255960986793,0.7717102300407243,0.4353257138617846,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.1,44,15223,24519,4837
+age,older,gb_sigmoid,0.13417231248056696,0.7717102300407243,0.4353257138617846,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.1,44,15223,24519,4837
+age,older,gb_isotonic,0.1343329619740227,0.770706339948841,0.42312136167249537,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.1,44,15223,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.028943219419748405,0.8057213923496245,0.16967554974494847,Global,Logistic Regression,uncalibrated,Training,0.25,42,38055,50736,7069
+age,younger_adult,log_reg_sigmoid,0.02894343448444931,0.8057213923496245,0.16967554974494847,Global,Logistic Regression,sigmoid,Training,0.25,42,38055,50736,7069
+age,younger_adult,log_reg_isotonic,0.029047787333209427,0.8053090422293901,0.1633446295000586,Global,Logistic Regression,isotonic,Training,0.25,42,38055,50736,7069
+age,younger_adult,gb_uncalibrated,0.027962806988012193,0.8133208094953464,0.21213008793587176,Global,Gradient Boosting,uncalibrated,Training,0.25,42,38055,50736,7069
+age,younger_adult,gb_sigmoid,0.027957500679457768,0.8133208094953464,0.21213008793587176,Global,Gradient Boosting,sigmoid,Training,0.25,42,38055,50736,7069
+age,younger_adult,gb_isotonic,0.027993384930826107,0.8125421095688916,0.20369323012134574,Global,Gradient Boosting,isotonic,Training,0.25,42,38055,50736,7069
+age,middle_age,log_reg_uncalibrated,0.0795892172412304,0.8355204831266048,0.3802405535748371,Global,Logistic Regression,uncalibrated,Training,0.25,42,38055,50736,7069
+age,middle_age,log_reg_sigmoid,0.07958835005800421,0.8355204831266048,0.3802405535748371,Global,Logistic Regression,sigmoid,Training,0.25,42,38055,50736,7069
+age,middle_age,log_reg_isotonic,0.07932094185246656,0.8349730947288599,0.37219757515738777,Global,Logistic Regression,isotonic,Training,0.25,42,38055,50736,7069
+age,middle_age,gb_uncalibrated,0.07821662069979844,0.8389394061112146,0.397854938183107,Global,Gradient Boosting,uncalibrated,Training,0.25,42,38055,50736,7069
+age,middle_age,gb_sigmoid,0.07823104990444697,0.8389394061112146,0.397854938183107,Global,Gradient Boosting,sigmoid,Training,0.25,42,38055,50736,7069
+age,middle_age,gb_isotonic,0.07825799194195572,0.8388353603119129,0.3913500905208426,Global,Gradient Boosting,isotonic,Training,0.25,42,38055,50736,7069
+age,older,log_reg_uncalibrated,0.13638867815889144,0.764538405133964,0.4192991204349264,Global,Logistic Regression,uncalibrated,Training,0.25,42,38055,50736,7069
+age,older,log_reg_sigmoid,0.1363817120621264,0.764538405133964,0.4192991204349264,Global,Logistic Regression,sigmoid,Training,0.25,42,38055,50736,7069
+age,older,log_reg_isotonic,0.1357631610364322,0.7641344039893035,0.4122017122379515,Global,Logistic Regression,isotonic,Training,0.25,42,38055,50736,7069
+age,older,gb_uncalibrated,0.13325500149872305,0.7748963552364013,0.4432680417456971,Global,Gradient Boosting,uncalibrated,Training,0.25,42,38055,50736,7069
+age,older,gb_sigmoid,0.13330829745448358,0.7748963552364013,0.4432680417456971,Global,Gradient Boosting,sigmoid,Training,0.25,42,38055,50736,7069
+age,older,gb_isotonic,0.13324029317530817,0.7747120766924055,0.43345286290471985,Global,Gradient Boosting,isotonic,Training,0.25,42,38055,50736,7069
+age,younger_adult,log_reg_uncalibrated,0.027876514690172282,0.8191749692183528,0.21506454030868333,Demographic,Logistic Regression,uncalibrated,Training,0.25,42,5710,7753,255
+age,younger_adult,log_reg_sigmoid,0.027900627292624124,0.8191749692183528,0.21506454030868333,Demographic,Logistic Regression,sigmoid,Training,0.25,42,5710,7753,255
+age,younger_adult,log_reg_isotonic,0.028051322570867496,0.8178054269352497,0.19012236937977528,Demographic,Logistic Regression,isotonic,Training,0.25,42,5710,7753,255
+age,younger_adult,gb_uncalibrated,0.02878426206413588,0.804611600342661,0.17343008950876065,Demographic,Gradient Boosting,uncalibrated,Training,0.25,42,5710,7753,255
+age,younger_adult,gb_sigmoid,0.028692477475883552,0.804611600342661,0.17343008950876065,Demographic,Gradient Boosting,sigmoid,Training,0.25,42,5710,7753,255
+age,younger_adult,gb_isotonic,0.028785238028025028,0.804382976027501,0.16385274221343035,Demographic,Gradient Boosting,isotonic,Training,0.25,42,5710,7753,255
+age,middle_age,log_reg_uncalibrated,0.07924536642197108,0.8338350345195388,0.38759087472491427,Demographic,Logistic Regression,uncalibrated,Training,0.25,42,14025,18464,1977
+age,middle_age,log_reg_sigmoid,0.0791963052966502,0.8338350345195388,0.38759087472491427,Demographic,Logistic Regression,sigmoid,Training,0.25,42,14025,18464,1977
+age,middle_age,log_reg_isotonic,0.0795242061987092,0.8330042188004723,0.37623027478803456,Demographic,Logistic Regression,isotonic,Training,0.25,42,14025,18464,1977
+age,middle_age,gb_uncalibrated,0.07849690791451032,0.837126877401138,0.3940872516099317,Demographic,Gradient Boosting,uncalibrated,Training,0.25,42,14025,18464,1977
+age,middle_age,gb_sigmoid,0.07848541866253357,0.837126877401138,0.3940872516099317,Demographic,Gradient Boosting,sigmoid,Training,0.25,42,14025,18464,1977
+age,middle_age,gb_isotonic,0.07879689041944683,0.8362111057501572,0.37567344950878306,Demographic,Gradient Boosting,isotonic,Training,0.25,42,14025,18464,1977
+age,older,log_reg_uncalibrated,0.135111916748534,0.768625243399378,0.42763643831636877,Demographic,Logistic Regression,uncalibrated,Training,0.25,42,18320,24519,4837
+age,older,log_reg_sigmoid,0.13514668927163653,0.768625243399378,0.42763643831636877,Demographic,Logistic Regression,sigmoid,Training,0.25,42,18320,24519,4837
+age,older,log_reg_isotonic,0.1347550270034455,0.7680568163856489,0.41957710734921816,Demographic,Logistic Regression,isotonic,Training,0.25,42,18320,24519,4837
+age,older,gb_uncalibrated,0.13332904780768917,0.7745732185824493,0.4427371253384099,Demographic,Gradient Boosting,uncalibrated,Training,0.25,42,18320,24519,4837
+age,older,gb_sigmoid,0.1333834804983773,0.7745732185824493,0.4427371253384099,Demographic,Gradient Boosting,sigmoid,Training,0.25,42,18320,24519,4837
+age,older,gb_isotonic,0.1333626698179825,0.7744036886428034,0.43374737520875173,Demographic,Gradient Boosting,isotonic,Training,0.25,42,18320,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.028943219419748405,0.8057213923496245,0.16967554974494847,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.25,42,38055,7753,255
+age,younger_adult,log_reg_sigmoid,0.028827048536614833,0.8057213923496245,0.16967554974494847,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.25,42,38055,7753,255
+age,younger_adult,log_reg_isotonic,0.028846662815403896,0.8061789164309267,0.1585724619612404,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.25,42,38055,7753,255
+age,younger_adult,gb_uncalibrated,0.027962806988012193,0.8133208094953464,0.21213008793587176,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.25,42,38055,7753,255
+age,younger_adult,gb_sigmoid,0.02809956260635085,0.8133208094953464,0.21213008793587176,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.25,42,38055,7753,255
+age,younger_adult,gb_isotonic,0.028238088059482497,0.8122223109786498,0.19350865937514075,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.25,42,38055,7753,255
+age,middle_age,log_reg_uncalibrated,0.0795892172412304,0.8355204831266048,0.3802405535748371,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.25,42,38055,18464,1977
+age,middle_age,log_reg_sigmoid,0.07963089816805577,0.8355204831266048,0.3802405535748371,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.25,42,38055,18464,1977
+age,middle_age,log_reg_isotonic,0.07937892670786323,0.8339592541534612,0.36796586072822324,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.25,42,38055,18464,1977
+age,middle_age,gb_uncalibrated,0.07821662069979844,0.8389394061112146,0.397854938183107,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.25,42,38055,18464,1977
+age,middle_age,gb_sigmoid,0.07823599202452584,0.8389394061112146,0.397854938183107,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.25,42,38055,18464,1977
+age,middle_age,gb_isotonic,0.07855681935900297,0.8386428808524895,0.38565093058273425,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.25,42,38055,18464,1977
+age,older,log_reg_uncalibrated,0.13638867815889144,0.764538405133964,0.4192991204349264,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.25,42,38055,24519,4837
+age,older,log_reg_sigmoid,0.13606263921943168,0.764538405133964,0.4192991204349264,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.25,42,38055,24519,4837
+age,older,log_reg_isotonic,0.13580918492038432,0.764357302807262,0.41127470537176253,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.25,42,38055,24519,4837
+age,older,gb_uncalibrated,0.13325500149872305,0.7748963552364013,0.4432680417456971,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.25,42,38055,24519,4837
+age,older,gb_sigmoid,0.13325592630655592,0.7748963552364013,0.4432680417456971,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.25,42,38055,24519,4837
+age,older,gb_isotonic,0.13331768333086044,0.7742430236678439,0.43393346283819273,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.25,42,38055,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.02899445845310348,0.8059230224685368,0.1691025106692857,Global,Logistic Regression,uncalibrated,Training,0.25,43,38055,50736,7069
+age,younger_adult,log_reg_sigmoid,0.029008189879935375,0.8059230224685368,0.1691025106692857,Global,Logistic Regression,sigmoid,Training,0.25,43,38055,50736,7069
+age,younger_adult,log_reg_isotonic,0.029078282488966798,0.8050787652083374,0.16282499004767684,Global,Logistic Regression,isotonic,Training,0.25,43,38055,50736,7069
+age,younger_adult,gb_uncalibrated,0.02783831085234169,0.8152619125663493,0.21784823782721185,Global,Gradient Boosting,uncalibrated,Training,0.25,43,38055,50736,7069
+age,younger_adult,gb_sigmoid,0.0278395635608182,0.8152619125663493,0.21784823782721185,Global,Gradient Boosting,sigmoid,Training,0.25,43,38055,50736,7069
+age,younger_adult,gb_isotonic,0.027908509395410508,0.813153059847235,0.20710946818644999,Global,Gradient Boosting,isotonic,Training,0.25,43,38055,50736,7069
+age,middle_age,log_reg_uncalibrated,0.07973486115989675,0.8359279042553422,0.37846898294713976,Global,Logistic Regression,uncalibrated,Training,0.25,43,38055,50736,7069
+age,middle_age,log_reg_sigmoid,0.07971537274454023,0.8359279042553422,0.37846898294713976,Global,Logistic Regression,sigmoid,Training,0.25,43,38055,50736,7069
+age,middle_age,log_reg_isotonic,0.07937674834490481,0.8354649599160962,0.36930825282433544,Global,Logistic Regression,isotonic,Training,0.25,43,38055,50736,7069
+age,middle_age,gb_uncalibrated,0.0780362152785547,0.8392422244019331,0.40683692964357154,Global,Gradient Boosting,uncalibrated,Training,0.25,43,38055,50736,7069
+age,middle_age,gb_sigmoid,0.07803312109354102,0.8392422244019331,0.40683692964357154,Global,Gradient Boosting,sigmoid,Training,0.25,43,38055,50736,7069
+age,middle_age,gb_isotonic,0.07801963553599175,0.8392923879966768,0.39710039650339274,Global,Gradient Boosting,isotonic,Training,0.25,43,38055,50736,7069
+age,older,log_reg_uncalibrated,0.13641311903268993,0.7647983492856344,0.4196223440986274,Global,Logistic Regression,uncalibrated,Training,0.25,43,38055,50736,7069
+age,older,log_reg_sigmoid,0.13634752620106005,0.7647983492856344,0.4196223440986274,Global,Logistic Regression,sigmoid,Training,0.25,43,38055,50736,7069
+age,older,log_reg_isotonic,0.1356884299758696,0.7643246504507026,0.4111889907446525,Global,Logistic Regression,isotonic,Training,0.25,43,38055,50736,7069
+age,older,gb_uncalibrated,0.13360424325493966,0.7741324038678594,0.44157230395239155,Global,Gradient Boosting,uncalibrated,Training,0.25,43,38055,50736,7069
+age,older,gb_sigmoid,0.13359483451460005,0.7741324038678594,0.44157230395239155,Global,Gradient Boosting,sigmoid,Training,0.25,43,38055,50736,7069
+age,older,gb_isotonic,0.1334385844206028,0.7738446902011411,0.4325264524156451,Global,Gradient Boosting,isotonic,Training,0.25,43,38055,50736,7069
+age,younger_adult,log_reg_uncalibrated,0.02772426998088015,0.8164799568092859,0.22196125862551855,Demographic,Logistic Regression,uncalibrated,Training,0.25,43,5710,7753,255
+age,younger_adult,log_reg_sigmoid,0.027777063707304227,0.8164799568092859,0.22196125862551855,Demographic,Logistic Regression,sigmoid,Training,0.25,43,5710,7753,255
+age,younger_adult,log_reg_isotonic,0.027774049855353516,0.8141981208734,0.20038460887843926,Demographic,Logistic Regression,isotonic,Training,0.25,43,5710,7753,255
+age,younger_adult,gb_uncalibrated,0.029191194837707934,0.8031773270787598,0.17214158255432097,Demographic,Gradient Boosting,uncalibrated,Training,0.25,43,5710,7753,255
+age,younger_adult,gb_sigmoid,0.02901658502838391,0.8031773270787598,0.17214158255432097,Demographic,Gradient Boosting,sigmoid,Training,0.25,43,5710,7753,255
+age,younger_adult,gb_isotonic,0.028952974211007888,0.8035188862965892,0.1603244502721673,Demographic,Gradient Boosting,isotonic,Training,0.25,43,5710,7753,255
+age,middle_age,log_reg_uncalibrated,0.07928265437907807,0.8352410002416042,0.3860949755719062,Demographic,Logistic Regression,uncalibrated,Training,0.25,43,14025,18464,1977
+age,middle_age,log_reg_sigmoid,0.0792260519587026,0.8352410002416042,0.3860949755719062,Demographic,Logistic Regression,sigmoid,Training,0.25,43,14025,18464,1977
+age,middle_age,log_reg_isotonic,0.07920791626736552,0.8344845115535251,0.3710869946244264,Demographic,Logistic Regression,isotonic,Training,0.25,43,14025,18464,1977
+age,middle_age,gb_uncalibrated,0.07883405979160331,0.8358813689398101,0.39178184056781973,Demographic,Gradient Boosting,uncalibrated,Training,0.25,43,14025,18464,1977
+age,middle_age,gb_sigmoid,0.07875987845848463,0.8358813689398101,0.39178184056781973,Demographic,Gradient Boosting,sigmoid,Training,0.25,43,14025,18464,1977
+age,middle_age,gb_isotonic,0.07903521135613815,0.8350588636361993,0.3762927862542131,Demographic,Gradient Boosting,isotonic,Training,0.25,43,14025,18464,1977
+age,older,log_reg_uncalibrated,0.13544617761924763,0.7685920063660033,0.42588190136131016,Demographic,Logistic Regression,uncalibrated,Training,0.25,43,18320,24519,4837
+age,older,log_reg_sigmoid,0.13538045757636347,0.7685920063660033,0.42588190136131016,Demographic,Logistic Regression,sigmoid,Training,0.25,43,18320,24519,4837
+age,older,log_reg_isotonic,0.13485055239744995,0.7677851839650309,0.41762937328787875,Demographic,Logistic Regression,isotonic,Training,0.25,43,18320,24519,4837
+age,older,gb_uncalibrated,0.13384366218717544,0.7730479863962245,0.43949093704315934,Demographic,Gradient Boosting,uncalibrated,Training,0.25,43,18320,24519,4837
+age,older,gb_sigmoid,0.1338234990083586,0.7730479863962245,0.43949093704315934,Demographic,Gradient Boosting,sigmoid,Training,0.25,43,18320,24519,4837
+age,older,gb_isotonic,0.13365531740486275,0.7727924088849132,0.4308169634930278,Demographic,Gradient Boosting,isotonic,Training,0.25,43,18320,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.02899445845310348,0.8059230224685368,0.1691025106692857,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.25,43,38055,7753,255
+age,younger_adult,log_reg_sigmoid,0.028843071562333917,0.8059230224685368,0.1691025106692857,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.25,43,38055,7753,255
+age,younger_adult,log_reg_isotonic,0.02877117448709452,0.8057538955655147,0.15922831132758997,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.25,43,38055,7753,255
+age,younger_adult,gb_uncalibrated,0.02783831085234169,0.8152619125663493,0.21784823782721185,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.25,43,38055,7753,255
+age,younger_adult,gb_sigmoid,0.027911609873525253,0.8152619125663493,0.21784823782721185,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.25,43,38055,7753,255
+age,younger_adult,gb_isotonic,0.028009591352600165,0.8120132436832205,0.19309882486019764,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.25,43,38055,7753,255
+age,middle_age,log_reg_uncalibrated,0.07973486115989675,0.8359279042553422,0.37846898294713976,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.25,43,38055,18464,1977
+age,middle_age,log_reg_sigmoid,0.07976447971972432,0.8359279042553422,0.37846898294713976,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.25,43,38055,18464,1977
+age,middle_age,log_reg_isotonic,0.07943942854218944,0.8353538382195764,0.36573921866159337,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.25,43,38055,18464,1977
+age,middle_age,gb_uncalibrated,0.0780362152785547,0.8392422244019331,0.40683692964357154,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.25,43,38055,18464,1977
+age,middle_age,gb_sigmoid,0.07802414743602891,0.8392422244019331,0.40683692964357154,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.25,43,38055,18464,1977
+age,middle_age,gb_isotonic,0.07827050072452221,0.8383024549208138,0.3871093944874881,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.25,43,38055,18464,1977
+age,older,log_reg_uncalibrated,0.13641311903268993,0.7647983492856344,0.4196223440986274,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.25,43,38055,24519,4837
+age,older,log_reg_sigmoid,0.1360379845733471,0.7647983492856344,0.4196223440986274,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.25,43,38055,24519,4837
+age,older,log_reg_isotonic,0.13571051850336674,0.7642002459730094,0.4101760173393717,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.25,43,38055,24519,4837
+age,older,gb_uncalibrated,0.13360424325493966,0.7741324038678594,0.44157230395239155,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.25,43,38055,24519,4837
+age,older,gb_sigmoid,0.13352406970964137,0.7741324038678594,0.44157230395239155,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.25,43,38055,24519,4837
+age,older,gb_isotonic,0.1334646844009435,0.7737398328915706,0.43175638130734867,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.25,43,38055,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.029050634514479878,0.8041469145358238,0.1683229521011524,Global,Logistic Regression,uncalibrated,Training,0.25,44,38055,50736,7069
+age,younger_adult,log_reg_sigmoid,0.029083147570508866,0.8041469145358238,0.1683229521011524,Global,Logistic Regression,sigmoid,Training,0.25,44,38055,50736,7069
+age,younger_adult,log_reg_isotonic,0.029164139533961873,0.8038103134356726,0.16238930148907021,Global,Logistic Regression,isotonic,Training,0.25,44,38055,50736,7069
+age,younger_adult,gb_uncalibrated,0.02784799482917605,0.8140650780490358,0.22355126776388326,Global,Gradient Boosting,uncalibrated,Training,0.25,44,38055,50736,7069
+age,younger_adult,gb_sigmoid,0.027827301821940664,0.8140650780490358,0.22355126776388326,Global,Gradient Boosting,sigmoid,Training,0.25,44,38055,50736,7069
+age,younger_adult,gb_isotonic,0.02784560664439869,0.8144132480904359,0.21120464591115679,Global,Gradient Boosting,isotonic,Training,0.25,44,38055,50736,7069
+age,middle_age,log_reg_uncalibrated,0.0799503318924756,0.8351323325264604,0.37545915744757424,Global,Logistic Regression,uncalibrated,Training,0.25,44,38055,50736,7069
+age,middle_age,log_reg_sigmoid,0.07994007475768246,0.8351323325264604,0.37545915744757424,Global,Logistic Regression,sigmoid,Training,0.25,44,38055,50736,7069
+age,middle_age,log_reg_isotonic,0.07940231996022375,0.8348011805366697,0.368741649556756,Global,Logistic Regression,isotonic,Training,0.25,44,38055,50736,7069
+age,middle_age,gb_uncalibrated,0.07846180766683743,0.8379041421278566,0.39658824787666047,Global,Gradient Boosting,uncalibrated,Training,0.25,44,38055,50736,7069
+age,middle_age,gb_sigmoid,0.07847885261987932,0.8379041421278566,0.39658824787666047,Global,Gradient Boosting,sigmoid,Training,0.25,44,38055,50736,7069
+age,middle_age,gb_isotonic,0.07841479612927965,0.8378535569903,0.3898586588770441,Global,Gradient Boosting,isotonic,Training,0.25,44,38055,50736,7069
+age,older,log_reg_uncalibrated,0.13607181146972117,0.7655394666542272,0.42068905197720396,Global,Logistic Regression,uncalibrated,Training,0.25,44,38055,50736,7069
+age,older,log_reg_sigmoid,0.13613414217163755,0.7655394666542272,0.42068905197720396,Global,Logistic Regression,sigmoid,Training,0.25,44,38055,50736,7069
+age,older,log_reg_isotonic,0.13548220400840708,0.7650767133906665,0.41274344116212386,Global,Logistic Regression,isotonic,Training,0.25,44,38055,50736,7069
+age,older,gb_uncalibrated,0.13341491274710995,0.7743020549567552,0.4419929008326601,Global,Gradient Boosting,uncalibrated,Training,0.25,44,38055,50736,7069
+age,older,gb_sigmoid,0.13346428796707877,0.7743020549567552,0.4419929008326601,Global,Gradient Boosting,sigmoid,Training,0.25,44,38055,50736,7069
+age,older,gb_isotonic,0.13336216429822387,0.77409704408893,0.4338911294545642,Global,Gradient Boosting,isotonic,Training,0.25,44,38055,50736,7069
+age,younger_adult,log_reg_uncalibrated,0.028035732363510604,0.8006227946705744,0.20870441668992562,Demographic,Logistic Regression,uncalibrated,Training,0.25,44,5710,7753,255
+age,younger_adult,log_reg_sigmoid,0.028046592626046425,0.8006227946705744,0.20870441668992562,Demographic,Logistic Regression,sigmoid,Training,0.25,44,5710,7753,255
+age,younger_adult,log_reg_isotonic,0.02840235870714247,0.7953393693825216,0.18262991209104543,Demographic,Logistic Regression,isotonic,Training,0.25,44,5710,7753,255
+age,younger_adult,gb_uncalibrated,0.029168965525202043,0.7900688902906283,0.16849474579817186,Demographic,Gradient Boosting,uncalibrated,Training,0.25,44,5710,7753,255
+age,younger_adult,gb_sigmoid,0.028854225785611528,0.7900688902906283,0.16849474579817186,Demographic,Gradient Boosting,sigmoid,Training,0.25,44,5710,7753,255
+age,younger_adult,gb_isotonic,0.02888406377152195,0.7855451588112637,0.15370985312207577,Demographic,Gradient Boosting,isotonic,Training,0.25,44,5710,7753,255
+age,middle_age,log_reg_uncalibrated,0.07947992813426699,0.8336145074079524,0.3829658343215791,Demographic,Logistic Regression,uncalibrated,Training,0.25,44,14025,18464,1977
+age,middle_age,log_reg_sigmoid,0.07946860263475691,0.8336145074079524,0.3829658343215791,Demographic,Logistic Regression,sigmoid,Training,0.25,44,14025,18464,1977
+age,middle_age,log_reg_isotonic,0.0794802914644111,0.8332548711680855,0.3700598198988511,Demographic,Logistic Regression,isotonic,Training,0.25,44,14025,18464,1977
+age,middle_age,gb_uncalibrated,0.0789486444740649,0.8351335670446982,0.38940711595586186,Demographic,Gradient Boosting,uncalibrated,Training,0.25,44,14025,18464,1977
+age,middle_age,gb_sigmoid,0.07892328382395779,0.8351335670446982,0.38940711595586186,Demographic,Gradient Boosting,sigmoid,Training,0.25,44,14025,18464,1977
+age,middle_age,gb_isotonic,0.07899495053976502,0.8347280880239206,0.37830767026817497,Demographic,Gradient Boosting,isotonic,Training,0.25,44,14025,18464,1977
+age,older,log_reg_uncalibrated,0.1350502750592675,0.7699770478005217,0.4278340786597955,Demographic,Logistic Regression,uncalibrated,Training,0.25,44,18320,24519,4837
+age,older,log_reg_sigmoid,0.13506588801007427,0.7699770478005217,0.4278340786597955,Demographic,Logistic Regression,sigmoid,Training,0.25,44,18320,24519,4837
+age,older,log_reg_isotonic,0.13447496948890417,0.7698598332674492,0.42189417226264253,Demographic,Logistic Regression,isotonic,Training,0.25,44,18320,24519,4837
+age,older,gb_uncalibrated,0.13371125881028592,0.773199438760824,0.4395866603209184,Demographic,Gradient Boosting,uncalibrated,Training,0.25,44,18320,24519,4837
+age,older,gb_sigmoid,0.13373207869609516,0.773199438760824,0.4395866603209184,Demographic,Gradient Boosting,sigmoid,Training,0.25,44,18320,24519,4837
+age,older,gb_isotonic,0.1337651154970358,0.7725460545186795,0.42927696193665343,Demographic,Gradient Boosting,isotonic,Training,0.25,44,18320,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.029050634514479878,0.8041469145358238,0.1683229521011524,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.25,44,38055,7753,255
+age,younger_adult,log_reg_sigmoid,0.028904625164387885,0.8041469145358238,0.1683229521011524,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.25,44,38055,7753,255
+age,younger_adult,log_reg_isotonic,0.028928252389270673,0.8031866924121519,0.15086969284016793,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.25,44,38055,7753,255
+age,younger_adult,gb_uncalibrated,0.02784799482917605,0.8140650780490358,0.22355126776388326,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.25,44,38055,7753,255
+age,younger_adult,gb_sigmoid,0.027797115382859217,0.8140650780490358,0.22355126776388326,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.25,44,38055,7753,255
+age,younger_adult,gb_isotonic,0.027786874568129193,0.8105616170074456,0.2032528966567757,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.25,44,38055,7753,255
+age,middle_age,log_reg_uncalibrated,0.0799503318924756,0.8351323325264604,0.37545915744757424,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.25,44,38055,18464,1977
+age,middle_age,log_reg_sigmoid,0.07999368201570582,0.8351323325264604,0.37545915744757424,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.25,44,38055,18464,1977
+age,middle_age,log_reg_isotonic,0.07936743444596837,0.8342889307434064,0.3618254288896593,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.25,44,38055,18464,1977
+age,middle_age,gb_uncalibrated,0.07846180766683743,0.8379041421278566,0.39658824787666047,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.25,44,38055,18464,1977
+age,middle_age,gb_sigmoid,0.07847619679392649,0.8379041421278566,0.39658824787666047,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.25,44,38055,18464,1977
+age,middle_age,gb_isotonic,0.07858974895643454,0.837659105312716,0.3829276523351395,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.25,44,38055,18464,1977
+age,older,log_reg_uncalibrated,0.13607181146972117,0.7655394666542272,0.42068905197720396,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.25,44,38055,24519,4837
+age,older,log_reg_sigmoid,0.13584241002946473,0.7655394666542272,0.42068905197720396,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.25,44,38055,24519,4837
+age,older,log_reg_isotonic,0.13552267456301254,0.765111899346759,0.41230334685335795,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.25,44,38055,24519,4837
+age,older,gb_uncalibrated,0.13341491274710995,0.7743020549567552,0.4419929008326601,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.25,44,38055,24519,4837
+age,older,gb_sigmoid,0.13341287347732295,0.7743020549567552,0.4419929008326601,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.25,44,38055,24519,4837
+age,older,gb_isotonic,0.13347047703871207,0.773549075496378,0.4325819302876134,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.25,44,38055,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.028893866384989374,0.8060480772144193,0.17184351624202068,Global,Logistic Regression,uncalibrated,Training,0.5,42,76106,50736,7069
+age,younger_adult,log_reg_sigmoid,0.028889100139715535,0.8060480772144193,0.17184351624202068,Global,Logistic Regression,sigmoid,Training,0.5,42,76106,50736,7069
+age,younger_adult,log_reg_isotonic,0.028955728945703228,0.8061006883520043,0.16709987131451934,Global,Logistic Regression,isotonic,Training,0.5,42,76106,50736,7069
+age,younger_adult,gb_uncalibrated,0.02778006590668574,0.8165501968097267,0.22993598643519766,Global,Gradient Boosting,uncalibrated,Training,0.5,42,76106,50736,7069
+age,younger_adult,gb_sigmoid,0.027774705975578462,0.8165501968097267,0.22993598643519766,Global,Gradient Boosting,sigmoid,Training,0.5,42,76106,50736,7069
+age,younger_adult,gb_isotonic,0.027866374437078744,0.8170611583815602,0.21552733482050557,Global,Gradient Boosting,isotonic,Training,0.5,42,76106,50736,7069
+age,middle_age,log_reg_uncalibrated,0.07958050948524492,0.8355655580973917,0.3801753336705038,Global,Logistic Regression,uncalibrated,Training,0.5,42,76106,50736,7069
+age,middle_age,log_reg_sigmoid,0.07957555199035218,0.8355655580973917,0.3801753336705038,Global,Logistic Regression,sigmoid,Training,0.5,42,76106,50736,7069
+age,middle_age,log_reg_isotonic,0.07929242662668495,0.8351891805858096,0.37149639153161607,Global,Logistic Regression,isotonic,Training,0.5,42,76106,50736,7069
+age,middle_age,gb_uncalibrated,0.07810047276920093,0.8394241050706301,0.3991904882675,Global,Gradient Boosting,uncalibrated,Training,0.5,42,76106,50736,7069
+age,middle_age,gb_sigmoid,0.07810897008717992,0.8394241050706301,0.3991904882675,Global,Gradient Boosting,sigmoid,Training,0.5,42,76106,50736,7069
+age,middle_age,gb_isotonic,0.07826007717677863,0.839232830019244,0.391162942089875,Global,Gradient Boosting,isotonic,Training,0.5,42,76106,50736,7069
+age,older,log_reg_uncalibrated,0.13643872571469956,0.7643668683306547,0.41917819081273316,Global,Logistic Regression,uncalibrated,Training,0.5,42,76106,50736,7069
+age,older,log_reg_sigmoid,0.13637447814972808,0.7643668683306547,0.41917819081273316,Global,Logistic Regression,sigmoid,Training,0.5,42,76106,50736,7069
+age,older,log_reg_isotonic,0.13571031225637095,0.7641664031933847,0.41145872072982614,Global,Logistic Regression,isotonic,Training,0.5,42,76106,50736,7069
+age,older,gb_uncalibrated,0.13336495621798697,0.7753267458481309,0.4416316414885268,Global,Gradient Boosting,uncalibrated,Training,0.5,42,76106,50736,7069
+age,older,gb_sigmoid,0.13340487590414407,0.7753267458481309,0.4416316414885268,Global,Gradient Boosting,sigmoid,Training,0.5,42,76106,50736,7069
+age,older,gb_isotonic,0.1333097201573838,0.7750685293901128,0.43316868210168247,Global,Gradient Boosting,isotonic,Training,0.5,42,76106,50736,7069
+age,younger_adult,log_reg_uncalibrated,0.02766726878448733,0.8165273343782107,0.23072269936813902,Demographic,Logistic Regression,uncalibrated,Training,0.5,42,11419,7753,255
+age,younger_adult,log_reg_sigmoid,0.027732680449716034,0.8165273343782107,0.23072269936813902,Demographic,Logistic Regression,sigmoid,Training,0.5,42,11419,7753,255
+age,younger_adult,log_reg_isotonic,0.027880824840722792,0.8107103605377906,0.202130814069811,Demographic,Logistic Regression,isotonic,Training,0.5,42,11419,7753,255
+age,younger_adult,gb_uncalibrated,0.02780372079489253,0.815622753352927,0.22093931913660259,Demographic,Gradient Boosting,uncalibrated,Training,0.5,42,11419,7753,255
+age,younger_adult,gb_sigmoid,0.02786162715134565,0.815622753352927,0.22093931913660259,Demographic,Gradient Boosting,sigmoid,Training,0.5,42,11419,7753,255
+age,younger_adult,gb_isotonic,0.027877211911807018,0.8107759178715352,0.20318691501009226,Demographic,Gradient Boosting,isotonic,Training,0.5,42,11419,7753,255
+age,middle_age,log_reg_uncalibrated,0.07918315060394056,0.8344374191992758,0.3874293633197321,Demographic,Logistic Regression,uncalibrated,Training,0.5,42,28049,18464,1977
+age,middle_age,log_reg_sigmoid,0.0791544840673914,0.8344374191992758,0.3874293633197321,Demographic,Logistic Regression,sigmoid,Training,0.5,42,28049,18464,1977
+age,middle_age,log_reg_isotonic,0.07934597563481037,0.8336920110651376,0.3748373251623261,Demographic,Logistic Regression,isotonic,Training,0.5,42,28049,18464,1977
+age,middle_age,gb_uncalibrated,0.07843515797707819,0.8388166769322379,0.39365078172137,Demographic,Gradient Boosting,uncalibrated,Training,0.5,42,28049,18464,1977
+age,middle_age,gb_sigmoid,0.0784288183120548,0.8388166769322379,0.39365078172137,Demographic,Gradient Boosting,sigmoid,Training,0.5,42,28049,18464,1977
+age,middle_age,gb_isotonic,0.07861855020506557,0.8380910963654097,0.38205356700406984,Demographic,Gradient Boosting,isotonic,Training,0.5,42,28049,18464,1977
+age,older,log_reg_uncalibrated,0.13511443886511088,0.7690566506113359,0.42755719919388563,Demographic,Logistic Regression,uncalibrated,Training,0.5,42,36638,24519,4837
+age,older,log_reg_sigmoid,0.1351003202567066,0.7690566506113359,0.42755719919388563,Demographic,Logistic Regression,sigmoid,Training,0.5,42,36638,24519,4837
+age,older,log_reg_isotonic,0.1347488194317737,0.7684760033254312,0.41947041978450383,Demographic,Logistic Regression,isotonic,Training,0.5,42,36638,24519,4837
+age,older,gb_uncalibrated,0.13323443799086263,0.775136689011645,0.44356334328983793,Demographic,Gradient Boosting,uncalibrated,Training,0.5,42,36638,24519,4837
+age,older,gb_sigmoid,0.13328478982901923,0.775136689011645,0.44356334328983793,Demographic,Gradient Boosting,sigmoid,Training,0.5,42,36638,24519,4837
+age,older,gb_isotonic,0.1332843443240687,0.7748142739858342,0.43476196630360303,Demographic,Gradient Boosting,isotonic,Training,0.5,42,36638,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.028893866384989374,0.8060480772144193,0.17184351624202068,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.5,42,76106,7753,255
+age,younger_adult,log_reg_sigmoid,0.028773796946453423,0.8060480772144193,0.17184351624202068,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.5,42,76106,7753,255
+age,younger_adult,log_reg_isotonic,0.02882124964295268,0.8046063667740008,0.15939965642262166,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.5,42,76106,7753,255
+age,younger_adult,gb_uncalibrated,0.02778006590668574,0.8165501968097267,0.22993598643519766,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.5,42,76106,7753,255
+age,younger_adult,gb_sigmoid,0.027854234484553108,0.8165501968097267,0.22993598643519766,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.5,42,76106,7753,255
+age,younger_adult,gb_isotonic,0.027869269379156583,0.8145033205615895,0.2054303835183939,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.5,42,76106,7753,255
+age,middle_age,log_reg_uncalibrated,0.07958050948524492,0.8355655580973917,0.3801753336705038,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.5,42,76106,18464,1977
+age,middle_age,log_reg_sigmoid,0.07961731974028115,0.8355655580973917,0.3801753336705038,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.5,42,76106,18464,1977
+age,middle_age,log_reg_isotonic,0.07943093835888725,0.8350801515482544,0.3684927300275831,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.5,42,76106,18464,1977
+age,middle_age,gb_uncalibrated,0.07810047276920093,0.8394241050706301,0.3991904882675,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.5,42,76106,18464,1977
+age,middle_age,gb_sigmoid,0.07810785591079601,0.8394241050706301,0.3991904882675,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.5,42,76106,18464,1977
+age,middle_age,gb_isotonic,0.07832833579083436,0.8392522059335402,0.3882580623282388,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.5,42,76106,18464,1977
+age,older,log_reg_uncalibrated,0.13643872571469956,0.7643668683306547,0.41917819081273316,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.5,42,76106,24519,4837
+age,older,log_reg_sigmoid,0.1360601396810208,0.7643668683306547,0.41917819081273316,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.5,42,76106,24519,4837
+age,older,log_reg_isotonic,0.13577540236531802,0.7639793171472036,0.41062229979136383,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.5,42,76106,24519,4837
+age,older,gb_uncalibrated,0.13336495621798697,0.7753267458481309,0.4416316414885268,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.5,42,76106,24519,4837
+age,older,gb_sigmoid,0.1333466173804378,0.7753267458481309,0.4416316414885268,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.5,42,76106,24519,4837
+age,older,gb_isotonic,0.13339748415624825,0.7746232321532721,0.43126700836214554,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.5,42,76106,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.02890721751573446,0.8075074165176936,0.171545875070351,Global,Logistic Regression,uncalibrated,Training,0.5,43,76106,50736,7069
+age,younger_adult,log_reg_sigmoid,0.028913399628568346,0.8075074165176936,0.171545875070351,Global,Logistic Regression,sigmoid,Training,0.5,43,76106,50736,7069
+age,younger_adult,log_reg_isotonic,0.02896460175362899,0.8067138422382045,0.16487994739905,Global,Logistic Regression,isotonic,Training,0.5,43,76106,50736,7069
+age,younger_adult,gb_uncalibrated,0.02774388580044405,0.8211367311130148,0.2280052951224813,Global,Gradient Boosting,uncalibrated,Training,0.5,43,76106,50736,7069
+age,younger_adult,gb_sigmoid,0.027741569210098804,0.8211367311130148,0.2280052951224813,Global,Gradient Boosting,sigmoid,Training,0.5,43,76106,50736,7069
+age,younger_adult,gb_isotonic,0.027779273668776222,0.8199319085172199,0.21991482930219908,Global,Gradient Boosting,isotonic,Training,0.5,43,76106,50736,7069
+age,middle_age,log_reg_uncalibrated,0.07960282709708592,0.8361557481457536,0.3799997166513649,Global,Logistic Regression,uncalibrated,Training,0.5,43,76106,50736,7069
+age,middle_age,log_reg_sigmoid,0.07959466809581005,0.8361557481457536,0.3799997166513649,Global,Logistic Regression,sigmoid,Training,0.5,43,76106,50736,7069
+age,middle_age,log_reg_isotonic,0.07923828850287387,0.8357222967483151,0.37044574656269996,Global,Logistic Regression,isotonic,Training,0.5,43,76106,50736,7069
+age,middle_age,gb_uncalibrated,0.07814652809529132,0.8396014390989872,0.396990176756608,Global,Gradient Boosting,uncalibrated,Training,0.5,43,76106,50736,7069
+age,middle_age,gb_sigmoid,0.07815253038262061,0.8396014390989872,0.396990176756608,Global,Gradient Boosting,sigmoid,Training,0.5,43,76106,50736,7069
+age,middle_age,gb_isotonic,0.0781877338214057,0.8393080754113597,0.3910087787622715,Global,Gradient Boosting,isotonic,Training,0.5,43,76106,50736,7069
+age,older,log_reg_uncalibrated,0.1364021162987651,0.7646344290830004,0.4191692721532799,Global,Logistic Regression,uncalibrated,Training,0.5,43,76106,50736,7069
+age,older,log_reg_sigmoid,0.13637051688165783,0.7646344290830004,0.4191692721532799,Global,Logistic Regression,sigmoid,Training,0.5,43,76106,50736,7069
+age,older,log_reg_isotonic,0.1356737726790471,0.7640266865039609,0.4102027951902641,Global,Logistic Regression,isotonic,Training,0.5,43,76106,50736,7069
+age,older,gb_uncalibrated,0.13340940448563268,0.7754862151326665,0.4410657879989722,Global,Gradient Boosting,uncalibrated,Training,0.5,43,76106,50736,7069
+age,older,gb_sigmoid,0.1334357643872517,0.7754862151326665,0.4410657879989722,Global,Gradient Boosting,sigmoid,Training,0.5,43,76106,50736,7069
+age,older,gb_isotonic,0.13333342423984232,0.7751356776787753,0.4331986261246121,Global,Gradient Boosting,isotonic,Training,0.5,43,76106,50736,7069
+age,younger_adult,log_reg_uncalibrated,0.027599351756293453,0.8231871882239196,0.23556188376115222,Demographic,Logistic Regression,uncalibrated,Training,0.5,43,11419,7753,255
+age,younger_adult,log_reg_sigmoid,0.027629941276028015,0.8231871882239196,0.23556188376115222,Demographic,Logistic Regression,sigmoid,Training,0.5,43,11419,7753,255
+age,younger_adult,log_reg_isotonic,0.027738046676886813,0.8199613817723066,0.2031631824381258,Demographic,Logistic Regression,isotonic,Training,0.5,43,11419,7753,255
+age,younger_adult,gb_uncalibrated,0.028269100953543323,0.8122743712142706,0.1979272406796734,Demographic,Gradient Boosting,uncalibrated,Training,0.5,43,11419,7753,255
+age,younger_adult,gb_sigmoid,0.028328474893313135,0.8122743712142706,0.1979272406796734,Demographic,Gradient Boosting,sigmoid,Training,0.5,43,11419,7753,255
+age,younger_adult,gb_isotonic,0.028448594470605007,0.8090639900176564,0.18113734579504448,Demographic,Gradient Boosting,isotonic,Training,0.5,43,11419,7753,255
+age,middle_age,log_reg_uncalibrated,0.07919512543737714,0.8354944679130042,0.386472503377309,Demographic,Logistic Regression,uncalibrated,Training,0.5,43,28049,18464,1977
+age,middle_age,log_reg_sigmoid,0.079194973388377,0.8354944679130042,0.386472503377309,Demographic,Logistic Regression,sigmoid,Training,0.5,43,28049,18464,1977
+age,middle_age,log_reg_isotonic,0.07927087528947861,0.8349901973229864,0.37226356410948414,Demographic,Logistic Regression,isotonic,Training,0.5,43,28049,18464,1977
+age,middle_age,gb_uncalibrated,0.07838477569209637,0.8386000641467721,0.39470423376803654,Demographic,Gradient Boosting,uncalibrated,Training,0.5,43,28049,18464,1977
+age,middle_age,gb_sigmoid,0.07838057834765683,0.8386000641467721,0.39470423376803654,Demographic,Gradient Boosting,sigmoid,Training,0.5,43,28049,18464,1977
+age,middle_age,gb_isotonic,0.07867152269877216,0.838102116698949,0.3809118447055029,Demographic,Gradient Boosting,isotonic,Training,0.5,43,28049,18464,1977
+age,older,log_reg_uncalibrated,0.13516579106193485,0.7695399518411716,0.4272407517401853,Demographic,Logistic Regression,uncalibrated,Training,0.5,43,36638,24519,4837
+age,older,log_reg_sigmoid,0.1351363162023919,0.7695399518411716,0.4272407517401853,Demographic,Logistic Regression,sigmoid,Training,0.5,43,36638,24519,4837
+age,older,log_reg_isotonic,0.13468513271304733,0.7681792561385482,0.416105693798684,Demographic,Logistic Regression,isotonic,Training,0.5,43,36638,24519,4837
+age,older,gb_uncalibrated,0.13338860764459295,0.7753255080188373,0.44214118110290535,Demographic,Gradient Boosting,uncalibrated,Training,0.5,43,36638,24519,4837
+age,older,gb_sigmoid,0.13339894105841052,0.7753255080188373,0.44214118110290535,Demographic,Gradient Boosting,sigmoid,Training,0.5,43,36638,24519,4837
+age,older,gb_isotonic,0.13336303095799643,0.7746732931303233,0.4328888975511118,Demographic,Gradient Boosting,isotonic,Training,0.5,43,36638,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.02890721751573446,0.8075074165176936,0.171545875070351,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.5,43,76106,7753,255
+age,younger_adult,log_reg_sigmoid,0.028792483932959707,0.8075074165176936,0.171545875070351,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.5,43,76106,7753,255
+age,younger_adult,log_reg_isotonic,0.028692326369699594,0.8065078049035783,0.16369084603080386,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.5,43,76106,7753,255
+age,younger_adult,gb_uncalibrated,0.02774388580044405,0.8211367311130148,0.2280052951224813,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.5,43,76106,7753,255
+age,younger_adult,gb_sigmoid,0.027771464446233504,0.8211367311130148,0.2280052951224813,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.5,43,76106,7753,255
+age,younger_adult,gb_isotonic,0.027956931317567466,0.8168443784586314,0.1981888768968875,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.5,43,76106,7753,255
+age,middle_age,log_reg_uncalibrated,0.07960282709708592,0.8361557481457536,0.3799997166513649,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.5,43,76106,18464,1977
+age,middle_age,log_reg_sigmoid,0.07963731062526522,0.8361557481457536,0.3799997166513649,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.5,43,76106,18464,1977
+age,middle_age,log_reg_isotonic,0.07932709354373528,0.8346464893794094,0.3666648572269453,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.5,43,76106,18464,1977
+age,middle_age,gb_uncalibrated,0.07814652809529132,0.8396014390989872,0.396990176756608,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.5,43,76106,18464,1977
+age,middle_age,gb_sigmoid,0.0781585675408033,0.8396014390989872,0.396990176756608,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.5,43,76106,18464,1977
+age,middle_age,gb_isotonic,0.07834815271934648,0.83920345751824,0.38748888280175564,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.5,43,76106,18464,1977
+age,older,log_reg_uncalibrated,0.1364021162987651,0.7646344290830004,0.4191692721532799,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.5,43,76106,24519,4837
+age,older,log_reg_sigmoid,0.13606102119383068,0.7646344290830004,0.4191692721532799,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.5,43,76106,24519,4837
+age,older,log_reg_isotonic,0.13568673565945003,0.7642900544387842,0.4090737529319276,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.5,43,76106,24519,4837
+age,older,gb_uncalibrated,0.13340940448563268,0.7754862151326665,0.4410657879989722,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.5,43,76106,24519,4837
+age,older,gb_sigmoid,0.13336003432772825,0.7754862151326665,0.4410657879989722,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.5,43,76106,24519,4837
+age,older,gb_isotonic,0.13337724417681251,0.7752550887004243,0.4326651320874414,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.5,43,76106,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.02900989531264996,0.8062100423919061,0.16884049846951482,Global,Logistic Regression,uncalibrated,Training,0.5,44,76106,50736,7069
+age,younger_adult,log_reg_sigmoid,0.029022485339692282,0.8062100423919061,0.16884049846951482,Global,Logistic Regression,sigmoid,Training,0.5,44,76106,50736,7069
+age,younger_adult,log_reg_isotonic,0.029117128945401777,0.8064499601973332,0.16215038596412695,Global,Logistic Regression,isotonic,Training,0.5,44,76106,50736,7069
+age,younger_adult,gb_uncalibrated,0.02791994690914733,0.814195917265543,0.21862414342989353,Global,Gradient Boosting,uncalibrated,Training,0.5,44,76106,50736,7069
+age,younger_adult,gb_sigmoid,0.02791307711665127,0.814195917265543,0.21862414342989353,Global,Gradient Boosting,sigmoid,Training,0.5,44,76106,50736,7069
+age,younger_adult,gb_isotonic,0.027952921467920718,0.8118061045446658,0.2085611405675361,Global,Gradient Boosting,isotonic,Training,0.5,44,76106,50736,7069
+age,middle_age,log_reg_uncalibrated,0.07975781260284064,0.8361307867891854,0.37805001256290716,Global,Logistic Regression,uncalibrated,Training,0.5,44,76106,50736,7069
+age,middle_age,log_reg_sigmoid,0.07975176637570848,0.8361307867891854,0.37805001256290716,Global,Logistic Regression,sigmoid,Training,0.5,44,76106,50736,7069
+age,middle_age,log_reg_isotonic,0.07933941037570139,0.8354033695001009,0.36980773101963693,Global,Logistic Regression,isotonic,Training,0.5,44,76106,50736,7069
+age,middle_age,gb_uncalibrated,0.07817383753288167,0.8390775517130656,0.3995221986800532,Global,Gradient Boosting,uncalibrated,Training,0.5,44,76106,50736,7069
+age,middle_age,gb_sigmoid,0.07818361787702206,0.8390775517130656,0.3995221986800532,Global,Gradient Boosting,sigmoid,Training,0.5,44,76106,50736,7069
+age,middle_age,gb_isotonic,0.07829507294469078,0.838475633741443,0.39010010161745295,Global,Gradient Boosting,isotonic,Training,0.5,44,76106,50736,7069
+age,older,log_reg_uncalibrated,0.1362034549342871,0.7655849239597777,0.420217962845873,Global,Logistic Regression,uncalibrated,Training,0.5,44,76106,50736,7069
+age,older,log_reg_sigmoid,0.13621835295961335,0.7655849239597777,0.420217962845873,Global,Logistic Regression,sigmoid,Training,0.5,44,76106,50736,7069
+age,older,log_reg_isotonic,0.13552685180691237,0.7650838928005699,0.4122242560854818,Global,Logistic Regression,isotonic,Training,0.5,44,76106,50736,7069
+age,older,gb_uncalibrated,0.13337055382571278,0.7748336894699895,0.44139565695956273,Global,Gradient Boosting,uncalibrated,Training,0.5,44,76106,50736,7069
+age,older,gb_sigmoid,0.13341639112407358,0.7748336894699895,0.44139565695956273,Global,Gradient Boosting,sigmoid,Training,0.5,44,76106,50736,7069
+age,older,gb_isotonic,0.13339573736144816,0.7743026185641356,0.43179422027485964,Global,Gradient Boosting,isotonic,Training,0.5,44,76106,50736,7069
+age,younger_adult,log_reg_uncalibrated,0.027644256714032533,0.8170468349304899,0.233479167885382,Demographic,Logistic Regression,uncalibrated,Training,0.5,44,11419,7753,255
+age,younger_adult,log_reg_sigmoid,0.027667570888155774,0.8170468349304899,0.233479167885382,Demographic,Logistic Regression,sigmoid,Training,0.5,44,11419,7753,255
+age,younger_adult,log_reg_isotonic,0.02774643434491675,0.8100275175531138,0.20963143237125204,Demographic,Logistic Regression,isotonic,Training,0.5,44,11419,7753,255
+age,younger_adult,gb_uncalibrated,0.027617536282705347,0.8141193418925136,0.23355461767861385,Demographic,Gradient Boosting,uncalibrated,Training,0.5,44,11419,7753,255
+age,younger_adult,gb_sigmoid,0.027644811825500836,0.8141193418925136,0.23355461767861385,Demographic,Gradient Boosting,sigmoid,Training,0.5,44,11419,7753,255
+age,younger_adult,gb_isotonic,0.027636120006905195,0.809744353943494,0.20327239103894432,Demographic,Gradient Boosting,isotonic,Training,0.5,44,11419,7753,255
+age,middle_age,log_reg_uncalibrated,0.07926541925338258,0.8348648335014286,0.38522222126070105,Demographic,Logistic Regression,uncalibrated,Training,0.5,44,28049,18464,1977
+age,middle_age,log_reg_sigmoid,0.0792620108534549,0.8348648335014286,0.38522222126070105,Demographic,Logistic Regression,sigmoid,Training,0.5,44,28049,18464,1977
+age,middle_age,log_reg_isotonic,0.0794694966377649,0.8339199904514533,0.3669016309318728,Demographic,Logistic Regression,isotonic,Training,0.5,44,28049,18464,1977
+age,middle_age,gb_uncalibrated,0.07842268888908245,0.8381693527776178,0.39570288089146893,Demographic,Gradient Boosting,uncalibrated,Training,0.5,44,28049,18464,1977
+age,middle_age,gb_sigmoid,0.0784218413853169,0.8381693527776178,0.39570288089146893,Demographic,Gradient Boosting,sigmoid,Training,0.5,44,28049,18464,1977
+age,middle_age,gb_isotonic,0.07859470192459911,0.8378357016411505,0.38239584705319807,Demographic,Gradient Boosting,isotonic,Training,0.5,44,28049,18464,1977
+age,older,log_reg_uncalibrated,0.13504193423826766,0.7701249236285662,0.42794255149860844,Demographic,Logistic Regression,uncalibrated,Training,0.5,44,36638,24519,4837
+age,older,log_reg_sigmoid,0.13504613721878977,0.7701249236285662,0.42794255149860844,Demographic,Logistic Regression,sigmoid,Training,0.5,44,36638,24519,4837
+age,older,log_reg_isotonic,0.13450309556672113,0.7696654835336256,0.42051440253180017,Demographic,Logistic Regression,isotonic,Training,0.5,44,36638,24519,4837
+age,older,gb_uncalibrated,0.13311553375672647,0.7760570387946024,0.4434995671842359,Demographic,Gradient Boosting,uncalibrated,Training,0.5,44,36638,24519,4837
+age,older,gb_sigmoid,0.1331420418298018,0.7760570387946024,0.4434995671842359,Demographic,Gradient Boosting,sigmoid,Training,0.5,44,36638,24519,4837
+age,older,gb_isotonic,0.1332225531077703,0.7755173083510517,0.4329115926950928,Demographic,Gradient Boosting,isotonic,Training,0.5,44,36638,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.02900989531264996,0.8062100423919061,0.16884049846951482,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.5,44,76106,7753,255
+age,younger_adult,log_reg_sigmoid,0.028894340857233917,0.8062100423919061,0.16884049846951482,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.5,44,76106,7753,255
+age,younger_adult,log_reg_isotonic,0.028860056835256276,0.804970237521382,0.15944948912073803,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.5,44,76106,7753,255
+age,younger_adult,gb_uncalibrated,0.02791994690914733,0.814195917265543,0.21862414342989353,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.5,44,76106,7753,255
+age,younger_adult,gb_sigmoid,0.027974467433477767,0.814195917265543,0.21862414342989353,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.5,44,76106,7753,255
+age,younger_adult,gb_isotonic,0.028105378976717315,0.8125867326279952,0.19430121410667936,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.5,44,76106,7753,255
+age,middle_age,log_reg_uncalibrated,0.07975781260284064,0.8361307867891854,0.37805001256290716,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.5,44,76106,18464,1977
+age,middle_age,log_reg_sigmoid,0.07980184143514103,0.8361307867891854,0.37805001256290716,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.5,44,76106,18464,1977
+age,middle_age,log_reg_isotonic,0.07935650242939282,0.8348368460696672,0.3647255921188299,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.5,44,76106,18464,1977
+age,middle_age,gb_uncalibrated,0.07817383753288167,0.8390775517130656,0.3995221986800532,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.5,44,76106,18464,1977
+age,middle_age,gb_sigmoid,0.0781899240147304,0.8390775517130656,0.3995221986800532,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.5,44,76106,18464,1977
+age,middle_age,gb_isotonic,0.07842425999214929,0.8383736655460051,0.38969941577068473,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.5,44,76106,18464,1977
+age,older,log_reg_uncalibrated,0.1362034549342871,0.7655849239597777,0.420217962845873,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,0.5,44,76106,24519,4837
+age,older,log_reg_sigmoid,0.13590429705428858,0.7655849239597777,0.420217962845873,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,0.5,44,76106,24519,4837
+age,older,log_reg_isotonic,0.1356074352932661,0.7648429796158694,0.41141819290818754,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,0.5,44,76106,24519,4837
+age,older,gb_uncalibrated,0.13337055382571278,0.7748336894699895,0.44139565695956273,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,0.5,44,76106,24519,4837
+age,older,gb_sigmoid,0.1333570493519029,0.7748336894699895,0.44139565695956273,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,0.5,44,76106,24519,4837
+age,older,gb_isotonic,0.1334564124959968,0.7742338584637121,0.43103139030168613,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,0.5,44,76106,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.02893471567734682,0.8068518431802468,0.17030214020113743,Global,Logistic Regression,uncalibrated,Training,1.0,42,152208,50736,7069
+age,younger_adult,log_reg_sigmoid,0.02894573062162654,0.8068518431802468,0.17030214020113743,Global,Logistic Regression,sigmoid,Training,1.0,42,152208,50736,7069
+age,younger_adult,log_reg_isotonic,0.028995465208291087,0.8075145782432288,0.16510050604601323,Global,Logistic Regression,isotonic,Training,1.0,42,152208,50736,7069
+age,younger_adult,gb_uncalibrated,0.02781479355199246,0.815282020488044,0.225517571462862,Global,Gradient Boosting,uncalibrated,Training,1.0,42,152208,50736,7069
+age,younger_adult,gb_sigmoid,0.027805438459813578,0.815282020488044,0.225517571462862,Global,Gradient Boosting,sigmoid,Training,1.0,42,152208,50736,7069
+age,younger_adult,gb_isotonic,0.02788186920977398,0.8142611991483057,0.21184545672263705,Global,Gradient Boosting,isotonic,Training,1.0,42,152208,50736,7069
+age,middle_age,log_reg_uncalibrated,0.07961660882057826,0.8361374110333893,0.3797075721258305,Global,Logistic Regression,uncalibrated,Training,1.0,42,152208,50736,7069
+age,middle_age,log_reg_sigmoid,0.07960892275723903,0.8361374110333893,0.3797075721258305,Global,Logistic Regression,sigmoid,Training,1.0,42,152208,50736,7069
+age,middle_age,log_reg_isotonic,0.07928184965790573,0.8355489824317818,0.37046737072479985,Global,Logistic Regression,isotonic,Training,1.0,42,152208,50736,7069
+age,middle_age,gb_uncalibrated,0.07811612412102,0.8394066562091932,0.3998879887296802,Global,Gradient Boosting,uncalibrated,Training,1.0,42,152208,50736,7069
+age,middle_age,gb_sigmoid,0.07812977067205769,0.8394066562091932,0.3998879887296802,Global,Gradient Boosting,sigmoid,Training,1.0,42,152208,50736,7069
+age,middle_age,gb_isotonic,0.07823984857024267,0.8393203152080362,0.39073729658532874,Global,Gradient Boosting,isotonic,Training,1.0,42,152208,50736,7069
+age,older,log_reg_uncalibrated,0.13631392885067606,0.764899250808824,0.41977674839930107,Global,Logistic Regression,uncalibrated,Training,1.0,42,152208,50736,7069
+age,older,log_reg_sigmoid,0.13630544621285778,0.764899250808824,0.41977674839930107,Global,Logistic Regression,sigmoid,Training,1.0,42,152208,50736,7069
+age,older,log_reg_isotonic,0.13557864863801594,0.7645850633972971,0.4126790604808436,Global,Logistic Regression,isotonic,Training,1.0,42,152208,50736,7069
+age,older,gb_uncalibrated,0.13326406219439008,0.7755443299011646,0.4436645498636079,Global,Gradient Boosting,uncalibrated,Training,1.0,42,152208,50736,7069
+age,older,gb_sigmoid,0.13331098733965993,0.7755443299011646,0.4436645498636079,Global,Gradient Boosting,sigmoid,Training,1.0,42,152208,50736,7069
+age,older,gb_isotonic,0.1332986310136823,0.7752427578137158,0.43208279509646697,Global,Gradient Boosting,isotonic,Training,1.0,42,152208,50736,7069
+age,younger_adult,log_reg_uncalibrated,0.027589012663749562,0.8209103104057118,0.23683097349044266,Demographic,Logistic Regression,uncalibrated,Training,1.0,42,22837,7753,255
+age,younger_adult,log_reg_sigmoid,0.02761162094824855,0.8209103104057118,0.23683097349044266,Demographic,Logistic Regression,sigmoid,Training,1.0,42,22837,7753,255
+age,younger_adult,log_reg_isotonic,0.027843705912021524,0.8193898209844068,0.20591362406446528,Demographic,Logistic Regression,isotonic,Training,1.0,42,22837,7753,255
+age,younger_adult,gb_uncalibrated,0.027542973037234415,0.82257541159263,0.23418064424120594,Demographic,Gradient Boosting,uncalibrated,Training,1.0,42,22837,7753,255
+age,younger_adult,gb_sigmoid,0.027611814561657958,0.82257541159263,0.23418064424120594,Demographic,Gradient Boosting,sigmoid,Training,1.0,42,22837,7753,255
+age,younger_adult,gb_isotonic,0.027656175149522257,0.820005178478464,0.21276242243533616,Demographic,Gradient Boosting,isotonic,Training,1.0,42,22837,7753,255
+age,middle_age,log_reg_uncalibrated,0.07917324916211639,0.8351721382120851,0.38642362506779,Demographic,Logistic Regression,uncalibrated,Training,1.0,42,56096,18464,1977
+age,middle_age,log_reg_sigmoid,0.07916140673957792,0.8351721382120851,0.38642362506779,Demographic,Logistic Regression,sigmoid,Training,1.0,42,56096,18464,1977
+age,middle_age,log_reg_isotonic,0.07940514811503664,0.8344241556557676,0.3731645902546161,Demographic,Logistic Regression,isotonic,Training,1.0,42,56096,18464,1977
+age,middle_age,gb_uncalibrated,0.07830005936414612,0.8388027208541083,0.3952234078956077,Demographic,Gradient Boosting,uncalibrated,Training,1.0,42,56096,18464,1977
+age,middle_age,gb_sigmoid,0.0783018511092897,0.8388027208541083,0.3952234078956077,Demographic,Gradient Boosting,sigmoid,Training,1.0,42,56096,18464,1977
+age,middle_age,gb_isotonic,0.07848353137665628,0.8385614177038828,0.3839428160623809,Demographic,Gradient Boosting,isotonic,Training,1.0,42,56096,18464,1977
+age,older,log_reg_uncalibrated,0.1350594561725129,0.7697891927199709,0.4279563690244991,Demographic,Logistic Regression,uncalibrated,Training,1.0,42,73275,24519,4837
+age,older,log_reg_sigmoid,0.13506252819206718,0.7697891927199709,0.4279563690244991,Demographic,Logistic Regression,sigmoid,Training,1.0,42,73275,24519,4837
+age,older,log_reg_isotonic,0.134616682767148,0.7693114959597884,0.41936943421263456,Demographic,Logistic Regression,isotonic,Training,1.0,42,73275,24519,4837
+age,older,gb_uncalibrated,0.13307787700442822,0.7763030402478035,0.44398058584027,Demographic,Gradient Boosting,uncalibrated,Training,1.0,42,73275,24519,4837
+age,older,gb_sigmoid,0.13311380133277506,0.7763030402478035,0.44398058584027,Demographic,Gradient Boosting,sigmoid,Training,1.0,42,73275,24519,4837
+age,older,gb_isotonic,0.13304535331610273,0.7761390041632781,0.4358489987947532,Demographic,Gradient Boosting,isotonic,Training,1.0,42,73275,24519,4837
+age,younger_adult,log_reg_uncalibrated,0.02893471567734682,0.8068518431802468,0.17030214020113743,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,1.0,42,152208,7753,255
+age,younger_adult,log_reg_sigmoid,0.028817894952673034,0.8068518431802468,0.17030214020113743,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,1.0,42,152208,7753,255
+age,younger_adult,log_reg_isotonic,0.028737413468561825,0.8044532160279417,0.15878094072545232,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,1.0,42,152208,7753,255
+age,younger_adult,gb_uncalibrated,0.02781479355199246,0.815282020488044,0.225517571462862,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,1.0,42,152208,7753,255
+age,younger_adult,gb_sigmoid,0.027858099546781027,0.815282020488044,0.225517571462862,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,1.0,42,152208,7753,255
+age,younger_adult,gb_isotonic,0.028033342896696817,0.8142044562459888,0.19269849253945254,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,1.0,42,152208,7753,255
+age,middle_age,log_reg_uncalibrated,0.07961660882057826,0.8361374110333893,0.3797075721258305,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,1.0,42,152208,18464,1977
+age,middle_age,log_reg_sigmoid,0.07965315556920786,0.8361374110333893,0.3797075721258305,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,1.0,42,152208,18464,1977
+age,middle_age,log_reg_isotonic,0.07933526591218132,0.8352871742347251,0.3651337296245485,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,1.0,42,152208,18464,1977
+age,middle_age,gb_uncalibrated,0.07811612412102,0.8394066562091932,0.3998879887296802,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,1.0,42,152208,18464,1977
+age,middle_age,gb_sigmoid,0.07812476079453716,0.8394066562091932,0.3998879887296802,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,1.0,42,152208,18464,1977
+age,middle_age,gb_isotonic,0.07834754323344992,0.8388144036120679,0.38938984439892393,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,1.0,42,152208,18464,1977
+age,older,log_reg_uncalibrated,0.13631392885067606,0.764899250808824,0.41977674839930107,Global w/ Demographic Calibration,Logistic Regression,uncalibrated,Training,1.0,42,152208,24519,4837
+age,older,log_reg_sigmoid,0.13598769138619932,0.764899250808824,0.41977674839930107,Global w/ Demographic Calibration,Logistic Regression,sigmoid,Training,1.0,42,152208,24519,4837
+age,older,log_reg_isotonic,0.13568004837772482,0.7643817854904831,0.4109547691421241,Global w/ Demographic Calibration,Logistic Regression,isotonic,Training,1.0,42,152208,24519,4837
+age,older,gb_uncalibrated,0.13326406219439008,0.7755443299011646,0.4436645498636079,Global w/ Demographic Calibration,Gradient Boosting,uncalibrated,Training,1.0,42,152208,24519,4837
+age,older,gb_sigmoid,0.1332583463539107,0.7755443299011646,0.4436645498636079,Global w/ Demographic Calibration,Gradient Boosting,sigmoid,Training,1.0,42,152208,24519,4837
+age,older,gb_isotonic,0.13332253798761667,0.775212454699135,0.4331578369896722,Global w/ Demographic Calibration,Gradient Boosting,isotonic,Training,1.0,42,152208,24519,4837
