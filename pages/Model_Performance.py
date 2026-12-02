@@ -15,22 +15,26 @@ from src.evaluation import (
     compare_approaches
 )
 
+from src.demo_ui import configure_page, page_header
+
+
+
 COLORS = {
     "uncalibrated": "#F59E0B",
     "sigmoid": "#3B82F6",
     "isotonic": "#14B8A6"
 }
 
-st.set_page_config(
-    page_title="Model Performance",
-    layout="wide"
-)
+APPROACH_LABELS = {
+    "Global": "Global",
+    "Demographic": "Demographic",
+    "Global w/ Demographic Calibration": "Global Group"
+}
 
-st.title("Model Performance")
+configure_page("Model Performance")
+page_header("02 / Model Performance", "Model Performance",
+            "Compare probability calibration and predictive performance across demographic populations.")
 
-st.write(
-    "Compare probability calibration and predictive performance across demographic populations."
-)
 
 col1, col2, col3, col4 = st.columns(4)
 
@@ -62,6 +66,7 @@ with col4:
         format_func=str.capitalize
     )
 
+
 @st.cache_data
 def load_group_predictions(category, group):
 
@@ -80,17 +85,37 @@ def load_group_predictions(category, group):
 
     return predictions
 
+
 predictions = load_group_predictions(category, group)
 
 y_true = predictions["Global"]["y_true"]
 
 col1, col2, col3 = st.columns(3)
 
-col1.metric("Test Observations", f"{len(y_true):,}")
-col2.metric("Positive Cases", f"{int(y_true.sum()):,}")
-col3.metric("Positive Class Rate", f"{y_true.mean():.2%}")
+st.subheader("Population Statistics")
+
+col1, col2, col3 = st.columns(3)
+
+col1.metric(
+    "Test Observations",
+    f"{len(y_true):,}",
+    border=True
+)
+
+col2.metric(
+    "Positive Cases",
+    f"{int(y_true.sum()):,}",
+    border=True
+)
+
+col3.metric(
+    "Positive Class Rate",
+    f"{y_true.mean():.2%}",
+    border=True
+)
 
 st.divider()
+
 
 def calculate_axis_limit(predictions, algorithm, strategy):
 
@@ -118,6 +143,7 @@ def calculate_axis_limit(predictions, algorithm, strategy):
     # Add 10% padding and keep within valid probability bounds
     return min(1.0, max(0.1, max_value * 1.1))
 
+
 def create_calibration_plot(df, algorithm, approach, strategy, axis_limit):
 
     fig = go.Figure()
@@ -129,10 +155,10 @@ def create_calibration_plot(df, algorithm, approach, strategy, axis_limit):
             y=[0, axis_limit],
             mode="lines",
             name="Perfect Calibration",
-            line=dict(color="gray", dash="dash")
+            showlegend=False,
+            line=dict(color="gray", dash="dash", width=2)
         )
     )
-
 
     for method in CALIBRATION_METHODS:
 
@@ -151,46 +177,44 @@ def create_calibration_plot(df, algorithm, approach, strategy, axis_limit):
                 y=prob_true,
                 mode="lines+markers",
                 name=method.capitalize(),
-                line=dict(color=COLORS[method])
+                line=dict(color=COLORS[method], width=3),
+                marker=dict(size=7)
             )
         )
 
     fig.update_layout(
         title=dict(
-            text=(
-                "Global Group"
-                if approach == "Global w/ Demographic Calibration"
-                else approach
-            ),
-            x=0.5
+            text=APPROACH_LABELS.get(approach, approach),
+            x=0.5,
+            y=0.85
         ),
-
         xaxis=dict(
-            title="Mean Predicted Probability",
+            title="Predicted Probability",
             range=[0, axis_limit],
-            constrain="domain"
+            constrain="domain",
+            tickformat=".0%"
         ),
-
         yaxis=dict(
             title="Fraction of Positives",
             range=[0, axis_limit],
+            tickformat=".0%"
         ),
-
-        height=500,
-
+        height=460,
         legend=dict(
             orientation="h",
             x=0.5,
             xanchor="center",
-            y=-0.2
+            y=1.22,
+            yanchor="bottom"
         ),
-
-        margin=dict(l=45, r=25, t=60, b=100)
+        margin=dict(l=55, r=20, t=95, b=55)
     )
 
     return fig
 
+
 st.header("Calibration Curves")
+st.caption("Ten bins per curve • shared probability axes across the three approaches.")
 
 axis_limit = calculate_axis_limit(
     predictions,
@@ -200,9 +224,7 @@ axis_limit = calculate_axis_limit(
 
 columns = st.columns(3)
 
-for col, (approach, df) in zip(
-    columns, predictions.items()
-):
+for col, (approach, df) in zip(columns, predictions.items()):
 
     with col:
 
@@ -210,11 +232,11 @@ for col, (approach, df) in zip(
             df,
             algorithm,
             approach,
-            strategy, 
+            strategy,
             axis_limit
         )
 
-        st.plotly_chart(fig, width='stretch')
+        st.plotly_chart(fig, width="stretch")
 
 st.caption(
     "Curves closer to the diagonal reference line indicate better probability calibration. "
@@ -222,6 +244,7 @@ st.caption(
 )
 
 st.divider()
+
 
 @st.cache_data
 def get_evaluation_results(category, group):
@@ -240,23 +263,27 @@ def get_evaluation_results(category, group):
 
     return combine_results(results)
 
+
 comparison = get_evaluation_results(category, group)
 
-selected_results = comparison[comparison["Algorithm"] == ALGORITHMS[algorithm]].copy()
+selected_results = comparison[
+    comparison["Algorithm"] == ALGORITHMS[algorithm]
+].copy()
 
 st.header("Evaluation Metrics")
 
-metrics_df = selected_results[[
-    "Approach",
-    "Calibration",
-    "Brier Score",
-    "ROC-AUC",
-    "PR-AUC"
-]].copy()
+metrics_df = selected_results[
+    [
+        "Approach",
+        "Calibration",
+        "Brier Score",
+        "ROC-AUC",
+        "PR-AUC"
+    ]
+].copy()
 
-metrics_df["Calibration"] = (
-    metrics_df["Calibration"].str.capitalize()
-)
+metrics_df["Approach"] = metrics_df["Approach"].replace(APPROACH_LABELS)
+metrics_df["Calibration"] = metrics_df["Calibration"].str.capitalize()
 
 st.dataframe(
     metrics_df.style.format({
@@ -265,16 +292,13 @@ st.dataframe(
         "PR-AUC": "{:.4f}"
     }),
     hide_index=True,
-    width='stretch'
+    width="stretch"
 )
 
 st.markdown("""
-- **Brier Score:** Measures probability prediction error.
-  Lower values are better.
-- **ROC-AUC:** Measures the model's ability to distinguish
-  between positive and negative cases. Higher is better.
-- **PR-AUC:** Measures precision-recall performance using
-  Average Precision in our experiments. Higher is better.
+- **Brier Score:** Measures probability prediction error. Lower values are better.
+- **ROC-AUC:** Measures the model's ability to distinguish between positive and negative cases. Higher is better.
+- **PR-AUC:** Measures precision-recall performance using Average Precision in our experiments. Higher is better.
 """)
 
 st.subheader("Metric Comparison")
@@ -290,7 +314,9 @@ for method in CALIBRATION_METHODS:
 
     subset = selected_results[
         selected_results["Calibration"] == method
-    ]
+    ].copy()
+
+    subset["Approach"] = subset["Approach"].replace(APPROACH_LABELS)
 
     fig.add_trace(
         go.Bar(
@@ -307,7 +333,15 @@ fig.update_layout(
     barmode="group",
     xaxis_title="Experimental Approach",
     yaxis_title=metric,
-    height=450
+    height=450,
+    legend=dict(
+        orientation="h",
+        x=0.5,
+        xanchor="center",
+        y=1.08,
+        yanchor="bottom"
+    ),
+    margin=dict(l=50, r=20, t=60, b=50)
 )
 
 min_value = selected_results[metric].min()
@@ -323,13 +357,14 @@ fig.update_yaxes(
     tickformat=".4f"
 )
 
-st.plotly_chart(fig, width='stretch')
+st.plotly_chart(fig, width="stretch")
 
 st.divider()
 
 st.header("Improvement Over Global Models")
 
 improvements = compare_approaches(selected_results)
+improvements["Calibration"] = improvements["Calibration"].str.capitalize()
 
 fig = go.Figure()
 
@@ -337,7 +372,8 @@ fig.add_trace(
     go.Bar(
         x=improvements["Calibration"],
         y=improvements["Demographic BSS"],
-        name="Demographic"
+        name="Demographic",
+        marker_color="#8B5CF6"
     )
 )
 
@@ -345,7 +381,8 @@ fig.add_trace(
     go.Bar(
         x=improvements["Calibration"],
         y=improvements["Demographic Calibration BSS"],
-        name="Global Group"
+        name="Global Group",
+        marker_color="#EC4899"
     )
 )
 
@@ -360,7 +397,15 @@ fig.update_layout(
     xaxis_title="Calibration Method",
     yaxis_title="Relative Brier Score Improvement",
     yaxis_tickformat=".2%",
-    height=450
+    height=450,
+    legend=dict(
+        orientation="h",
+        x=0.5,
+        xanchor="center",
+        y=1.08,
+        yanchor="bottom"
+    ),
+    margin=dict(l=50, r=20, t=60, b=50)
 )
 
 st.caption(
