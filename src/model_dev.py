@@ -1,6 +1,9 @@
 import pandas as pd
+import joblib   # for saving and loading models for web demo
+
 
 from .preprocessing import (
+    PROJECT_ROOT,
     PROCESSED_DATA_PATH,
     TARGET,
     get_demographic_masks
@@ -21,6 +24,7 @@ from .calibration import (
 )
 
 PREDICTIONS_PATH = PROCESSED_DATA_PATH / "predictions"
+MODELS_PATH = PROJECT_ROOT / "models"
 
 PREDICTION_COLUMNS = [
     "y_true",
@@ -34,6 +38,50 @@ PREDICTION_COLUMNS = [
     "nb_sigmoid",
     "nb_isotonic",
 ]
+
+def save_models(
+    global_models,
+    demographic_models,
+    global_calibrated_models,
+    demographic_calibrated_models,
+    global_group_calibrated_models
+):
+    MODELS_PATH.mkdir(parents=True, exist_ok=True)
+
+    # Save global models and their calibrated versions
+    joblib.dump(
+        {
+            "models": global_models,
+            "calibrated_models": global_calibrated_models
+        },
+        MODELS_PATH / "global_models.joblib",
+        compress=3
+    )
+
+    # Save demographic models and their calibrated versions
+    joblib.dump(
+        {
+            "models": demographic_models,
+            "calibrated_models": demographic_calibrated_models
+        },
+        MODELS_PATH / "demographic_models.joblib",
+        compress=3
+    )
+
+    # Save global with demographic calibration models
+    joblib.dump(
+        {
+            "models": global_group_calibrated_models
+        },
+        MODELS_PATH / "global_group_calibrated_models.joblib",
+        compress=3
+    )
+
+    print(f"Models saved to {MODELS_PATH}")
+    
+
+
+
 
 def create_prediction_dataframe(
     models,
@@ -155,6 +203,15 @@ def main():
     global_group_calibrated_models = calibrate_global_by_demographic(
         global_models,
         demographic_data
+    )
+
+    # Save all models
+    save_models(
+        global_models,
+        demographic_models,
+        global_calibrated_models,
+        demographic_calibrated_models,
+        global_group_calibrated_models
     )
 
     # Save all test predictions

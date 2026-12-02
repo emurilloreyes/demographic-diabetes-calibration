@@ -219,5 +219,12 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
+# Ignore raw datasets
 data/raw/*
+
+# Ignore processed training, calibration, and testing datasets
 data/processed/*
+
+# Include saved predictions required by the web demo
+!data/processed/predictions/
+!data/processed/predictions/**
