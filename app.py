@@ -2,7 +2,7 @@ import streamlit as st
 
 pages = [
     st.Page(
-        "overview.py",
+        "pages/overview.py",
         title="Overview",
         default=True
     ),
