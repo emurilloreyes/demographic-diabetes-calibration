@@ -2,7 +2,7 @@
 
 **ECS 171 — Machine Learning | University of California, Davis**
 
-[Launch the interactive web demo](https://diabetes-calibration.streamlit.app/)
+[Launch the interactive web demo](https://demographic-diabetes-calibration.streamlit.app/)
 
 ## Overview
 
@@ -77,7 +77,7 @@ Overall, demographic-specific modeling and calibration are not universally benef
 
 ## Interactive Web Demo
 
-The [Streamlit application](https://diabetes-calibration.streamlit.app/) provides three interactive research tools:
+The [Streamlit application](https://demographic-diabetes-calibration.streamlit.app/) provides three interactive research tools:
 
 | Page | Description |
 | --- | --- |
