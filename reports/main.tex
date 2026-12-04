@@ -44,12 +44,36 @@ Keywords go here
 \end{IEEEkeywords}
 
 \section{Introduction}
+
 \subsection{Motivation}
+
+Machine learning models have been increasingly used in several aspects of our lives. In the healthcare industry, models can be used to make key decisions in regards to disease risk predictions. However, accurate classification does not mean reliable probability estimates. This can lead to poor assessments, making probability calibration essential for model reliability. Models that are well calibrated may produce overly confident or overly under confident predictions for certain demographic groups, raising concerns about using a global model to classify diverse populations.
+
 \subsection{Problem Statement}
-\subsection{Research Objectives}
+
+The main problem investigated is whether certain machine learning models for diabetes risk prediction produce equally reliable probability estimates across demographic groups. We will examine whether models calibrated using the overall population remain well calibrated when evaluated across groups with different demographic characteristics.
+
 \subsection{Assigned Paper}
 
+Our assigned paper is \textit{Predicting Good Probabilities With Supervised Learning} by Niculescu-Mizil and Caruana\cite{assigned_paper}. In the paper, they investigate how several different machine learning models estimate probabilities and how predictions differ after calibration. They showed that classification performance does not mean strong probability estimates, as models can make unreliable predictions.
+
+Platt scaling and isotonic regression, two different calibration techniques, can correct errors in probability estiamates. Platt scaling fits a sigmoid function to adjust predicted probabilities to better match outcomes, while isotonic regression uses a monotonically increasing function to adjust probabilities based on outcome.
+
+\subsection{Research Objectives}
+
+The main objectives of this project are to:
+\begin{itemize}
+\item Evaluate the calibration of multiple machine learning models for diabetes risk prediction.
+\item Examine calibration differences demographic groups.
+\item Compare global calibration with demographic-specific calibration.
+\item Find the trade-offs between probability calibration and predictive performance.
+\end{itemize}
+
 \section{Dataset}
+
+Our project uses the CDC Diabetes Health Indicators Dataset from the UCI Machine Learning Repository\cite{dataset}.
+
+
 \subsection{Exploratory Data Analysis}
 
 \section{Feature Engineering and Selection}
@@ -73,13 +97,13 @@ Keywords go here
 
 \begin{thebibliography}{1}
 
-\bibitem{Niculescu}
+\bibitem{assigned_paper}
 A. Niculescu-Mizil and R. Caruana,
 "Predicting Good Probabilities With Supervised Learning,"
 in \textit{Proceedings of the 22nd International Conference on Machine Learning},
 2005, pp. 625--632.
 
-\bibitem{diabetes}
+\bibitem{dataset}
 UCI Machine Learning Repository,
 "CDC Diabetes Health Indicators Dataset."
 [Online]. Available: https://archive.ics.uci.edu/dataset/891/cdc+diabetes+health+indicators
