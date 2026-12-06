@@ -5,97 +5,590 @@
 \usepackage{graphicx}
 \usepackage{booktabs}
 \usepackage{url}
+\usepackage{float}
+\usepackage{multirow}
 
 \begin{document}
 
-\title{Paper Title}
+\title{Demographic-Specific Modeling and Calibration for Diabetes Prediction: A Comparative Analysis}
 
 \author{
-\IEEEauthorblockN{Eduardo Murillo Reyes}
-\IEEEauthorblockA{
-Team Leader
+\IEEEauthorblockN{
+Eduardo Murillo Reyes$^{*}$, Zaid Khan$^{\dagger}$, Raymond Yu$^{\dagger}$
 }
-\and
-\IEEEauthorblockN{Zaid Khan}
 \IEEEauthorblockA{
-Team Member
-}
-\and
-\IEEEauthorblockN{Raymond Yu}
-\IEEEauthorblockA{
-Team Member
+$^{*}$Team Leader, $^{\dagger}$Team Member\\
+University of California, Davis\\
+ECS171 Fall Quarter 2026 | Professor Rafatirad\\
+Email: \{emurilloreyes, zakh, yaryu\}@ucdavis.edu
 }
 }
 
 \maketitle
 
-\begingroup
-\renewcommand\thefootnote{}
-\footnotetext{Source code and project materials are available at:
-\url{https://github.com/emurilloreyes/demographic-diabetes-calibration}.}
-\endgroup
-
 \begin{abstract}
-Write your abstract here.
+Machine learning models for disease predictions need reliable probability estimates as well as accurate classifications. However, well-calibrated models may still be miscalibrated for certain demographic groups. Using the CDC Diabetes Health Indicators Dataset, we investigated whether calibrating separate models across demographic groups (sex, age, income, education) produces more reliable diabetes probability predictions compared to a global model. Three approaches are compared (global training and calibration, demographic training and calibration, and global training with demographic calibration) across Logistic Regression, Gradient Boosting, and Naive Bayes, using Platt Scaling and Isotonic Regression as calibration methods. Models are evaluated using Brier score, ROC-AUC, PR-AUC, calibration curves, and learning curves. Effects of calibration depended mostly on algorithm. Naive Bayes improves the most after calibration, while Logistic Regression and Gradient Boosting were well calibrated and saw little change. Demographic modeling does not consistently outperform global modeling, and advantages mostly appeared when enough subgroup training data were available to use. Platt Scaling is stable with smaller calibration sets, but Isotonic Regression degrades. Overall, these results suggest that demographic-specific methods are not the most reliable way to fix subgroup miscalibration, especially for smaller subgroups.
 \end{abstract}
 
 \begin{IEEEkeywords}
-Keywords go here
+machine learning, probability calibration, risk prediction, predictive modeling, classification
 \end{IEEEkeywords}
 
 \section{Introduction}
 
 \subsection{Motivation}
 
-Machine learning models have been increasingly used in several aspects of our lives. In the healthcare industry, models can be used to make key decisions in regards to disease risk predictions. However, accurate classification does not mean reliable probability estimates. This can lead to poor assessments, making probability calibration essential for model reliability. Models that are well calibrated may produce overly confident or overly under confident predictions for certain demographic groups, raising concerns about using a global model to classify diverse populations.
+Machine learning models have been increasingly used in several aspects of our lives. In the healthcare industry, models can be used to make key decisions regarding disease risk predictions. However, accurate classification does not mean reliable probability estimates.  This can lead to poor assessments, making probability calibration essential for model reliability. Classification accuracy measures how well a model predicts the right class for observations, while probability calibration determines whether the predicted probability accurately reflects the frequency of a class within the observations. For example, if a model assigns a group of patients a predicted disease probability of 75\%, then roughly 75\% of those patients should have the disease if the model is well calibrated. If only 55\% or 95\% of the group of patients has the disease, then the model is miscalibrated. Models that are well calibrated may produce overly confident or underconfident predictions for certain demographic groups, raising concerns about using a global model to classify diverse populations. For example, a disease prediction model may predict accurate disease probabilities for the general population but overestimate or underestimate disease risk for certain age and sex groups. Overconfident and underconfident predictions may result in a healthcare professional making poor diagnosis or treatment choices, which can result in worse patient outcomes.
 
 
 \subsection{Assigned Paper}
 
-Our assigned paper is \textit{Predicting Good Probabilities With Supervised Learning} by Niculescu-Mizil and Caruana\cite{assigned_paper}. In the paper, they investigate how several different machine learning models estimate probabilities and how predictions differ after calibration. They showed that classification performance does not mean strong probability estimates, as models can make unreliable predictions.
+Our assigned paper is \textit{Predicting Good Probabilities With Supervised Learning} by Niculescu-Mizil and Caruana\cite{assigned_paper}. In this paper, Niculescu-Mizil and Caruana investigate how several different machine learning models estimate probabilities and how predictions differ after calibration. They showed that classification performance does not mean strong probability estimates, as models can make unreliable predictions. For example, an overconfident model may predict that 90\% of the observations in a dataset belong to a class when only 80\% actually belong to that class. On the other hand, an underconfident model may predict that 70\% of the observations in a dataset belong to a class when 80\% actually belong to that class. The authors explore ten different supervised machine learning algorithms and how they predict probabilities differently. They identified three different behaviors. They found that some algorithms like support vector machines, boosted trees, and boosted stumps made predictions that were further from 0 and 1 and closer to 0.5 than they should have been, while other algorithms like Naive Bayes made predictions that were further from 0.5 and closer to 0 and 1 than they should have been. Some models like neural networks and bagged trees were fairly accurate and did not require calibration.
 
-Platt scaling and isotonic regression, two different calibration techniques, can correct errors in probability estiamates. Platt scaling fits a sigmoid function to adjust predicted probabilities to better match outcomes, while isotonic regression uses a monotonically increasing function to adjust probabilities based on outcome.
+The authors demonstrate how Platt Scaling and Isotonic Regression, two different calibration techniques, can correct errors in probability estimates. Platt Scaling fits a sigmoid function to adjust predicted probabilities to better match outcomes, while Isotonic Regression uses a monotonically increasing function to adjust probabilities based on outcome. One key finding from the paper that we took into our project is the importance of creating a calibration set along with the usual training and test sets. The authors discovered that Platt Scaling performs better when the size of the calibration set is small, while Isotonic Regression performs better when the size of the calibration set is large.
+
+Their paper answers whether calibration works, while our project aims to answer whether calibration works better when models are trained and calibrated on the entire population/dataset or when separate models are trained and calibrated for different demographic groups.
 
 \subsection{Problem Statement}
 
-The main problem investigated is whether certain machine learning models for diabetes risk prediction produce equally reliable probability estimates across demographic groups. We will examine whether models calibrated using the overall population remain well calibrated when evaluated across groups with different demographic characteristics.
+The main problem investigated is whether certain machine learning models for diabetes risk prediction produce equally reliable probability estimates between demographic groups. We will examine whether models calibrated using the overall population remain well calibrated when evaluated across groups with different demographic characteristics.
 
 \subsection{Research Objectives}
 
 The main objectives of this project are to:
 \begin{itemize}
-\item Evaluate the calibration of multiple machine learning models for diabetes risk prediction.
-\item Examine calibration differences demographic groups.
+\item Evaluate the calibration of multiple machine learning models for the prediction of diabetes risk.
+\item Examine calibration differences across demographic groups.
 \item Compare global calibration with demographic-specific calibration.
 \item Find the trade-offs between probability calibration and predictive performance.
 \end{itemize}
 
+The research questions of this project are the following:
+\begin{itemize}
+\item Do globally trained models achieve similar probability accuracy across demographic groups?
+\item Can global calibration reduce subgroup miscalibration, or does demographic-specific calibration provide additional benefits?
+\item Does demographic-specific training improve probability calibration enough to justify the reduction in available training data?
+\item How do calibration methods and dataset sizes influence probability estimation and predictive performance?
+\end{itemize}
+
+\section{Literature Review}
+
+Van Calster et al. (2019), in their paper \textit{Calibration: The Achilles Heel of Predictive Analytics}\cite{van_calster}, emphasize the importance of probability calibration in healthcare prediction models. Notably, a model may effectively distinguish between individuals with and without a medical condition, but its predicted probabilities may systematically overestimate or underestimate the likelihood of that condition. In healthcare applications, miscalibration can lead to misleading predictions and potentially inappropriate clinical decisions. The authors identify differences in patient characteristics, disease prevalence, and statistical overfitting as potential causes of poor calibration. Furthermore, they emphasize the importance of balancing model complexity with available training data, as insufficient data can lead to unreliable probability estimates. These considerations motivate our investigation into demographic-specific diabetes prediction, as demographic populations may have different characteristics and disease prevalence while having varying amounts of available training data. This establishes the importance of evaluating probability calibration across demographic groups and examining how training dataset size influences the models' performance. 
+
+While calibration can improve the reliability of probability predictions, it does not always result in better model performance. Huang et al. (2020) in \textit{A Tutorial on Calibration Measurements and Calibration Models for Clinical Prediction Models}\cite{huang} explored different methods of measuring and improving calibration in healthcare prediction models using both simulated and real clinical data. Their findings showed that applying calibration to models that were already well calibrated could actually worsen their predictions. Additionally, the effectiveness of each calibration method varied depending on the model and dataset being used. They discuss the limitations of relying on one sole evaluation metric, as some metrics, such as the Brier score, account for more than just calibration. Their findings motivate our comparison of models before and after calibration, rather than assuming that calibration guarantees improvement, and our use of multiple evaluation metrics to better understand how calibration affects different aspects of model performance. 
+
+Calibration can improve probability predictions across an entire population, but it does not necessarily mean that the model is well calibrated for individual demographic groups. A complementary study, \textit{Addressing Bias in Prediction Models by Improving Subpopulation Calibration}, by Barda et al. (2021)\cite{barda} investigated a very similar issue using cardiovascular disease and fracture prediction models. They found that both models showed poor calibration across several demographic subpopulations despite being well calibrated overall. By applying a method known as multi-calibration, they were able to significantly reduce differences in calibration between demographic groups without negatively affecting overall discrimination. On the other hand, when training separate models for each subpopulation, there was a greater variation in calibration performance. They acknowledged the limitations that come with smaller populations and less available data. While their research focuses on studying the effects of an algorithm designed for demographic miscalibration, our study explores whether similar benefits can be achieved through more conventional calibration methods like Platt Scaling and Isotonic Regression. Additionally, we investigate further how training dataset size affects the effectiveness of demographic-specific modeling. 
+
+Another important consideration when addressing differences in model performance across demographic groups is the potential trade-off between different measures of performance. Pfohl et al. (2021)\cite{pfohl} investigated how introducing fairness constraints during model training affected clinical prediction models across several demographic populations. Their findings showed that reducing violations of certain fairness criteria often came at the expense of predictive performance and could even negatively affect calibration. However, importantly, the effects they found were not consistent across all datasets, population groups, and training approaches. Although their research is more focused on fairness constraints, their work highlights how improving one aspect of a model may affect another. This study guided our analysis of whether demographic-specific training and calibration could improve probability reliability without negatively impacting the model's ability to distinguish between individuals with and without diabetes. 
+
+We build on the findings from these studies by training, calibrating, and comparing global and demographic models using conventional calibration methods. Moreover, we also dive into the effect of training dataset size on the demographic models, as other subpopulations outside what we cover here may have even less available data. Through these comparisons, we aim to better understand under what conditions demographic specialization improves probability predictions and whether these improvements come with any drawbacks in predictive performance.  
+
 \section{Dataset}
-
-Our project uses the CDC Diabetes Health Indicators Dataset from the UCI Machine Learning Repository\cite{dataset}.
-
+\subsection{Description}
+Our project uses the CDC Diabetes Health Indicators Dataset from the UCI Machine Learning Repository\cite{dataset}. This dataset contains 253,680 observations, each describing a single individual. Each observation contains 21 input features which describe features about the individual's demographics, health, and lifestyle. There is 1 target variable that classifies whether the individual has diabetes or pre-diabetes. Our research focuses on the following demographic features: age, sex, income, and education. Sex is stored as a binary variable, with 0 representing females and 1 representing males. Age, income, and education are stored as categorical integers, with each integer representing a certain range. Age ranges from 1-13, income from 1-8, and education from 1-6. Additional information about how individuals are classified can be found in the dataset description\cite{dataset}.
 
 \subsection{Exploratory Data Analysis}
-In the Exploratory Data Analysis phase of our project, the first finding was that this data set contained 253680 observations. Each observation described a single individual. Each observation contained 21 input features which described the individual's demographic, health, and lifestyle. and 1 target variable which described whether the individual had diabetes or not.
 
-\section{Feature Engineering and Selection}
+Exploratory data analysis (EDA) is done on the dataset to gain an idea of the dataset's features and patterns. This involves summary statistics, identifying the distribution of diabetes, and finding the relationships between diabetes rates and demographic characteristics. Understanding the distribution of demographic characteristics is important in getting a baseline idea of the dataset before running machine learning models. This motivates our analysis on subgroup evaluation rather than primarily focusing on overall model performance.
+
+The dataset is very clean, containing no missing values or null values. There are 24,206 duplicate rows, but it was ultimately decided that these rows should be kept because they likely represent different respondents who happen to have identical responses to all of their survey questions. Removing these rows would also remove about a tenth of the dataset and may change a certain demographic group's representation. Due to the dataset capping our demographic values, there are no outliers in the dataset either, so we ultimately are left with an unchanged dataset to work the EDA on.
+
+We can find the distribution of diabetes rate in Table~\ref{tab:target_distribution}.
+
+\begin{table}[htbp]
+\centering
+\caption{Distribution of Diabetes Target Variable}
+\label{tab:target_distribution}
+\begin{tabular}{lrr}
+\hline
+\textbf{Diabetes Status} & \textbf{Count} & \textbf{Percentage} \\
+\hline
+No Diabetes (0) & 218,334 & 86.07\% \\
+Diabetes (1) & 35,346 & 13.93\% \\
+\hline
+\textbf{Total} & \textbf{253,680} & \textbf{100.00\%} \\
+\hline
+\end{tabular}
+\end{table}
+
+Out of the whole dataset, around 13.93\% of the respondents, or 35,346 people, have diabetes.
+
+We can observe the distributions of our demographic variables in Figure \ref{fig:feature_distributions}, as well as the diabetes rates within each demographic. Table \ref{tab:demographic_summary} shows the summary statistics of the demographic features.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\columnwidth]{feature_distributions.png}
+\caption{Diabetes Feature Distributions}
+\label{fig:feature_distributions}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\caption{Summary Statistics of Demographic Features}
+\label{tab:demographic_summary}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+ & Age & Income & Education & Sex \\
+\midrule
+Mean   & 8.0321 & 6.0539 & 5.0504 & 0.4403 \\
+Median & 8.0000 & 7.0000 & 5.0000 & 0.0000 \\
+Std.   & 3.0542 & 2.0711 & 0.9858 & 0.4964 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Age demographics for those without diabetes have an approximately normal graph, with there being a mean and median of approximately 8 and a standard deviation of approximately 3 age ranges, which means that the mean age is around 55-59, and those one standard deviation from the mean can be up to 20 years older or younger. A similar trend can be seen in the distribution of those with diabetes, but with a concentration a little bit higher than that of those without diabetes. In Table \ref{tab:age_distribution} you can see the exact count of age categories, which back up our graphs.
+
+\begin{table}[htbp]
+\centering
+\caption{Age Distribution}
+\label{tab:age_distribution}
+\small
+\begin{tabular}{crr}
+\toprule
+Age Category & Count & Proportion \\
+\midrule
+1  & 5,700  & 0.022469 \\
+2  & 7,598  & 0.029951 \\
+3  & 11,123 & 0.043847 \\
+4  & 13,823 & 0.054490 \\
+5  & 16,157 & 0.063690 \\
+6  & 19,819 & 0.078126 \\
+7  & 26,314 & 0.103729 \\
+8  & 30,832 & 0.121539 \\
+9  & 33,244 & 0.131047 \\
+10 & 32,194 & 0.126908 \\
+11 & 23,533 & 0.092766 \\
+12 & 15,980 & 0.062993 \\
+13 & 17,363 & 0.068444 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For the income distribution for people without diabetes, there is a clear concentration towards the highest value, which is those who make above \$75000, and the rest of the distribution is monotonically increasing, meaning it is left-skewed and the number of people in each income range only goes up. Table \ref{tab:income_distribution} supports this claim as the mean is 6 whilst the median is 7, meaning the values in the left tail bring down the mean. The distribution of those with diabetes is fairly uniform, which indicates that there is a clear correlation between income levels and diabetes rates, with those with lower incomes having a higher chance of having diabetes.
+
+\begin{table}[htbp]
+\centering
+\caption{Income Distribution}
+\label{tab:income_distribution}
+\small
+\begin{tabular}{crr}
+\toprule
+Income Category & Count & Proportion \\
+\midrule
+1 & 9,811  & 0.038675 \\
+2 & 11,783 & 0.046448 \\
+3 & 15,994 & 0.063048 \\
+4 & 20,135 & 0.079372 \\
+5 & 25,883 & 0.102030 \\
+6 & 36,470 & 0.143764 \\
+7 & 43,219 & 0.170368 \\
+8 & 90,385 & 0.356295 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For the education distribution of those without diabetes, a similar trend to the income graph can be seen. Again, the graph is monotonically increasing with a heavy concentration towards the highest education levels, with little concentration towards the lower education levels, which mostly comes down to the difference between whether an individual graduated high school or not. The distribution of those with diabetes is similar to that of income, with there being a relatively similar number of people with diabetes between ranges 1-3 and 4-6 despite the number of individuals in those ranges increasing, indicating that diabetes rates lower as education levels increase.
+
+\begin{table}[htbp]
+\centering
+\caption{Education Distribution}
+\label{tab:education_distribution}
+\small
+\begin{tabular}{crr}
+\toprule
+Education Category & Count & Proportion \\
+\midrule
+1 & 174    & 0.000686 \\
+2 & 4,043  & 0.015937 \\
+3 & 9,478  & 0.037362 \\
+4 & 62,750 & 0.247359 \\
+5 & 69,910 & 0.275583 \\
+6 & 107,325 & 0.423072 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For sex, there are 30,268 more females than males in the dataset, but they have a similar number of individuals with diabetes as seen in Figure \ref{fig:feature_distributions}, which indicates that males have a higher diabetes rate than females.
+
+\begin{table}[htbp]
+\centering
+\caption{Sex Distribution}
+\label{tab:sex_distribution}
+\small
+\begin{tabular}{crr}
+\toprule
+Sex Category & Count & Proportion \\
+\midrule
+0 & 141,974 & 0.559658 \\
+1 & 111,706 & 0.440342 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Feature Engineering}
+The original age, income, and education demographics had multiple ordinal categories. To simplify comparisons, each of these demographics were consolidated into three categories. Table~\ref{tab:new_demographic_groups}
+shows how these new groups were split.
+
+\begin{table}[htbp]
+\centering
+\caption{New Demographic Group Bins}
+\label{tab:new_demographic_groups}
+\begin{tabular}{lll}
+\hline
+\textbf{Feature} & \textbf{Original Categories} & \textbf{New Groups} \\
+\hline
+Age & 1--4 & Younger Adult (18--39) \\
+    & 5--8 & Middle Age (40--59) \\
+    & 9--13 & Older (60+) \\
+\hline
+Income & 1--3 & Lower Income (\$0-\$20,000)\\
+       & 4--6 & Middle Income (\$20,001-\$49,999)\\
+       & 7--8 & Higher Income (\$50,000+)\\
+\hline
+Education & 1--3 & Below High School \\
+          & 4 & High School \\
+          & 5--6 & Some College or Higher \\
+\hline
+Sex & 0 & Female \\
+    & 1 & Male \\
+\hline
+\end{tabular}
+\end{table}
+
+We can now observe the diabetes rates within each of our new groups to see the differences between these demographics in Table \ref{tab:demographic_distribution}
+
+\begin{table}[htbp]
+\centering
+\caption{Diabetes Prevalence Between Condensed Demographic Groups}
+\label{tab:demographic_distribution}
+\small
+\begin{tabular}{llrrr}
+\hline
+\textbf{Feature} & \textbf{Group} & \textbf{Total} &
+\textbf{Cases} & \textbf{Rate (\%)} \\
+\hline
+Sex & Female & 141,974 & 18,411 & 12.97 \\
+    & Male   & 111,706 & 16,935 & 15.16 \\
+\hline
+Age & Younger Adult & 38,244 & 1,158 & 3.03 \\
+    & Middle Age & 93,122 & 10,144 & 10.89 \\
+    & Older & 122,314 & 24,044 & 19.66 \\
+\hline
+Income & Lower & 37,588 & 9,037 & 24.04 \\
+       & Middle & 82,488 & 13,849 & 16.79 \\
+       & Higher & 133,604 & 12,460 & 9.33 \\
+\hline
+Education & Below High School & 13,695 & 3,526 & 25.75 \\
+          & High School & 62,750 & 11,066 & 17.64 \\
+          & Some College or Higher & 177,235 & 20,754 & 11.71 \\
+\hline
+\end{tabular}
+\end{table}
+
+From the condensed demographics, we can still notice the same trends as before. Males have a higher diabetes rate than females, diabetes rate goes up as age goes up, and diabetes rates go down as education and income levels go up. All four groups of features have a sufficient sample size and difference in diabetes rates to motivate an independent investigation of each.
 
 \section{Methodology}
 \subsection{Proposed Approach}
+Our project involved three different approaches. The first approach involved training a single model on the entire population and then calibrating using the entire population. The second approach involved training and calibrating separate models for each demographic group. The third approach involved training a single model on the entire population and calibrating it separately for each demographic group. For each approach, three different machine learning algorithms were investigated: Logistic Regression, Gradient Boosting, Naive Bayes. For each approach, two different calibration methods were utilized: Platt Scaling and Isotonic Regression.
+For each approach mentioned previously, 60\% of the dataset was used for the training data, 20\% of the dataset was used for the calibration data, and 20\% of the dataset was used for the test data. 
 \subsection{Model Development}
+The first step of the model development phase involved training three global models using the whole training set. The input features for the Logistic Regression model were scaled since Logistic Regression can be sensitive to differences in feature ranges. The Gradient Boosting model and the Naive Bayes model were trained using the original unscaled features. 
+
+The next step of the model development phase involved training demographic-specific models that were trained for each demographic subgroup. There were Logistic Regression, Gradient Boosting, and Naive Bayes models trained for each of the different sex, age, income, and education subgroups.
+
+After the global and demographic models were trained, uncalibrated predictions for all of the models were generated using the test set. After the uncalibrated predictions were generated, the existing trained global and demographic models were calibrated using Platt Scaling and Isotonic Regression. In addition, the global model was calibrated using each demographic group calibration set.
+
+The final step of the model development phase involved generating the probabilities predicted by all of the calibrated models on the test set that can be used to determine the effectiveness of the different approaches by comparing them to the uncalibrated predictions generated previously. 
 
 \section{Experimental Design}
 \subsection{Hyperparameter Tuning}
+
+Since the primary focus of our research is to investigate the effects of demographic-specific training, probability calibration, and training dataset size, extensive hyperparameter tuning was not performed. We opted to maintain consistent hyperparameters for each learning algorithm across all experimental approaches and demographic groups. This decision was made to reduce the influence of differences in model configuration on our results and allow for a more controlled comparison between globally trained and demographic-specific models. Most hyperparameters used are the defaults provided by scikit-learn, with the exception of increasing the maximum number of iterations for Logistic Regression (1000 iterations) to allow for more room to converge. While tuning could potentially improve individual model performance, our objective was not to develop the best possible diabetes prediction model, but rather to understand how demographic specialization and calibration affect probability predictions. 
+
+
 \subsection{Validation Strategy}
+
+For fair comparisons between our experimental approaches, we maintained consistent training, calibration, and testing splits throughout our experiments. Rather than independently splitting the data for each demographic group, we derived the demographic-specific datasets from the original global splits. This way, both the global and demographic models were evaluated on the same test observations within each group, reducing the influence of data differences on model performance. 
+
+Additionally, we used a separate calibration set to fit our calibration methods, ensuring that neither model training nor calibration was performed using the testing data. For dataset size analysis we maintained a fixed testing dataset while varying the amount of data retained for training or calibration independently. This allowed us to observe more directly how the amount of information available to the models affected performance. Given the size of our dataset and the number of experimental configurations being evaluated, we settled on a stratified holdout strategy.
+
 \subsection{Evaluation Metrics}
+
+While evaluating the effectiveness of each experimental approach, we use five main metrics. We consider both the quality of the predicted probabilities and the models' ability to distinguish between individuals with and without diabetes. Hence, to better understand how demographic-specific training and calibration affect different aspects of model performance, we monitor: \\
+
+\paragraph{Brier Score}
+The Brier Score serves as our primary evaluation metric, and it measures the mean squared difference between the predicted probabilities and the actual outcomes.
+\begin{equation}
+    BS = \frac{1}{N}\sum_{i=1}^{N}(\hat{p}_i-y_i)^2
+\end{equation}
+Where $N$ is the number of test observations, $\hat{p}_i$ is the predicted probability of diabetes, and $y_i$ is the actual binary outcome. A lower Brier score indicates more accurate probability predictions. However, the Brier Score also accounts for discrimination and is not exclusively a measure of calibration. \\
+
+\paragraph{Brier Skill Score (BSS)}
+The Brier Skill Score measures the relative improvement in Brier Score compared to a reference model.
+\begin{equation}
+    BSS = \frac{BS_{\text{reference}}-BS_{\text{model}}}
+    {BS_{\text{reference}}}
+\end{equation}
+This metric allows us to compare relative improvements across demographic groups with different baseline Brier Scores. A positive BSS indicates an improvement over the reference model, while a negative BSS signifies worse performance. \\
+
+\paragraph{ROC-AUC}
+This metric measures the model's ability to distinguish between positive and negative observations across different classification thresholds. We use this metric to determine whether changes in probability prediction quality come at the expense of discrimination performance. \\
+
+\paragraph{PR-AUC}
+Precision-Recall Area Under the Curve summarizes the relationship between precision and recall across different classification thresholds. This metric is relevant due to the imbalance between positive and negative observations. We summarize PR performance using Average Precision. \\ 
+
+\paragraph{Calibration Curves}
+Calibration curves were used to visually compare predicted probabilities to observed frequencies of diabetes. These curves provide further insight into whether models systematically overestimate or underestimate probabilities beyond what can be determined from numerical observations alone. 
 
 \section{Results}
 
-\section{Ethical Considerations}
+\subsection{Evaluation Metrics}
+\subsubsection{Brier Scores}
 
-\section{Conclusion and Future Work}
-\subsection{Team Contributions}
-\subsection{Roadmap}
+As Table \ref{tab:brier_score_comparison} shows, the Gradient Boosting models produce the best Brier scores regardless of which of the three calibration approaches is selected. The Naive Bayes models experience significant benefit from calibration, while Logistic Regression models experience very little change from calibration.
+
+\begin{table}[h]
+\centering
+\caption{Brier Score Overall Comparison}
+\label{tab:brier_score_comparison}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+MODEL & APPROACH & UNCALIB & SIGMOID & ISOTONIC \\
+\hline
+\multirow{3}{*}{LR} & Global & 0.1058 & 0.1058 & 0.1053 \\
+                                     & Demographic & 0.1054 & 0.1054 & 0.1052 \\
+                                     & Global+Dem  & 0.1058 & 0.1057 & 0.1055 \\
+\hline
+\multirow{3}{*}{GB} & Global & 0.1036 & 0.1037 & 0.1037 \\
+                                   & Demographic & 0.1036 & 0.1036 & 0.1038 \\
+                                   & Global+Dem & 0.1036 & 0.1036 & 0.1039 \\
+\hline
+\multirow{3}{*}{NB} & Global & 0.2149 & 0.1140 & 0.1112 \\
+                             & Demographic & 0.1968 & 0.1126 & 0.1104 \\
+                             & Global+Dem & 0.2149 & 0.1135 & 0.1110 \\
+\hline
+\end{tabular}
+\end{table}
+
+Brier Scores across demographic groups for all three algorithms can be graphed to see the differences. Gradient boosting had consistently low Brier scores, with relatively small differences between the calibration methods and the model trained on, suggesting that these methods do little to improve estimates. Logistic regression shows modest improvement over Isotonic Regression across sex and income. Naive Bayes consistently experiences significant reductions in Brier scores after calibration. Overall, the effectiveness of calibration depends largely on the model and less so on the demographic groups using the Brier score, and demographic-specific modeling does not consistently outperform the global modeling. 
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\columnwidth]{brier_score_category_performance.png}
+\caption{Brier Score Category Performance}
+\label{fig:brier_category}
+\end{figure}
+
+\subsubsection{ROC-AUC}
+Table~\ref{tab:roc_auc} shows the ROC-AUC scores across the three algorithms and models. Gradient boosting has the highest ROC-AUC values, followed closely by Logistic Regression. Naive Bayes has noticeably lower values compared to the others. All models do not see much benefit from both methods of calibration.
+
+\begin{table}[htbp]
+\centering
+\caption{ROC-AUC Overall Score Comparison}
+\label{tab:roc_auc}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+MODEL & APPROACH & UNCALIB & SIGMOID & ISOTONIC \\
+\hline
+\multirow{3}{*}{LR} & Global & 0.8012 & 0.8012 & 0.8008 \\
+                                     & Demographic & 0.8032 & 0.8032 & 0.8024 \\
+                                     & Global+Dem  & 0.8012 & 0.8012 & 0.8002 \\
+\hline
+\multirow{3}{*}{GB} & Global & 0.8084 & 0.8084 & 0.8081 \\
+                                   & Demographic & 0.8091 & 0.8091 & 0.8083 \\
+                                   & Global+Dem & 0.8084 & 0.8084 & 0.8078 \\
+\hline
+\multirow{3}{*}{NB} & Global & 0.7609 & 0.7607 & 0.7606 \\
+                             & Demographic & 0.7655 & 0.7654 & 0.7653 \\
+                             & Global+Dem & 0.7609 & 0.7607 & 0.7606 \\
+\hline
+\end{tabular}
+\end{table}
+
+In Figure \ref{fig:roc_auc_category}, we notice that the global model with global calibration and the global model with demographic calibration have relatively consistent values across all models and calibration types. Demographic-specific modeling generally has higher values than the other approaches for Logistic Regression and Naive Bayes. These findings suggest that training specific models for demographic groups may improve the ability to distinguish those with or without diabetes, depending on model and demographic.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\columnwidth]{roc-auc_category_performance.png}
+\caption{ROC-AUC Category Performance}
+\label{fig:roc_auc_category}
+\end{figure}
+
+\subsubsection{PR-AUC}
+
+Based on Table \ref{tab:pr_auc}, Gradient Boosting yields the highest results across approaches and calibration methods, followed again by Logistic Regression and Naive Bayes. Sigmoid calibration maintains PR-AUC values close to those of the uncalibrated models, whereas Isotonic Regression lowers them. The demographic approach provides a slight improvement in PR-AUC compared to the global approach, but varies across algorithms.
+
+\begin{table}[htbp]
+\centering
+\caption{PR-AUC Overall Comparison}
+\label{tab:pr_auc}
+\small
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+MODEL & APPROACH & UNCALIB. & SIGMOID & ISOTONIC \\
+\hline
+\multirow{3}{*}{LR}
+& Global       & 0.3882 & 0.3882 & 0.3808 \\
+& Demographic  & 0.3964 & 0.3964 & 0.3840 \\
+& Global+Dem   & 0.3882 & 0.3882 & 0.3775 \\
+\hline
+\multirow{3}{*}{GB}
+& Global       & 0.4141 & 0.4141 & 0.4033 \\
+& Demographic  & 0.4144 & 0.4144 & 0.4009 \\
+& Global+Dem   & 0.4141 & 0.4141 & 0.4001 \\
+\hline
+\multirow{3}{*}{NB}
+& Global       & 0.3307 & 0.3307 & 0.3225 \\
+& Demographic  & 0.3321 & 0.3321 & 0.3228 \\
+& Global+Dem   & 0.3307 & 0.3307 & 0.3201 \\
+\hline
+\end{tabular}
+\end{table}
+
+Based on Figure \ref{fig:pr_auc_category}, the average PR-AUC across demographic categories and algorithms has similar results as the overall comparison. An uncalibrated model has the same scores as the global model, and the Isotonic Regression model has lower scores than both of them. The Naive Bayes model performs the worst on the age group but similarly on the other three groups, but has higher values for the demographic model across income and education.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\columnwidth]{pr-auc_category_performance.png}
+\caption{PR-AUC Category Performance}
+\label{fig:pr_auc_category}
+\end{figure}
+
+\subsection{Calibration Curves}
+Brier score provides a numerical measure of overall probability prediction error, while calibration curves allow us to visually examine the relationship between predicted probabilities and observed outcomes. This allows for clearer insight into whether models are overconfident or underconfident when predicting diabetes.
+
+We look at Fig. \ref{fig:calibration_nb} as a representative example of our Naive Bayes models, as they all exhibit similar behavior in regard to calibration curves. It illustrates the effects of Platt Scaling and Isotonic Regression on the globally trained model for Younger Adults. It shows its tendency to produce overly confident probability estimates due to its conditional independence assumption. Furthermore, it also explains the larger improvements in Brier Score observed after calibration.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{calibration_global_nb.png}
+    \caption{Global Naive Bayes Calibration Curve: Lower Income}
+    \label{fig:calibration_nb}
+\end{figure}
+
+Logistic Regression and Gradient Boosting models only saw marginal improvements in Brier Score, and this is reflected in their calibration curves. Fig. \ref{fig:calibration_lr} (chosen for clarity, but similarly displays consistent behavior) shows that the globally trained model for Older Adults was already well calibrated before either algorithm was applied. 
+
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth]{calibration_global_lr.png}
+    \caption{Global Logistic Regression Calibration Curve: Older}
+    \label{fig:calibration_lr}
+\end{figure}
+
+These comparisons complement our numerical results by allowing us to examine differences in calibration across probability ranges rather than relying solely on improvements in Brier Score. They explain the differences in improvements we see after calibration across our three machine learning models.
+
+
+\subsection{Learning Curves}
+To further investigate the effectiveness of demographic-specific modeling and calibration, we created learning curves to study how model performance changed with variable amounts of available training and calibration data. These experiments were only tested on the three age subgroups and were analyzed independently, allowing us to determine the influence of each variable more effectively. Importantly, we wanted to determine if the marginal and inconsistent improvements were due to both models reaching the same learning limit.
+\paragraph{Variable Training Set Size}
+While studying the training dataset learning curves, we saw that demographic-specific models could be at a disadvantage when trained on smaller amounts of data. The small competitive advantage observed only comes once more training observations are available. For instance, as shown in Fig. \ref{fig:lr_training}, the demographic-specific Logistic Regression model needs about $5\%-10\%$ of the training split to achieve a lower Brier score than the global models.
+
+\begin{figure}
+    \centering
+    \includegraphics[width=\columnwidth]{training_logistic_regression_brier.png}
+    \caption{Logistic Regression Training Learning Curves}
+    \label{fig:lr_training}
+\end{figure}
+
+However, this behavior was not consistent across all learning algorithms and demographic groups. In Fig. \ref{fig:gb_training}, we observe that the demographic-specific Gradient Boosting model for Middle Age individuals performed slightly worse than its global counterpart even with access to its full training dataset. 
+
+\begin{figure}
+    \centering
+    \includegraphics[width=\columnwidth]{training_gb_brier.png}
+    \caption{Gradient Boosting Training Learning Curves}
+    \label{fig:gb_training}
+\end{figure}
+
+These findings only partially support the original hypothesis. Rather than eliminating the benefits of demographic modeling, having enough training data appears to help the demographic-specific models overcome the disadvantage of learning from smaller populations. However, increasing the amount of training data does not guarantee that demographic approaches will outperform global models. \\
+
+\paragraph{Calibration Dataset Size}
+
+In addition, we also explored how variable calibration data influences the effectiveness of each algorithm, keeping training and testing fixed. Fig. \ref{fig:gb_calibration_perf} reveals that the effectiveness of calibration can be negatively affected by insufficient data. This is particularly relevant as smaller populations may have considerably fewer observations available to fit the methods. We note that Platt Scaling is significantly more robust with limited data, performing nearly identically regardless of the amount of data available. \\
+
+\begin{figure}
+    \centering
+    \includegraphics[width=1\linewidth]{calibration_methods_gradient_boosting.png}
+    \caption{Gradient Boosting Calibration Method Performance}
+    \label{fig:gb_calibration_perf}
+\end{figure} 
+
+Overall, our learning curve analysis supports that the effectiveness of demographic-specific modeling and calibration is dependent on more than just the amount of available data. The learning algorithm, demographic population, and calibration method all play a role in determining whether demographic specialization provides any benefits.
+
+\section{Ethical Considerations}
+\subsection{Data Privacy}
+Our project primarily focuses on model evaluation rather than identification. However, protecting the privacy of the observations in the CDC Diabetes Health Indicators dataset is important. The dataset should be used for its intended purposes and individual records should not be unnecessarily shared. Evaluation metrics should focus on aggregated statistics rather than row features. More complex modeling should be done with care to avoid overfitting outliers which can inadvertently leak individuals. Additionally, any personally identifiable information should not be collected or displayed. 
+
+Poorly calibrated models may systematically overestimate or underestimate the probability of diabetes within certain demographic populations, potentially contributing to existing healthcare disparities. While demographic-specific training and calibration may help address these differences, they may also introduce new issues in model performance, specifically for groups with limited data. 
+
+\subsection{Algorithmic Bias and Fairness}
+Biases in algorithms is a big factor to consider when making predictive health decisions. Models trained on a population's data may be unreliable across different demographics. Demographic factors such as the ones we discussed in this analysis may be associated with differences in diabetes rates, which affects model performance.
+
+This project investigated if global calibration methods produce equally reliable probability predictions across demographic groups. This is important to research as models that may seem strong may actually overestimate or underestimate risk for certain demographics; thus, demographic calibration may help identify these differences.
+
+Demographic-specific calibration is not the only form of algorithmic bias that could exist. One demographic with better calibration does not mean equal treatment under fairness, and subgroup methods may introduce new challenges if the dataset gets smaller.
+
+\subsection{Dataset Limitations}
+The CDC Diabetes Health Indicators dataset is publicly available and is largely based on self-reported survey responses, which can introduce bias and may not accurately represent every population we covered. Grouping age, income, and education to simplify comparisons may conceal differences within groups. For example, two respondents in the dataset may have the same age and education category but meaningfully different economic circumstances. Therefore, our results should not be generalized to other populations.
+
+\subsection{Transparency}
+Users should understand that predictions represent statistical estimates rather than a definitive diabetes diagnosis. Methodologies, group definitions, calibration methods, machine learning models, evaluation metrics, etc. should all be clearly documented for easier digestion for users. Limitations of machine learning models like Logistic Regression, Gradient Boosting, and Naive Bayes should be well documented for users to better understand how certain predictions are formed.
+
+\subsection{Societal Impacts}
+Deploying a poorly calibrated model could lead to misleading estimations. Underconfident models may make users dismissive of health concerns, and overconfident models may make users overly cautious over health. To minimize these issues, models should go through many different iterations to ensure good calibration, and they must be reassessed over time as demographics change. Modeling should be seen as supportive information rather than a replacement for human judgment. 
+
+\section{Conclusion}
+
+This project examined if diabetes risk modeling yields equally reliable probability estimates across demographic groups, and if training and calibrating separate models for each group improves a global model. We compared the three approaches, being global training with global calibration, demographic-specific training and calibration, and global training with demographic calibration, across Logistic Regression, Gradient Boosting, and Naive Bayes, using Platt Scaling and Isotonic Regression as calibrators.
+
+Calibration's effects depend mostly on algorithms. Naive Bayes models were largely affected by calibration methods, whilst Logistic Regression and Gradient Boosting were already well calibrated. Overall, Gradient Boosting performed the best.
+
+A demographic-specific model does not consistently beat global modeling. There are small benefits in ROC-AUC and PR-AUC scores, but Brier score differences were marginal, and demographic calibration of a normal model performed similarly to a globally calibrated model. Learning curves demonstrated that demographic models need enough training data to compete, but this does not guarantee success, as with Gradient Boosting for middle-aged individuals. Platt Scaling is stable with smaller calibration sets and Isotonic Regression degraded, so these smaller groups favor Platt Scaling.
+
+\subsection{Future Work}
+One limitation of this project is that some demographic subgroups have noticeably less data available than others, which can result in models trained on these subgroups not being as reliable as others due to insufficient observations to fit and calibrate the models on. In the future, it would be useful to test our calibration approaches on demographic subgroup datasets with larger sizes to ensure that any difference in performance is due to the effectiveness of the approaches rather than the dataset size.
+
+Additionally, the lack of hyperparameter tuning may also be a drawback of our methodology. Although maintaining consistent hyperparameters allowed for a more controlled comparison between experimental approaches, the chosen configurations may not have been optimal for every population or training size. Future research could test if hyperparameter tuning further improves model performance and probability calibration. 
+
+To expand on our project, we would test our three calibration approaches on different datasets and expand the investigation to more demographic subgroups of our diabetes dataset. Ultimately, confidently determining which calibration approach produces the best probabilities requires maximizing the amount of data they are tested on to ensure that the difference in effectiveness between the approaches is not severely influenced by insufficient data.
+
+\section{External Links}
+
+To demonstrate the applications of our research project, a web-based demonstration is available allowing users to interact with our prediction modeling. A video demonstration on how to properly use the demo is also available, and all project source code and the video demo are available below.
+
+\begin{itemize}
+    \item \textbf{GitHub Repository:} \url{https://github.com/emurilloreyes/demographic-diabetes-calibration}
+    \item \textbf{Video Demonstration:} Included in the GitHub Repository 
+\end{itemize}
+
+\section{Project Roadmap and Team Contributions}
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{llrrr}
+\hline
+\textbf{Period} & \textbf{Milestone} \\
+\hline
+October & Research Planning  \\
+Nov. 7--9 & Data Preprocessing \\
+Nov. 10 & Mid-Quarter Report \\
+Nov. 11--22 & Model Development \\
+Nov. 23--30 & Performance Evaluation \\
+Nov. 30--Dec. 2 & Dataset Size Analysis \\
+Nov. 30--Dec. 3 & Web Demo Development \\
+Dec. 1--3 & Research Presentation \\
+Dec. onward & Final Report \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{itemize}
+    \item Eduardo Murillo Reyes: Literature review, preprocessing/feature engineering, model development \& tuning, web demo, presentation slides, final report
+    \item Zaid Khan: Problem formulation/research, exploratory data analysis, model evaluation, mid-quarter report, presentation slides, final report
+    \item Raymond Yu: Problem formulation, EDA, model evaluation, model development \& tuning, project proposal, mid-quarter report, final report
+\end{itemize}
+
 
 \begin{thebibliography}{1}
 
@@ -104,6 +597,29 @@ A. Niculescu-Mizil and R. Caruana,
 "Predicting Good Probabilities With Supervised Learning,"
 in \textit{Proceedings of the 22nd International Conference on Machine Learning},
 2005, pp. 625--632.
+
+\bibitem{van_calster}
+B. Van Calster, D. J. McLernon, M. van Smeden, L. Wynants, and E. W. Steyerberg,
+``Calibration: The Achilles heel of predictive analytics,''
+\textit{BMC Medicine}, vol. 17, Art. no. 230, Dec. 2019, doi: 10.1186/s12916-019-1466-7.
+
+\bibitem{huang}
+Y. Huang, W. Li, F. Macheret, R. A. Gabriel, and L. Ohno-Machado,
+``A tutorial on calibration measurements and calibration models for clinical prediction models,''
+\textit{Journal of the American Medical Informatics Association},
+vol. 27, no. 4, pp. 621--633, Apr. 2020, doi: 10.1093/jamia/ocz228.
+
+\bibitem{barda}
+N. Barda, G. Yona, G. N. Rothblum, P. Greenland, M. Leibowitz, R. Balicer, E. Bachmat, and N. Dagan,
+``Addressing bias in prediction models by improving subpopulation calibration,''
+\textit{Journal of the American Medical Informatics Association},
+vol. 28, no. 3, pp. 549--558, Mar. 2021, doi: 10.1093/jamia/ocaa283.
+
+\bibitem{pfohl}
+S. R. Pfohl, A. Foryciarz, and N. H. Shah,
+``An empirical characterization of fair machine learning for clinical risk prediction,''
+\textit{Journal of Biomedical Informatics},
+vol. 113, Art. no. 103621, Jan. 2021, doi: 10.1016/j.jbi.2020.103621.
 
 \bibitem{dataset}
 UCI Machine Learning Repository,
