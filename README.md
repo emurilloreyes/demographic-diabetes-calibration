@@ -14,7 +14,7 @@ We compare three modeling approaches, two probability calibration methods, and t
 
 ## Research Questions
 
-- Are globally trained models equally well-calibrated across demographic groups?
+- Do globally trained models achieve similar probability accuracy across demographic groups?
 - Can global calibration reduce subgroup miscalibration, or does demographic-specific calibration provide additional benefits?
 - Does demographic-specific training improve probability calibration enough to justify the reduction in available training data?
 - How do calibration methods and dataset sizes influence probability estimation and predictive performance?
